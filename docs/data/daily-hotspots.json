@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "dataMode": "live",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T15:26:16.370Z",
+  "generatedAt": "2026-12-01T15:22:04.951Z",
   "timezone": "Asia/Shanghai",
   "summary": {
     "topicCount": 12,
     "urgentCount": 2,
-    "crossPlatformCount": 12,
+    "crossPlatformCount": 11,
     "formulaReadyCount": 12
   },
   "sourceStatus": [
@@ -56,7 +56,6 @@
   ],
   "trendHistory": {
     "times": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -66,7 +65,6 @@
     ],
     "series": {
       "douyin": [
-        98,
         100,
         96,
         49,
@@ -77,14 +75,12 @@
       "weibo": [
         100,
         100,
-        100,
         50,
         50,
         50,
         50
       ],
       "zhihu": [
-        60,
         30,
         30,
         30,
@@ -93,7 +89,6 @@
         30
       ],
       "xiaohongshu": [
-        20,
         10,
         10,
         10,
@@ -104,14 +99,12 @@
       "baidu": [
         100,
         100,
-        100,
         50,
         50,
         50,
         50
       ],
       "bilibili": [
-        100,
         100,
         100,
         50,
@@ -123,27 +116,413 @@
   },
   "topics": [
     {
-      "id": "ai-work-creation-and-literacy",
+      "id": "chinese-cuisine-heritage",
       "rank": 1,
-      "title": "AI 创作、岗位与素养线索同日上榜：可把“会用工具”拆成能力、授权与责任",
-      "brief": "原榜同时出现 AI 短剧工作流、AI 漫剧岗位、学校人工智能素养、AI 眼镜与科研讨论。适合做一条不站队的创作与就业能力清单；所有具体企业或产品说法须另行核验。",
-      "category": "AI与职业",
+      "title": "“中餐”申遗跨五榜：美食创作者可把一顿饭讲成文化与日常",
+      "brief": "原榜中出现““中餐”申遗成功”“中国46项非遗位居世界第一”“如何看待「中餐」申遗成功？中餐作为融入一日三餐的饮食文化，其非遗价值体现在哪些方面？”““中餐”申遗成功”“官方发布：中餐入选联合国教科文组织《非物质文化遗产名录》”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "美食与文化",
       "momentum": "peak",
       "urgency": "now",
-      "heat": 96,
-      "crossPlatform": 4,
-      "mathFit": 91,
-      "visualFit": 88,
-      "lifeFit": 89,
-      "questionDensity": 94,
-      "priority": 96,
+      "heat": 95,
+      "crossPlatform": 5,
+      "mathFit": 98,
+      "visualFit": 94,
+      "lifeFit": 92,
+      "questionDensity": 97,
+      "priority": 97,
       "platforms": [
         {
           "id": "douyin",
-          "rank": 9,
-          "score": 88,
+          "rank": 2,
+          "score": 98.5,
           "trend": "高位"
         },
+        {
+          "id": "weibo",
+          "rank": 3,
+          "score": 97,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 21,
+          "score": 70,
+          "trend": "在榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 27,
+          "score": 61,
+          "trend": "在榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 22,
+          "score": 68.5,
+          "trend": "在榜"
+        }
+      ],
+      "keywords": [
+        "中餐",
+        "非遗",
+        "饮食文化",
+        "地方味道"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么““中餐”申遗成功”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音 热榜：“中餐”申遗成功",
+          "url": "https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+          "type": "platform"
+        },
+        {
+          "name": "微博 热榜：中国46项非遗位居世界第一",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%23",
+          "type": "platform"
+        },
+        {
+          "name": "知乎 热榜：如何看待「中餐」申遗成功？中餐作为融入一日三餐的饮食文化，其非遗价值体现在哪些方面？",
+          "url": "https://www.zhihu.com/question/2111132318865647210",
+          "type": "platform"
+        },
+        {
+          "name": "百度 热榜：“中餐”申遗成功",
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F&sa=fyb_news",
+          "type": "platform"
+        },
+        {
+          "name": "B站 热榜：官方发布：中餐入选联合国教科文组织《非物质文化遗产名录》",
+          "url": "https://www.bilibili.com/video/BV1v11YzSEFV",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "u17-football-live",
+      "rank": 2,
+      "title": "U17 国足比赛跨四榜：体育创作者可做赛况、复盘与情绪三层内容",
+      "brief": "原榜中出现“U17世界杯中国男足vs塞尔维亚”“U17国足vs塞尔维亚U17”“U17世界杯淘汰赛1/16决赛，中国男足 vs 塞尔维亚，如何评价本场比赛？”“陪看U17世界杯：国足vs塞尔维亚”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "体育与社群",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 93,
+      "crossPlatform": 4,
+      "mathFit": 96,
+      "visualFit": 94,
+      "lifeFit": 92,
+      "questionDensity": 97,
+      "priority": 95,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "weibo",
+          "rank": 4,
+          "score": 95.5,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 15,
+          "score": 79,
+          "trend": "在榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 7,
+          "score": 91,
+          "trend": "高位"
+        }
+      ],
+      "keywords": [
+        "U17国足",
+        "足球",
+        "赛后复盘",
+        "青训"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“U17世界杯中国男足vs塞尔维亚”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音 热榜：U17世界杯中国男足vs塞尔维亚",
+          "url": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%AD%E5%9B%BD%E7%94%B7%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
+          "type": "platform"
+        },
+        {
+          "name": "微博 热榜：U17国足vs塞尔维亚U17",
+          "url": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17",
+          "type": "platform"
+        },
+        {
+          "name": "知乎 热榜：U17世界杯淘汰赛1/16决赛，中国男足 vs 塞尔维亚，如何评价本场比赛？",
+          "url": "https://www.zhihu.com/question/2111098161812825891",
+          "type": "platform"
+        },
+        {
+          "name": "百度 热榜：陪看U17世界杯：国足vs塞尔维亚",
+          "url": "https://m.baidu.com/s?word=%E9%99%AA%E7%9C%8BU17%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "ai-short-drama-workflow",
+      "rank": 3,
+      "title": "AI 短剧从工作流到审美疲劳同日上榜：创作者可讨论效率与同质化",
+      "brief": "原榜中出现“全网爆火AI短剧工作流全公开”“狂刷100多部AI短剧后脸盲了”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "AI与创作生态",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 87,
+      "crossPlatform": 2,
+      "mathFit": 90,
+      "visualFit": 92,
+      "lifeFit": 90,
+      "questionDensity": 96,
+      "priority": 89,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 26,
+          "score": 62.5,
+          "trend": "在榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 14,
+          "score": 80.5,
+          "trend": "在榜"
+        }
+      ],
+      "keywords": [
+        "AI短剧",
+        "工作流",
+        "同质化",
+        "审美疲劳"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“全网爆火AI短剧工作流全公开”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音 热榜：全网爆火AI短剧工作流全公开",
+          "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E7%88%86%E7%81%ABAI%E7%9F%AD%E5%89%A7%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%85%A8%E5%85%AC%E5%BC%80",
+          "type": "platform"
+        },
+        {
+          "name": "百度 热榜：狂刷100多部AI短剧后脸盲了",
+          "url": "https://m.baidu.com/s?word=%E7%8B%82%E5%88%B7100%E5%A4%9A%E9%83%A8AI%E7%9F%AD%E5%89%A7%E5%90%8E%E8%84%B8%E7%9B%B2%E4%BA%86&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "consumer-tech-recycling",
+      "rank": 4,
+      "title": "5090 显卡回收争议跨榜：数码创作者可讲报价、检测与售后",
+      "brief": "原榜中出现“转转就5090显卡回收道歉”“转转就5090显卡回收道歉”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "数码与消费",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 83,
+      "crossPlatform": 2,
+      "mathFit": 86,
+      "visualFit": 91,
+      "lifeFit": 89,
+      "questionDensity": 95,
+      "priority": 85,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 5,
+          "score": 94,
+          "trend": "高位"
+        },
+        {
+          "id": "baidu",
+          "rank": 24,
+          "score": 65.5,
+          "trend": "在榜"
+        }
+      ],
+      "keywords": [
+        "显卡",
+        "二手回收",
+        "报价",
+        "售后"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“转转就5090显卡回收道歉”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博 热榜：转转就5090显卡回收道歉",
+          "url": "https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89",
+          "type": "platform"
+        },
+        {
+          "name": "百度 热榜：转转就5090显卡回收道歉",
+          "url": "https://m.baidu.com/s?word=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "travel-visuals-routes",
+      "rank": 5,
+      "title": "旅行出片、古诗词影像与徒步同榜：把好看做成可执行路线",
+      "brief": "原榜中出现“2026旅行最快乐瞬间”“用万能旅行拍照姿势美美出片”“耗时三年拍下古诗词里的中国”“我真的只是在徒步而已”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "旅行与人文影像",
+      "momentum": "peak",
+      "urgency": "today",
+      "heat": 82,
+      "crossPlatform": 3,
+      "mathFit": 85,
+      "visualFit": 91,
+      "lifeFit": 89,
+      "questionDensity": 95,
+      "priority": 84,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 7,
+          "score": 91,
+          "trend": "高位"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 2,
+          "score": 98.5,
+          "trend": "高位"
+        },
+        {
+          "id": "bilibili",
+          "rank": 8,
+          "score": 89.5,
+          "trend": "高位"
+        }
+      ],
+      "keywords": [
+        "旅行",
+        "拍照",
+        "古诗词",
+        "徒步"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“2026旅行最快乐瞬间”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音 热榜：2026旅行最快乐瞬间",
+          "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4",
+          "type": "platform"
+        },
+        {
+          "name": "小红书 热榜：用万能旅行拍照姿势美美出片",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "小红书 热榜：耗时三年拍下古诗词里的中国",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "B站 热榜：我真的只是在徒步而已",
+          "url": "https://www.bilibili.com/video/BV159ykzGECh",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "workplace-social-security",
+      "rank": 6,
+      "title": "社保与入职解聘讨论并存：职场创作者可做入职保障清单",
+      "brief": "原榜中出现“保安进ICU家属发现公司未缴社保”“12名师范生通过人才引进入职三个月后被口头解聘，校方有权要求其解约吗？由此产生的损失该由谁承担？”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "职场与公共服务",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 77,
+      "crossPlatform": 2,
+      "mathFit": 80,
+      "visualFit": 90,
+      "lifeFit": 88,
+      "questionDensity": 94,
+      "priority": 79,
+      "platforms": [
         {
           "id": "weibo",
           "rank": 21,
@@ -152,908 +531,444 @@
         },
         {
           "id": "zhihu",
-          "rank": 7,
-          "score": 91,
-          "trend": "在榜"
-        },
-        {
-          "id": "zhihu",
-          "rank": 23,
-          "score": 67,
-          "trend": "在榜"
-        },
-        {
-          "id": "zhihu",
-          "rank": 26,
-          "score": 63,
-          "trend": "在榜"
-        },
-        {
-          "id": "baidu",
-          "rank": 50,
-          "score": 25,
-          "trend": "在榜"
-        }
-      ],
-      "keywords": [
-        "AI创作",
-        "AI岗位",
-        "人工智能素养",
-        "隐私",
-        "科研"
-      ],
-      "mathAngles": [
-        "把工具熟练度拆成任务定义、结果校验与责任归属",
-        "用一张流程图讲素材、模型、发布三处风险点",
-        "分别讨论课堂、职场与创作场景"
-      ],
-      "hooks": [
-        "会用 AI，究竟是一项技能还是一整套工作流？",
-        "AI 替人做得越多，人该负责哪一步？"
-      ],
-      "recommendedFormat": {
-        "duration": "75–120 秒",
-        "structure": "热榜线索 → 三个应用场景 → 自查清单 → 核验提醒"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音热榜：全网爆火AI短剧工作流全公开",
-          "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E7%88%86%E7%81%ABAI%E7%9F%AD%E5%89%A7%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%85%A8%E5%85%AC%E5%BC%80",
-          "type": "platform"
-        },
-        {
-          "name": "微博热榜：AI漫剧裁掉最会用AI的人",
-          "url": "https://s.weibo.com/weibo?q=AI%E6%BC%AB%E5%89%A7%E8%A3%81%E6%8E%89%E6%9C%80%E4%BC%9A%E7%94%A8AI%E7%9A%84%E4%BA%BA",
-          "type": "platform"
-        },
-        {
-          "name": "知乎热榜：人工智能素养框架讨论",
-          "url": "https://www.zhihu.com/question/2110679527147959400",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "space-return-science-explainer",
-      "rank": 2,
-      "title": "航天员返程与空间站任务线索跨榜：科学创作者可做“返回后为什么这样安排”",
-      "brief": "抖音、知乎与百度原榜都出现空间站、航天员出舱或返程相关线索。适合围绕恢复、回收与任务角色做可视化解释，具体任务进展以官方通报为准。",
-      "category": "科学传播",
-      "momentum": "peak",
-      "urgency": "today",
-      "heat": 92,
-      "crossPlatform": 3,
-      "mathFit": 94,
-      "visualFit": 96,
-      "lifeFit": 77,
-      "questionDensity": 88,
-      "priority": 94,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 4,
-          "score": 95,
-          "trend": "高位"
-        },
-        {
-          "id": "douyin",
-          "rank": 10,
-          "score": 86,
-          "trend": "高位"
-        },
-        {
-          "id": "douyin",
-          "rank": 12,
-          "score": 83,
-          "trend": "在榜"
-        },
-        {
-          "id": "zhihu",
-          "rank": 1,
-          "score": 100,
-          "trend": "高位"
-        },
-        {
-          "id": "baidu",
-          "rank": 40,
-          "score": 40,
-          "trend": "在榜"
-        }
-      ],
-      "keywords": [
-        "空间站",
-        "航天员",
-        "出舱",
-        "返回",
-        "任务流程"
-      ],
-      "mathAngles": [
-        "把返回后的流程拆成生理恢复、地面保障和信息发布",
-        "用时间线区分任务节点与二创画面",
-        "讲清一条热搜标题不能替代官方任务公报"
-      ],
-      "hooks": [
-        "航天员出舱后，为什么常常需要协助移动？",
-        "一张图看懂“返回地球”后仍在继续的任务。"
-      ],
-      "recommendedFormat": {
-        "duration": "60–90 秒",
-        "structure": "热榜疑问 → 返回流程图 → 关键术语 → 官方来源提示"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音热榜：航天员出舱为什么要抬着走",
-          "url": "https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%8A%AC%E7%9D%80%E8%B5%B0",
-          "type": "platform"
-        },
-        {
-          "name": "知乎热榜：巴基斯坦航天员在天宫的任务定位",
-          "url": "https://www.zhihu.com/question/2110771405088192495",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "teacher-employment-and-career-security",
-      "rank": 3,
-      "title": "师范生聘用争议跨榜：教育与职场创作者可讲“口头承诺到书面流程”",
-      "brief": "微博与百度重复出现师范生入职后的聘用争议线索。适合从求职材料、劳动关系与沟通留痕讲通用风险控制，不对个案事实或责任作结论。",
-      "category": "教育与职业",
-      "momentum": "peak",
-      "urgency": "now",
-      "heat": 91,
-      "crossPlatform": 2,
-      "mathFit": 83,
-      "visualFit": 72,
-      "lifeFit": 95,
-      "questionDensity": 95,
-      "priority": 93,
-      "platforms": [
-        {
-          "id": "weibo",
-          "rank": 2,
-          "score": 99,
-          "trend": "高位"
-        },
-        {
-          "id": "weibo",
-          "rank": 20,
-          "score": 71,
-          "trend": "在榜"
-        },
-        {
-          "id": "baidu",
-          "rank": 5,
-          "score": 94,
+          "rank": 6,
+          "score": 92.5,
           "trend": "高位"
         }
       ],
       "keywords": [
-        "师范生",
+        "社保",
+        "劳动合同",
         "入职",
-        "聘用",
-        "劳动关系",
-        "留痕"
+        "沟通留痕"
       ],
       "mathAngles": [
-        "用时间轴区分 offer、报到、试用与正式聘用",
-        "列出可以留存的书面材料类型",
-        "把个案讨论与通用求职建议分开"
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
       ],
       "hooks": [
-        "入职以后才被告知不能聘，哪些信息必须一开始写下来？",
-        "口头承诺和书面流程之间，差的到底是什么？"
-      ],
-      "recommendedFormat": {
-        "duration": "60–90 秒",
-        "structure": "热榜线索 → 流程时间轴 → 三类留痕 → 个案核验提醒"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "微博热榜：12名师范生入职三月等来一句不能聘",
-          "url": "https://s.weibo.com/weibo?q=%2312%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98%23",
-          "type": "platform"
-        },
-        {
-          "name": "百度热榜：12名师范生入职三月等来一句不能聘",
-          "url": "https://m.baidu.com/s?word=12%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98&sa=fyb_news",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "snooker-comeback-and-match-story",
-      "rank": 4,
-      "title": "丁俊晖与吴宜泽晋级线索集中上榜：体育创作者可用一局比赛讲逆转叙事",
-      "brief": "抖音前列出现两场斯诺克赛果，百度也出现丁俊晖逆转标题。适合用比分、局势变化和观赛规则组织内容；赛果与赛程请回到赛事官方渠道核实。",
-      "category": "体育",
-      "momentum": "peak",
-      "urgency": "today",
-      "heat": 89,
-      "crossPlatform": 2,
-      "mathFit": 78,
-      "visualFit": 90,
-      "lifeFit": 78,
-      "questionDensity": 82,
-      "priority": 90,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 1,
-          "score": 100,
-          "trend": "高位"
-        },
-        {
-          "id": "douyin",
-          "rank": 2,
-          "score": 99,
-          "trend": "高位"
-        },
-        {
-          "id": "baidu",
-          "rank": 29,
-          "score": 57,
-          "trend": "在榜"
-        }
-      ],
-      "keywords": [
-        "斯诺克",
-        "丁俊晖",
-        "吴宜泽",
-        "逆转",
-        "比分"
-      ],
-      "mathAngles": [
-        "用局分变化建立悬念而不夸大单一镜头",
-        "解释赛制与关键局的观赛门槛",
-        "把胜负叙事改成可复盘的战术节点"
-      ],
-      "hooks": [
-        "6 比 5 的逆转，究竟在哪一局开始翻盘？",
-        "新观众看斯诺克，先看哪三个数字？"
+        "为什么“保安进ICU家属发现公司未缴社保”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "赛果线索 → 比分图 → 关键规则 → 官方赛程入口"
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "抖音热榜：丁俊晖击败卡特进16强",
-          "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA",
+          "name": "微博 热榜：保安进ICU家属发现公司未缴社保",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BF%9D%E5%AE%89%E8%BF%9BICU%E5%AE%B6%E5%B1%9E%E5%8F%91%E7%8E%B0%E5%85%AC%E5%8F%B8%E6%9C%AA%E7%BC%B4%E7%A4%BE%E4%BF%9D%23",
           "type": "platform"
         },
         {
-          "name": "百度热榜：丁俊晖四连鞭逆转卡特",
-          "url": "https://m.baidu.com/s?word=6-5%EF%BC%81%E4%B8%81%E4%BF%8A%E6%99%96%E5%9B%9B%E8%BF%9E%E9%9E%AD%E9%80%86%E8%BD%AC%E7%BB%9D%E6%9D%80%E5%8D%A1%E7%89%B9&sa=fyb_news",
+          "name": "知乎 热榜：12名师范生通过人才引进入职三个月后被口头解聘，校方有权要求其解约吗？由此产生的损失该由谁承担？",
+          "url": "https://www.zhihu.com/question/2111043624532010725",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
+      "updatedAt": "2026-12-01T15:22:04.951Z"
     },
     {
-      "id": "constitution-in-everyday-life",
-      "rank": 5,
-      "title": "“宪法点亮生活”跨榜：普法创作者可从具体日常权利讲起",
-      "brief": "同一主题在抖音和微博均处于高位。适合选一个生活场景解释规则如何影响个人，同时避免把短视频当成法律意见或个案结论。",
-      "category": "法治与公共生活",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 86,
-      "crossPlatform": 2,
-      "mathFit": 85,
-      "visualFit": 76,
-      "lifeFit": 92,
-      "questionDensity": 84,
-      "priority": 88,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 3,
-          "score": 97,
-          "trend": "高位"
-        },
-        {
-          "id": "weibo",
-          "rank": 3,
-          "score": 97,
-          "trend": "高位"
-        }
-      ],
-      "keywords": [
-        "宪法",
-        "普法",
-        "权利",
-        "公共生活",
-        "规则"
-      ],
-      "mathAngles": [
-        "用一个具体生活场景解释抽象规则",
-        "区分知识普及、法律咨询与案件判断",
-        "用来源卡片提示查询官方法规库"
-      ],
-      "hooks": [
-        "宪法和日常生活，究竟在什么时候真正发生关系？",
-        "一条普法视频怎样既讲清楚又不越界？"
-      ],
-      "recommendedFormat": {
-        "duration": "45–75 秒",
-        "structure": "日常场景 → 规则概念 → 查询入口 → 边界提醒"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音热榜：宪法点亮生活",
-          "url": "https://www.douyin.com/search/%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB",
-          "type": "platform"
-        },
-        {
-          "name": "微博热榜：宪法点亮生活",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB%23",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "climate-warming-and-winter-literacy",
-      "rank": 6,
-      "title": "回暖与厄尔尼诺线索同榜：气象创作者可解释“天气事件”和“气候概念”的差别",
-      "brief": "知乎与百度原榜都出现异常回暖或厄尔尼诺讨论。适合把体感天气、短期预报和气候现象分层解释；温度与成因必须以气象部门发布为准。",
-      "category": "气候与生活",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 82,
-      "crossPlatform": 2,
-      "mathFit": 90,
-      "visualFit": 82,
-      "lifeFit": 88,
-      "questionDensity": 88,
-      "priority": 86,
-      "platforms": [
-        {
-          "id": "zhihu",
-          "rank": 12,
-          "score": 82,
-          "trend": "在榜"
-        },
-        {
-          "id": "baidu",
-          "rank": 17,
-          "score": 74,
-          "trend": "在榜"
-        },
-        {
-          "id": "baidu",
-          "rank": 47,
-          "score": 29,
-          "trend": "在榜"
-        }
-      ],
-      "keywords": [
-        "回暖",
-        "厄尔尼诺",
-        "气候",
-        "天气",
-        "预报"
-      ],
-      "mathAngles": [
-        "区分单次高温与长期气候趋势",
-        "用地图和时间线替代耸动结论",
-        "标注预报有效期与信息来源"
-      ],
-      "hooks": [
-        "一场回暖，为什么不能直接等同于气候变化？",
-        "厄尔尼诺和“今天变暖”到底是不是一回事？"
-      ],
-      "recommendedFormat": {
-        "duration": "60–90 秒",
-        "structure": "热榜提问 → 概念对照 → 地图/时间线 → 官方预报提示"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "知乎热榜：多地大回暖讨论",
-          "url": "https://www.zhihu.com/question/2110102151867454603",
-          "type": "platform"
-        },
-        {
-          "name": "百度热榜：最强厄尔尼诺如何影响今冬",
-          "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%BB%8A%E5%86%AC&sa=fyb_news",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "gaming-season-and-mechanic-explainer",
+      "id": "heritage-youth-explainers",
       "rank": 7,
-      "title": "赛季前瞻、英雄机制与 GTA6 更新同榜：游戏创作者可做“版本信息辨别”",
-      "brief": "抖音的多条赛季与英雄机制线索、百度的 GTA6 更新，以及 B 站游戏内容共同形成版本讨论。适合先区分官方公告、爆料和实机体验，避免把未经证实信息写成定论。",
-      "category": "游戏",
+      "title": "提线木偶与少年讲解员同榜：文化内容可把惊艳变成看得懂",
+      "brief": "原榜中出现“被泉州提线木偶戏惊艳到了”“15岁小孩哥博物馆讲解火出圈”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "文化与传统技艺",
       "momentum": "rising",
       "urgency": "today",
-      "heat": 80,
-      "crossPlatform": 3,
-      "mathFit": 74,
-      "visualFit": 94,
-      "lifeFit": 80,
-      "questionDensity": 81,
-      "priority": 85,
+      "heat": 74,
+      "crossPlatform": 2,
+      "mathFit": 77,
+      "visualFit": 89,
+      "lifeFit": 87,
+      "questionDensity": 93,
+      "priority": 76,
       "platforms": [
         {
           "id": "douyin",
-          "rank": 7,
-          "score": 91,
+          "rank": 8,
+          "score": 89.5,
           "trend": "高位"
-        },
-        {
-          "id": "douyin",
-          "rank": 25,
-          "score": 63,
-          "trend": "在榜"
-        },
-        {
-          "id": "douyin",
-          "rank": 32,
-          "score": 53,
-          "trend": "在榜"
         },
         {
           "id": "baidu",
-          "rank": 20,
-          "score": 70,
-          "trend": "在榜"
-        },
-        {
-          "id": "bilibili",
-          "rank": 3,
-          "score": 97,
-          "trend": "高位"
-        },
-        {
-          "id": "bilibili",
-          "rank": 47,
-          "score": 30,
-          "trend": "在榜"
+          "rank": 37,
+          "score": 46,
+          "trend": "上升"
         }
       ],
       "keywords": [
-        "赛季前瞻",
-        "英雄机制",
-        "版本更新",
-        "GTA6",
-        "公告"
+        "提线木偶",
+        "博物馆",
+        "讲解",
+        "传统技艺"
       ],
       "mathAngles": [
-        "把官宣、爆料、测试和实测放入四格信息表",
-        "用改动前后对照图降低理解门槛",
-        "给出版本信息的原始发布入口"
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
       ],
       "hooks": [
-        "一个“新机制”消息出来后，先看哪四件事？",
-        "玩家真正需要的不是爆料更多，而是信息分级。"
+        "为什么“被泉州提线木偶戏惊艳到了”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "热榜线索 → 信息分级 → 改动对照 → 官方公告入口"
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "抖音热榜：王者荣耀S46赛季前瞻",
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E8%B5%9B%E5%AD%A3%E5%89%8D%E7%9E%BB",
+          "name": "抖音 热榜：被泉州提线木偶戏惊艳到了",
+          "url": "https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86",
           "type": "platform"
         },
         {
-          "name": "百度热榜：GTA6重大更新",
-          "url": "https://m.baidu.com/s?word=%E3%80%8AGTA6%E3%80%8B%E9%87%8D%E5%A4%A7%E6%9B%B4%E6%96%B0&sa=fyb_news",
+          "name": "百度 热榜：15岁小孩哥博物馆讲解火出圈",
+          "url": "https://m.baidu.com/s?word=15%E5%B2%81%E5%B0%8F%E5%AD%A9%E5%93%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E8%AE%B2%E8%A7%A3%E7%81%AB%E5%87%BA%E5%9C%88&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
+      "updatedAt": "2026-12-01T15:22:04.951Z"
     },
     {
-      "id": "food-price-and-local-commerce",
+      "id": "food-prices-city-life",
       "rank": 8,
-      "title": "地方小吃、价格争议与厨房挑战同榜：本地生活创作者可讲“体验背后的成本”",
-      "brief": "原榜出现小笼包、薯塔、地方酱料、食品定价与烹饪挑战等线索。适合从原料、工艺、客群和信息透明度讲消费体验，不能据热榜标题认定商家事实。",
+      "title": "韩餐、火锅与烧鹅同日上榜：本地生活内容可讲价格背后的体验",
+      "brief": "原榜中出现“人均60元的韩餐漂亮饭正在攻占县城”“为啥在家吃火锅不够香”“花一个月工资，吃一只香港烧鹅，值得吗？”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
       "category": "美食与本地生活",
       "momentum": "steady",
       "urgency": "today",
-      "heat": 76,
+      "heat": 72,
       "crossPlatform": 2,
-      "mathFit": 78,
-      "visualFit": 92,
-      "lifeFit": 91,
-      "questionDensity": 78,
-      "priority": 83,
+      "mathFit": 75,
+      "visualFit": 89,
+      "lifeFit": 87,
+      "questionDensity": 93,
+      "priority": 74,
       "platforms": [
         {
-          "id": "douyin",
-          "rank": 33,
-          "score": 52,
-          "trend": "在榜"
-        },
-        {
-          "id": "douyin",
-          "rank": 35,
-          "score": 49,
-          "trend": "在榜"
-        },
-        {
-          "id": "douyin",
-          "rank": 41,
-          "score": 40,
+          "id": "baidu",
+          "rank": 18,
+          "score": 74.5,
           "trend": "在榜"
         },
         {
           "id": "baidu",
-          "rank": 22,
-          "score": 67,
-          "trend": "在榜"
+          "rank": 45,
+          "score": 34,
+          "trend": "上升"
         },
         {
-          "id": "baidu",
-          "rank": 32,
-          "score": 52,
+          "id": "bilibili",
+          "rank": 25,
+          "score": 64,
           "trend": "在榜"
         }
       ],
       "keywords": [
-        "地方美食",
-        "定价",
-        "成本",
-        "小吃",
-        "消费体验"
+        "餐饮",
+        "价格",
+        "火锅",
+        "城市生活"
       ],
       "mathAngles": [
-        "用一份菜单拆分食材、人工与场地成本",
-        "把价格争议改写为信息透明度问题",
-        "避免基于单条热搜点名评价商家"
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
       ],
       "hooks": [
-        "一份看似普通的小吃，价格到底由什么决定？",
-        "美食争议视频，怎样拍出信息量而不是情绪？"
+        "为什么“人均60元的韩餐漂亮饭正在攻占县城”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "热榜线索 → 成本拆解 → 体验取样 → 消费提醒"
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "抖音热榜：嵊州小笼包没有不香的义务",
-          "url": "https://www.douyin.com/search/%E5%B5%8A%E5%B7%9E%E5%B0%8F%E7%AC%BC%E5%8C%85%E6%B2%A1%E6%9C%89%E4%B8%8D%E9%A6%99%E7%9A%84%E4%B9%89%E5%8A%A1",
+          "name": "百度 热榜：人均60元的韩餐漂亮饭正在攻占县城",
+          "url": "https://m.baidu.com/s?word=%E4%BA%BA%E5%9D%8760%E5%85%83%E7%9A%84%E9%9F%A9%E9%A4%90%E6%BC%82%E4%BA%AE%E9%A5%AD%E6%AD%A3%E5%9C%A8%E6%94%BB%E5%8D%A0%E5%8E%BF%E5%9F%8E&sa=fyb_news",
           "type": "platform"
         },
         {
-          "name": "百度热榜：8颗脐橙188元",
-          "url": "https://m.baidu.com/s?word=8%E9%A2%97%E8%84%90%E6%A9%99188%E5%85%83+%E5%95%86%E5%AE%B6%E7%A7%B0%E4%BB%850.01%25%E8%B4%B5%E6%97%8F%E8%83%BD%E5%90%83&sa=fyb_news",
+          "name": "百度 热榜：为啥在家吃火锅不够香",
+          "url": "https://m.baidu.com/s?word=%E4%B8%BA%E5%95%A5%E5%9C%A8%E5%AE%B6%E5%90%83%E7%81%AB%E9%94%85%E4%B8%8D%E5%A4%9F%E9%A6%99&sa=fyb_news",
+          "type": "platform"
+        },
+        {
+          "name": "B站 热榜：花一个月工资，吃一只香港烧鹅，值得吗？",
+          "url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
+      "updatedAt": "2026-12-01T15:22:04.951Z"
     },
     {
-      "id": "skills-training-and-career-switch",
+      "id": "winter-style-conditions",
       "rank": 9,
-      "title": "技能人才紧缺、回炉读技校与黑产引流同榜：职业创作者可讲信息筛选与转型路径",
-      "brief": "百度热榜同时出现行业缺人、大学生读技校与大学生卷入引流黑产等线索，微博也有职场讨论。适合做职业选择的核验框架，而不是把任何单一赛道包装成万能答案。",
-      "category": "教育与职业",
+      "title": "冬季穿搭、护肤与美甲同榜：生活方式创作者可做条件式推荐",
+      "brief": "原榜中出现“忧郁风冷都女穿搭的感觉至上”“不会护肤的人天亮了”“碎钻美甲指尖藏着细碎星光”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "时尚与生活方式",
       "momentum": "rising",
       "urgency": "today",
-      "heat": 73,
-      "crossPlatform": 2,
-      "mathFit": 86,
-      "visualFit": 68,
-      "lifeFit": 93,
-      "questionDensity": 90,
-      "priority": 82,
-      "platforms": [
-        {
-          "id": "baidu",
-          "rank": 4,
-          "score": 95,
-          "trend": "高位"
-        },
-        {
-          "id": "baidu",
-          "rank": 14,
-          "score": 79,
-          "trend": "在榜"
-        },
-        {
-          "id": "baidu",
-          "rank": 15,
-          "score": 77,
-          "trend": "在榜"
-        },
-        {
-          "id": "weibo",
-          "rank": 22,
-          "score": 69,
-          "trend": "在榜"
-        },
-        {
-          "id": "weibo",
-          "rank": 33,
-          "score": 53,
-          "trend": "在榜"
-        }
-      ],
-      "keywords": [
-        "技校",
-        "职业转型",
-        "技能培训",
-        "求职",
-        "信息筛选"
-      ],
-      "mathAngles": [
-        "用岗位需求、培训成本和机会成本比较路径",
-        "列出课程宣传中应核验的资质与就业数据",
-        "区分结构性趋势与个人决策"
-      ],
-      "hooks": [
-        "行业缺人，为什么不等于谁学谁能赚？",
-        "想转行前，哪三组数据比“高薪宣传”更重要？"
-      ],
-      "recommendedFormat": {
-        "duration": "60–90 秒",
-        "structure": "热榜线索 → 三组比较数据 → 核验清单 → 决策边界"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "百度热榜：这一行业非常缺人",
-          "url": "https://m.baidu.com/s?word=%E6%8E%92%E9%98%9F%E5%88%B02027%E5%B9%B4%EF%BC%81%E8%BF%99%E4%B8%80%E8%A1%8C%E4%B8%9A%E9%9D%9E%E5%B8%B8%E7%BC%BA%E4%BA%BA&sa=fyb_news",
-          "type": "platform"
-        },
-        {
-          "name": "百度热榜：大学生扎堆回炉读技校",
-          "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%89%8E%E5%A0%86%E5%9B%9E%E7%82%89%E8%AF%BB%E6%8A%80%E6%A0%A1&sa=fyb_news",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "autonomous-driving-real-life",
-      "rank": 10,
-      "title": "“无人驾驶走向现实生活”上榜：科技创作者可先讲应用边界与人机分工",
-      "brief": "百度原榜出现无人驾驶进入现实生活的线索，知乎同时有 AI 主次关系讨论。适合从使用场景、责任主体与安全冗余讲起，不把技术愿景描述成已经普遍实现。",
-      "category": "科技与出行",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 69,
-      "crossPlatform": 2,
-      "mathFit": 92,
-      "visualFit": 91,
-      "lifeFit": 84,
-      "questionDensity": 86,
-      "priority": 80,
-      "platforms": [
-        {
-          "id": "baidu",
-          "rank": 3,
-          "score": 97,
-          "trend": "高位"
-        },
-        {
-          "id": "zhihu",
-          "rank": 25,
-          "score": 57,
-          "trend": "在榜"
-        }
-      ],
-      "keywords": [
-        "无人驾驶",
-        "自动化",
-        "人机协作",
-        "安全",
-        "出行"
-      ],
-      "mathAngles": [
-        "区分辅助驾驶、自动驾驶与无人化运营",
-        "用场景边界解释为什么“能跑”不等于“能到处跑”",
-        "把责任链放在技术叙事之前"
-      ],
-      "hooks": [
-        "无人驾驶真正进入生活，先改变的会是哪一段路？",
-        "技术越自动，人为什么越要留在责任链里？"
-      ],
-      "recommendedFormat": {
-        "duration": "60–90 秒",
-        "structure": "热榜线索 → 应用场景 → 边界条件 → 责任链"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "百度热榜：无人驾驶加速驶向现实生活",
-          "url": "https://m.baidu.com/s?word=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%8A%A0%E9%80%9F%E9%A9%B6%E5%90%91%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB&sa=fyb_news",
-          "type": "platform"
-        },
-        {
-          "name": "知乎热榜：人与 AI 的主次关系讨论",
-          "url": "https://www.zhihu.com/question/2110783223290488240",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "math-recognition-and-open-problems",
-      "rank": 11,
-      "title": "数学奖项与黎曼猜想内容同日上榜：知识创作者可讲“研究进展如何被正确转述”",
-      "brief": "微博出现王虹奖项相关标题，B站有黎曼猜想和量子尺度内容，知乎有 AI 与黎曼猜想讨论。适合讲新闻标题、论文、预印本与科普之间的证据层级，获奖与研究结论须以机构或论文原文核验。",
-      "category": "数学与科学",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 66,
+      "heat": 70,
       "crossPlatform": 3,
-      "mathFit": 99,
-      "visualFit": 84,
-      "lifeFit": 66,
-      "questionDensity": 95,
-      "priority": 79,
+      "mathFit": 73,
+      "visualFit": 88,
+      "lifeFit": 86,
+      "questionDensity": 92,
+      "priority": 72,
       "platforms": [
         {
+          "id": "douyin",
+          "rank": 32,
+          "score": 53.5,
+          "trend": "上升"
+        },
+        {
           "id": "weibo",
-          "rank": 45,
-          "score": 33,
+          "rank": 26,
+          "score": 62.5,
           "trend": "在榜"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 19,
+          "score": 73,
+          "trend": "在榜"
+        }
+      ],
+      "keywords": [
+        "冬季穿搭",
+        "护肤",
+        "美甲",
+        "预算"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“忧郁风冷都女穿搭的感觉至上”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音 热榜：忧郁风冷都女穿搭的感觉至上",
+          "url": "https://www.douyin.com/search/%E5%BF%A7%E9%83%81%E9%A3%8E%E5%86%B7%E9%83%BD%E5%A5%B3%E7%A9%BF%E6%90%AD%E7%9A%84%E6%84%9F%E8%A7%89%E8%87%B3%E4%B8%8A",
+          "type": "platform"
+        },
+        {
+          "name": "微博 热榜：不会护肤的人天亮了",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8D%E4%BC%9A%E6%8A%A4%E8%82%A4%E7%9A%84%E4%BA%BA%E5%A4%A9%E4%BA%AE%E4%BA%86",
+          "type": "platform"
+        },
+        {
+          "name": "小红书 热榜：碎钻美甲指尖藏着细碎星光",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A2%8E%E9%92%BB%E7%BE%8E%E7%94%B2%E6%8C%87%E5%B0%96%E8%97%8F%E7%9D%80%E7%BB%86%E7%A2%8E%E6%98%9F%E5%85%89&type=51",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "everyday-science-water",
+      "rank": 10,
+      "title": "水流螺旋热门：科学内容可从可见现象讲到可验证问题",
+      "brief": "原榜中出现“我都被@爆了！这道水流为啥自己扭成了螺旋？”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "科学与实验",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 66,
+      "crossPlatform": 1,
+      "mathFit": 69,
+      "visualFit": 87,
+      "lifeFit": 85,
+      "questionDensity": 92,
+      "priority": 68,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 16,
+          "score": 77.5,
+          "trend": "在榜"
+        }
+      ],
+      "keywords": [
+        "水流",
+        "螺旋",
+        "实验",
+        "流体"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“我都被@爆了！这道水流为啥自己扭成了螺旋？”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站 热榜：我都被@爆了！这道水流为啥自己扭成了螺旋？",
+          "url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "space-ground-systems",
+      "rank": 11,
+      "title": "着陆场探访与空间站愿景同榜：航天内容可做工程如何落到地面",
+      "brief": "原榜中出现“探访神舟23着陆场背后的故事”“印度宇航员称印度正在建空间站”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "航天与国际观察",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 68,
+      "crossPlatform": 2,
+      "mathFit": 71,
+      "visualFit": 88,
+      "lifeFit": 86,
+      "questionDensity": 92,
+      "priority": 70,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 28,
+          "score": 59.5,
+          "trend": "在榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 30,
+          "score": 56.5,
+          "trend": "在榜"
+        }
+      ],
+      "keywords": [
+        "神舟",
+        "着陆场",
+        "空间站",
+        "航天工程"
+      ],
+      "mathAngles": [
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
+      ],
+      "hooks": [
+        "为什么“探访神舟23着陆场背后的故事”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音 热榜：探访神舟23着陆场背后的故事",
+          "url": "https://www.douyin.com/search/%E6%8E%A2%E8%AE%BF%E7%A5%9E%E8%88%9F23%E7%9D%80%E9%99%86%E5%9C%BA%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B",
+          "type": "platform"
+        },
+        {
+          "name": "微博 热榜：印度宇航员称印度正在建空间站",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%B0%E5%BA%A6%E5%AE%87%E8%88%AA%E5%91%98%E7%A7%B0%E5%8D%B0%E5%BA%A6%E6%AD%A3%E5%9C%A8%E5%BB%BA%E7%A9%BA%E9%97%B4%E7%AB%99%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:04.951Z"
+    },
+    {
+      "id": "gaming-ip-expectations",
+      "rank": 12,
+      "title": "新游 PV 与 GTA 编剧讨论同榜：游戏创作者可讲预告、叙事与社区期待",
+      "brief": "原榜中出现“《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶”“《绝区零》知更鸟角色展示 | 幕间飞行”“海外博主将《GTA6》现任编剧与丹·豪瑟对比贬低，这种评价合理吗？”等相关条目；此条只据当日热榜提炼选题，具体事实、数字和当事方说法发布前仍需单独核验。",
+      "category": "游戏与数字文化",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 64,
+      "crossPlatform": 2,
+      "mathFit": 67,
+      "visualFit": 87,
+      "lifeFit": 85,
+      "questionDensity": 91,
+      "priority": 66,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 40,
+          "score": 41.5,
+          "trend": "上升"
+        },
+        {
+          "id": "bilibili",
+          "rank": 42,
+          "score": 38.5,
+          "trend": "上升"
         },
         {
           "id": "zhihu",
-          "rank": 26,
-          "score": 55,
-          "trend": "在榜"
-        },
-        {
-          "id": "bilibili",
-          "rank": 23,
-          "score": 67,
-          "trend": "在榜"
-        },
-        {
-          "id": "bilibili",
           "rank": 27,
           "score": 61,
           "trend": "在榜"
         }
       ],
       "keywords": [
-        "王虹",
-        "黎曼猜想",
-        "数学传播",
-        "论文",
-        "证据等级"
+        "游戏PV",
+        "GTA6",
+        "叙事",
+        "社区"
       ],
       "mathAngles": [
-        "把获奖新闻、研究论文和科普视频标成不同证据层",
-        "解释“猜想被讨论”不等于“猜想已解决”",
-        "给观众一份寻找原始来源的路径"
+        "先区分热榜线索、可核验事实与个人观点",
+        "用时间线、流程或场景替代单句断言",
+        "将相关来源留给观众继续查证"
       ],
       "hooks": [
-        "数学新闻最容易被误读的，不是公式，而是“已经证明”四个字。",
-        "一条关于黎曼猜想的视频，怎样判断它是在科普、推测还是报道？"
+        "为什么“《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶”值得做成一条内容？",
+        "先说清已知，再说清还不知道什么。"
       ],
       "recommendedFormat": {
-        "duration": "75–120 秒",
-        "structure": "热榜线索 → 证据阶梯 → 术语纠偏 → 原始来源提示"
+        "duration": "45–75 秒",
+        "structure": "热榜入口 → 背景/机制 → 可视化拆解 → 来源与边界"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "微博热榜：王虹奖项相关讨论",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%99%B9%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%90%8E%E5%86%8D%E8%8E%B7%E7%B4%A2%E8%8F%B2%E7%83%AD%E5%B0%94%E6%9B%BC%E5%A5%96",
+          "name": "B站 热榜：《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
+          "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
           "type": "platform"
         },
         {
-          "name": "B站热榜：到底啥是黎曼猜想",
-          "url": "https://www.bilibili.com/video/BV1pB15zkET9",
+          "name": "B站 热榜：《绝区零》知更鸟角色展示 | 幕间飞行",
+          "url": "https://www.bilibili.com/video/BV1oa1SzYESK",
           "type": "platform"
         },
         {
-          "name": "知乎热榜：AI与黎曼猜想讨论",
-          "url": "https://www.zhihu.com/question/2108213053598741057",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
-    },
-    {
-      "id": "history-travel-and-visual-storytelling",
-      "rank": 12,
-      "title": "古诗词取景、历史人物与景观内容同现：文旅创作者可做“文本到现场”的路线叙事",
-      "brief": "小红书聚合快照出现古诗词与旅行拍摄，抖音与 B 站有历史人物、遗产和徒步内容。小红书源为过期部分快照，因此本选题只把它作为灵感线索，发布前应重新验证目的地与素材授权。",
-      "category": "文化与旅行",
-      "momentum": "steady",
-      "urgency": "evergreen",
-      "heat": 60,
-      "crossPlatform": 3,
-      "mathFit": 82,
-      "visualFit": 96,
-      "lifeFit": 81,
-      "questionDensity": 72,
-      "priority": 76,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 8,
-          "score": 89,
-          "trend": "高位"
-        },
-        {
-          "id": "xiaohongshu",
-          "rank": 2,
-          "score": 99,
-          "trend": "部分快照"
-        },
-        {
-          "id": "xiaohongshu",
-          "rank": 9,
-          "score": 88,
-          "trend": "部分快照"
-        },
-        {
-          "id": "bilibili",
-          "rank": 1,
-          "score": 100,
-          "trend": "高位"
-        },
-        {
-          "id": "bilibili",
-          "rank": 8,
-          "score": 90,
-          "trend": "高位"
-        }
-      ],
-      "keywords": [
-        "古诗词",
-        "旅行拍摄",
-        "历史叙事",
-        "文化遗产",
-        "路线"
-      ],
-      "mathAngles": [
-        "把文本、地理与镜头规划串成一条可复拍路线",
-        "区分历史考据与影视/游戏二创",
-        "在画面之外补齐交通、季节与授权信息"
-      ],
-      "hooks": [
-        "一首诗怎么从课本走到镜头里？",
-        "历史题材旅行视频，怎样不只拍“打卡”？"
-      ],
-      "recommendedFormat": {
-        "duration": "60–90 秒",
-        "structure": "文本钩子 → 地点线索 → 镜头方案 → 史料与出行核验"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音热榜：两京十五日带火于谦祠祭拜潮",
-          "url": "https://www.douyin.com/search/%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%B8%A6%E7%81%AB%E4%BA%8E%E8%B0%A6%E7%A5%A0%E7%A5%AD%E6%8B%9C%E6%BD%AE",
-          "type": "platform"
-        },
-        {
-          "name": "B站热榜：宋庆龄与宋美龄历史内容",
-          "url": "https://www.bilibili.com/video/BV1ER1XzLELL",
-          "type": "platform"
-        },
-        {
-          "name": "小红书聚合快照：古诗词里的中国",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD&type=51",
+          "name": "知乎 热榜：海外博主将《GTA6》现任编剧与丹·豪瑟对比贬低，这种评价合理吗？",
+          "url": "https://www.zhihu.com/question/2107819668228544103",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-01T15:26:16.370Z"
+      "updatedAt": "2026-12-01T15:22:04.951Z"
     }
   ]
 }
