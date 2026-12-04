@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "dataMode": "live",
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-03T20:05:34.998Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T20:08:30.895Z",
   "timezone": "Asia/Shanghai",
   "summary": {
     "topicCount": 12,
-    "urgentCount": 2,
-    "crossPlatformCount": 6,
+    "urgentCount": 4,
+    "crossPlatformCount": 12,
     "formulaReadyCount": 12
   },
   "sourceStatus": [
@@ -16,66 +16,66 @@
       "name": "抖音",
       "status": "fresh",
       "items": 49,
-      "updatedAt": "2026-12-03T20:02:16.345Z"
+      "updatedAt": "2026-12-04T20:05:15.791Z"
     },
     {
       "id": "weibo",
       "name": "微博",
       "status": "fresh",
       "items": 50,
-      "updatedAt": "2026-12-03T20:02:16.345Z"
+      "updatedAt": "2026-12-04T20:05:15.791Z"
     },
     {
       "id": "zhihu",
       "name": "知乎",
       "status": "partial",
       "items": 30,
-      "updatedAt": "2026-12-03T20:02:16.345Z"
+      "updatedAt": "2026-12-04T20:05:15.791Z"
     },
     {
       "id": "xiaohongshu",
       "name": "小红书",
       "status": "partial",
-      "items": 20,
-      "updatedAt": "2026-12-03T20:02:16.345Z"
+      "items": 10,
+      "updatedAt": "2026-12-04T20:05:15.791Z"
     },
     {
       "id": "baidu",
       "name": "百度",
       "status": "fresh",
       "items": 50,
-      "updatedAt": "2026-12-03T20:02:16.345Z"
+      "updatedAt": "2026-12-04T20:05:15.791Z"
     },
     {
       "id": "bilibili",
       "name": "B站",
       "status": "fresh",
       "items": 50,
-      "updatedAt": "2026-12-03T20:02:16.345Z"
+      "updatedAt": "2026-12-04T20:05:15.791Z"
     }
   ],
   "trendHistory": {
     "times": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-28",
       "2026-11-29",
       "2026-12-01",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "series": {
       "douyin": [
-        96,
         49,
         50,
         50,
         48,
         49,
+        49,
         49
       ],
       "weibo": [
-        100,
+        50,
         50,
         50,
         50,
@@ -96,13 +96,13 @@
         10,
         10,
         10,
-        10,
         20,
         20,
-        20
+        20,
+        10
       ],
       "baidu": [
-        100,
+        50,
         50,
         50,
         50,
@@ -111,7 +111,7 @@
         50
       ],
       "bilibili": [
-        100,
+        50,
         50,
         50,
         50,
@@ -123,686 +123,697 @@
   },
   "topics": [
     {
-      "id": "blg-viper-new-agreement",
+      "id": "tesla-fsd-mainland-rollout",
       "rank": 1,
-      "title": "BLG 与 Viper 的“新约定”占据三榜：电竞创作者可拆解官宣、选手表达与粉丝情绪",
-      "brief": "B站官方账号视频居榜首，微博和抖音也出现相关讨论。宜用“公告里明确了什么、哪些仍待确认”分层，避免把讨论当作转会事实扩写。",
-      "category": "电竞",
+      "title": "特斯拉 FSD 在华开放与付费体验跨三榜：汽车创作者可先拆“功能、价格、责任”",
+      "brief": "抖音、微博和百度当日均出现 FSD 在华相关词条。适合将产品可用范围、付费方式和驾驶责任拆开讲；上线范围与功能边界须回到车企说明核对。",
+      "category": "汽车与出行",
       "momentum": "peak",
       "urgency": "now",
-      "heat": 96,
+      "heat": 97,
       "crossPlatform": 3,
-      "mathFit": 78,
-      "visualFit": 88,
-      "lifeFit": 63,
-      "questionDensity": 84,
-      "priority": 96,
+      "mathFit": 88,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 94,
+      "priority": 97,
       "platforms": [
         {
-          "id": "bilibili",
+          "id": "douyin",
           "rank": 1,
           "score": 100,
           "trend": "高位"
         },
         {
           "id": "weibo",
-          "rank": 7,
-          "score": 94,
-          "trend": "高位"
-        },
-        {
-          "id": "douyin",
-          "rank": 15,
-          "score": 86,
-          "trend": "上榜"
-        }
-      ],
-      "keywords": [
-        "BLG",
-        "Viper",
-        "电竞官宣"
-      ],
-      "mathAngles": [
-        "公告信息与二次解读的边界",
-        "职业选择与粉丝叙事"
-      ],
-      "hooks": [
-        "一条官宣，为什么能同时占住三种平台的讨论？",
-        "先把“已确认”和“仍在猜”的内容分开。"
-      ],
-      "recommendedFormat": {
-        "duration": "45-75秒",
-        "structure": "官宣原文 → 三平台讨论差异 → 待核信息清单"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "BLG电子竞技俱乐部 B站视频",
-          "url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
-          "type": "platform"
-        },
-        {
-          "name": "微博热榜条目",
-          "url": "https://s.weibo.com/weibo?q=%23Viper%E4%B8%8EBLG%E7%9A%84%E7%BA%A6%E5%AE%9A%23",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "zhang-zhanshuo-swimming-record",
-      "rank": 2,
-      "title": "张展硕“破世界纪录夺冠”跨三榜：体育创作者可从成绩、规则与赛后回应切入",
-      "brief": "相关词条同时出现在抖音、微博和百度。成绩与赛事级别需先查世界泳联或赛事官方成绩页，再制作数据复盘。",
-      "category": "体育",
-      "momentum": "peak",
-      "urgency": "now",
-      "heat": 94,
-      "crossPlatform": 3,
-      "mathFit": 85,
-      "visualFit": 86,
-      "lifeFit": 72,
-      "questionDensity": 82,
-      "priority": 94,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 13,
-          "score": 88,
-          "trend": "上榜"
-        },
-        {
-          "id": "weibo",
-          "rank": 10,
-          "score": 91,
-          "trend": "高位"
-        },
-        {
-          "id": "baidu",
-          "rank": 19,
-          "score": 82,
-          "trend": "上榜"
-        }
-      ],
-      "keywords": [
-        "张展硕",
-        "游泳",
-        "世界纪录"
-      ],
-      "mathAngles": [
-        "成绩单、赛程与纪录的核验路径",
-        "速度分段与训练叙事"
-      ],
-      "hooks": [
-        "“破纪录”三个字，先该核哪一张成绩单？",
-        "比赛内容不只剩下一个冠军镜头。"
-      ],
-      "recommendedFormat": {
-        "duration": "60-90秒",
-        "structure": "热榜事实 → 成绩核验 → 分段/训练解释"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音热榜条目",
-          "url": "https://www.douyin.com/search/%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E7%94%B7%E5%AD%90400%E8%87%AA%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
-          "type": "platform"
-        },
-        {
-          "name": "微博热榜条目",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E6%B3%B3%E8%81%94%E5%9B%9E%E5%BA%94%E5%BC%A0%E5%B1%95%E7%A1%95%E5%A4%BA%E5%86%A0%23",
-          "type": "platform"
-        },
-        {
-          "name": "百度热榜条目",
-          "url": "https://m.baidu.com/s?word=%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0&sa=fyb_news",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "iphone-duo-repair-discussion",
-      "rank": 3,
-      "title": "iPhone Duo 维修与适配讨论跨三榜：数码创作者可测“能用、耐用、好修”",
-      "brief": "知乎讨论内屏与维修，百度出现“问题很快解决”和微信适配，微博也有适配话题。不同说法应分别回到厂商公告与实测来源。",
-      "category": "数码",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 89,
-      "crossPlatform": 3,
-      "mathFit": 87,
-      "visualFit": 82,
-      "lifeFit": 88,
-      "questionDensity": 90,
-      "priority": 93,
-      "platforms": [
-        {
-          "id": "zhihu",
-          "rank": 9,
+          "rank": 5,
           "score": 92,
           "trend": "高位"
         },
         {
           "id": "baidu",
-          "rank": 28,
-          "score": 73,
-          "trend": "上榜"
-        },
-        {
-          "id": "weibo",
-          "rank": 38,
-          "score": 63,
-          "trend": "上榜"
+          "rank": 22,
+          "score": 58,
+          "trend": "热议"
         }
       ],
       "keywords": [
-        "iPhone Duo",
-        "维修",
-        "应用适配"
+        "特斯拉",
+        "FSD",
+        "辅助驾驶"
       ],
       "mathAngles": [
-        "故障、维修与兼容性应分开验证",
-        "折叠设备的使用成本时间线"
+        "功能开放与营销表述的边界",
+        "试用价格、使用范围与责任提示"
       ],
       "hooks": [
-        "“适配了”与“好用”之间差了哪些测试？",
-        "一台折叠设备，最贵的可能不是售价。"
+        "“开放了”究竟开放了什么？",
+        "把功能、收费和责任放进同一张表里。"
       ],
       "recommendedFormat": {
         "duration": "60-90秒",
-        "structure": "热榜主张 → 三类证据 → 使用情境测试"
+        "structure": "热榜现象 → 官方说明核验 → 场景化责任边界"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "知乎热榜条目",
-          "url": "https://www.zhihu.com/question/2111761501463892344",
-          "type": "platform"
-        },
-        {
-          "name": "百度热榜条目",
-          "url": "https://m.baidu.com/s?word=%E8%8B%B9%E6%9E%9C%E7%A7%B0iPhone+Duo%E9%97%AE%E9%A2%98%E5%BE%88%E5%BF%AB%E8%A7%A3%E5%86%B3&sa=fyb_news",
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE",
           "type": "platform"
         },
         {
           "name": "微博热榜条目",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E4%BF%A1iPhoneDuo%E9%80%82%E9%85%8D%23",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目",
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E6%8E%A8%E9%80%81&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
+      "updatedAt": "2026-12-04T20:08:30.895Z"
     },
     {
-      "id": "six-insurances-one-housing-fund",
-      "rank": 4,
-      "title": "“六险一金”登百度榜首：职场创作者应先讲清适用范围，再谈个人影响",
-      "brief": "热榜标题本身不能替代政策原文。适合做“谁适用、谁缴费、何时生效、与五险一金差别”的核验式说明。",
-      "category": "职场与政策",
+      "id": "russian-nuclear-incident-claims",
+      "rank": 2,
+      "title": "俄罗斯核中心“严重意外”跨三榜：新闻创作者应把已知、待证与风险表达分层",
+      "brief": "抖音、知乎、百度均出现相关标题，但快照本身不是事故结论。适合示范突发新闻如何标出消息源、时间线与未证实信息，避免用耸动词替代核验。",
+      "category": "国际新闻",
       "momentum": "peak",
+      "urgency": "now",
+      "heat": 95,
+      "crossPlatform": 3,
+      "mathFit": 91,
+      "visualFit": 72,
+      "lifeFit": 70,
+      "questionDensity": 96,
+      "priority": 95,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 2,
+          "score": 98,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "baidu",
+          "rank": 37,
+          "score": 40,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "突发事件",
+        "核安全",
+        "新闻核验"
+      ],
+      "mathAngles": [
+        "消息源与时间线的证据分级",
+        "风险叙事中不确定性的可视化"
+      ],
+      "hooks": [
+        "一条突发新闻，先别急着复述。",
+        "哪些是已知事实，哪些只是热榜标题？"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜标题 → 信息分级 → 权威来源待核清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目",
+          "url": "https://www.zhihu.com/question/2112217130133409806",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目",
+          "url": "https://m.baidu.com/s?word=%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%A4%84%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "us-payroll-fed-expectations",
+      "rank": 3,
+      "title": "美国非农与美联储同日上榜：财经创作者可讲“数据低于预期”如何传导",
+      "brief": "抖音与微博均出现非农/美联储相关词条。可从“数据、市场预期、政策解读”三层制作，但具体数值与政策判断需使用原始统计或央行材料复核。",
+      "category": "财经与职场",
+      "momentum": "rising",
       "urgency": "today",
-      "heat": 92,
-      "crossPlatform": 1,
-      "mathFit": 92,
-      "visualFit": 70,
-      "lifeFit": 95,
-      "questionDensity": 95,
+      "heat": 90,
+      "crossPlatform": 2,
+      "mathFit": 94,
+      "visualFit": 74,
+      "lifeFit": 76,
+      "questionDensity": 92,
       "priority": 92,
       "platforms": [
         {
-          "id": "baidu",
-          "rank": 1,
-          "score": 100,
-          "trend": "高位"
-        }
-      ],
-      "keywords": [
-        "六险一金",
-        "社保",
-        "职场"
-      ],
-      "mathAngles": [
-        "政策名词与实际适用范围",
-        "工资单中的缴费结构"
-      ],
-      "hooks": [
-        "“六险一金”究竟多了什么？先别急着转发。",
-        "政策热词怎样落到一张工资单上？"
-      ],
-      "recommendedFormat": {
-        "duration": "60-120秒",
-        "structure": "标题拆词 → 原文核验 → 个人情境举例"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "百度热榜条目",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_news",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "chinese-cuisine-heritage",
-      "rank": 5,
-      "title": "“中餐”申遗讨论占百度两席：美食创作者可把宏大叙事落回一口菜",
-      "brief": "两个百度条目聚焦申遗结果及其含义。宜先核对申遗主体、项目名称与官方材料，再结合一道菜、一家店或一项技艺做在地化表达。",
-      "category": "美食与文化",
-      "momentum": "peak",
-      "urgency": "today",
-      "heat": 86,
-      "crossPlatform": 1,
-      "mathFit": 82,
-      "visualFit": 95,
-      "lifeFit": 90,
-      "questionDensity": 84,
-      "priority": 89,
-      "platforms": [
-        {
-          "id": "baidu",
-          "rank": 3,
-          "score": 98,
-          "trend": "高位"
-        }
-      ],
-      "keywords": [
-        "中餐",
-        "申遗",
-        "地方饮食"
-      ],
-      "mathAngles": [
-        "遗产标签与日常消费的距离",
-        "一项技艺的时间成本"
-      ],
-      "hooks": [
-        "“中餐申遗”离你家楼下那碗面有多远？",
-        "大词不要空讲：从一道菜开始。"
-      ],
-      "recommendedFormat": {
-        "duration": "45-90秒",
-        "structure": "官方信息待核 → 一道菜/技艺 → 普通人关联"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "百度热榜条目",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "ai-short-film-apology",
-      "rank": 6,
-      "title": "AI 短片作者道歉登微博前列：影视创作者可谈授权、肖像与声明方式",
-      "brief": "热榜只反映讨论热度，不足以确认争议细节。应在取得当事方公开表态后，讨论“技术能做什么”与“是否应当做”的差别。",
-      "category": "影视与AI",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 84,
-      "crossPlatform": 1,
-      "mathFit": 90,
-      "visualFit": 91,
-      "lifeFit": 75,
-      "questionDensity": 94,
-      "priority": 88,
-      "platforms": [
-        {
-          "id": "weibo",
+          "id": "douyin",
           "rank": 5,
-          "score": 96,
-          "trend": "高位"
-        }
-      ],
-      "keywords": [
-        "AI短片",
-        "道歉",
-        "授权"
-      ],
-      "mathAngles": [
-        "生成能力与授权边界",
-        "声明、纠错与传播链路"
-      ],
-      "hooks": [
-        "一段 AI 短片，为什么最后要谈到授权？",
-        "“能生成”从来不是唯一的问题。"
-      ],
-      "recommendedFormat": {
-        "duration": "60-90秒",
-        "structure": "已知公开信息 → 待核事实 → 创作者边界清单"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "微博热榜条目",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "minimax-m4",
-      "rank": 7,
-      "title": "Minimax M4 位列知乎第一：AI 创作者可做“新模型上手前的三问”",
-      "brief": "该话题来自知乎热榜讨论。适合用真实任务、价格与限制构成横评框架，不把社区评价直接当成模型能力结论。",
-      "category": "AI",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 83,
-      "crossPlatform": 1,
-      "mathFit": 94,
-      "visualFit": 74,
-      "lifeFit": 73,
-      "questionDensity": 90,
-      "priority": 87,
-      "platforms": [
-        {
-          "id": "zhihu",
-          "rank": 1,
-          "score": 100,
-          "trend": "高位"
-        }
-      ],
-      "keywords": [
-        "Minimax",
-        "M4",
-        "大模型"
-      ],
-      "mathAngles": [
-        "基准分数与真实工作流的差别",
-        "评测提示词和成本的公开记录"
-      ],
-      "hooks": [
-        "看到新模型，先别问“最强吗”。",
-        "三道上手题，能过滤大多数营销话术。"
-      ],
-      "recommendedFormat": {
-        "duration": "60-90秒",
-        "structure": "热榜问题 → 三个测试维度 → 结论边界"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "知乎热榜条目",
-          "url": "https://www.zhihu.com/question/2111840738552047329",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "post-quantum-cryptography",
-      "rank": 8,
-      "title": "后量子密码迁移跨两榜：科技创作者可把“换算法”讲成一条风险时间线",
-      "brief": "百度与知乎同时出现相关讨论。具体倡议与标准版本应回到 NIST 和相关机构原文；适合解释“现在开始迁移”而非渲染即时风险。",
-      "category": "科技安全",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 82,
-      "crossPlatform": 2,
-      "mathFit": 96,
-      "visualFit": 76,
-      "lifeFit": 68,
-      "questionDensity": 92,
-      "priority": 86,
-      "platforms": [
-        {
-          "id": "baidu",
-          "rank": 7,
-          "score": 94,
+          "score": 92,
           "trend": "高位"
         },
         {
-          "id": "zhihu",
-          "rank": 12,
-          "score": 89,
+          "id": "weibo",
+          "rank": 8,
+          "score": 86,
           "trend": "上榜"
         }
       ],
       "keywords": [
-        "后量子密码",
-        "NIST",
-        "迁移"
+        "非农",
+        "美联储",
+        "市场预期"
       ],
       "mathAngles": [
-        "密码迁移的资产盘点与时间线",
-        "风险、概率与安全边界"
+        "实际值与预期值的区别",
+        "数据发布、价格反应与政策推断的链条"
       ],
       "hooks": [
-        "为什么“还没被攻破”也要现在迁移？",
-        "换一套密码算法，不是点一次更新按钮。"
+        "“低于预期”到底低在哪里？",
+        "一张表讲清数据、预期和解读。"
       ],
       "recommendedFormat": {
-        "duration": "60-120秒",
-        "structure": "热榜说法 → 标准来源待核 → 迁移时间线"
+        "duration": "60-90秒",
+        "structure": "热榜问题 → 数据口径 → 预期差与影响边界"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "百度热榜条目",
-          "url": "https://m.baidu.com/s?word=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86&sa=fyb_news",
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%BF%9C%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F",
+          "type": "platform"
+        },
+        {
+          "name": "微博热榜条目",
+          "url": "https://s.weibo.com/weibo?q=%E9%9D%9E%E5%86%9C%20%E7%BE%8E%E8%81%94%E5%82%A8",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "huang-hearing-information-check",
+      "rank": 4,
+      "title": "黄仁勋听证会话题出现在四榜：科技创作者可拆公开听证与二次传播",
+      "brief": "抖音、微博、知乎和百度都出现相关词条。可将听证原始记录、媒体摘引和社交平台情绪分开，避免用片段化转述替代完整语境。",
+      "category": "科技与商业",
+      "momentum": "peak",
+      "urgency": "today",
+      "heat": 92,
+      "crossPlatform": 4,
+      "mathFit": 90,
+      "visualFit": 82,
+      "lifeFit": 74,
+      "questionDensity": 94,
+      "priority": 94,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 13,
+          "score": 76,
+          "trend": "上榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 9,
+          "score": 84,
+          "trend": "上榜"
+        },
+        {
+          "id": "zhihu",
+          "rank": 22,
+          "score": 58,
+          "trend": "热议"
+        },
+        {
+          "id": "baidu",
+          "rank": 48,
+          "score": 40,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "黄仁勋",
+        "听证会",
+        "AI产业"
+      ],
+      "mathAngles": [
+        "完整记录与短片段的语境差",
+        "主张、证据与观点的分层"
+      ],
+      "hooks": [
+        "听证会片段为什么最容易被剪成另一件事？",
+        "先找原始记录，再谈“风波”。"
+      ],
+      "recommendedFormat": {
+        "duration": "45-75秒",
+        "structure": "跨平台热词 → 原始记录定位 → 传播链拆解"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E4%B8%8A%E5%A4%9A%E6%AC%A1%E7%A7%B0%E6%88%91%E4%B8%8D%E8%AE%B0%E5%BE%97",
+          "type": "platform"
+        },
+        {
+          "name": "微博热榜条目",
+          "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%90%AC%E8%AF%81%E4%BC%9A%E9%A3%8E%E6%B3%A2",
           "type": "platform"
         },
         {
           "name": "知乎热榜条目",
-          "url": "https://www.zhihu.com/question/2111808670300364928",
+          "url": "https://www.zhihu.com/question/2112219023970787380",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目",
+          "url": "https://m.baidu.com/s?word=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E9%81%AD%E7%82%AE%E8%BD%B0+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E6%8F%B4&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
+      "updatedAt": "2026-12-04T20:08:30.895Z"
     },
     {
-      "id": "gta6-localization-controversy",
-      "rank": 9,
-      "title": "GTA6 标识争议跨三榜：游戏创作者可做“本地化信息如何核验”",
-      "brief": "微博、百度和知乎出现不同角度的 GTA6 讨论。敏感地缘与版本信息必须以官方版本、截图来源与发布时间为准，避免转述未证实图文。",
+      "id": "genshin-73-preview-creator-angles",
+      "rank": 5,
+      "title": "《原神》7.3 前瞻横跨三平台：游戏创作者可从版本信息到玩家决策",
+      "brief": "抖音、知乎与 B 站均有 7.3 前瞻相关条目。可用官方节目内容作为信息源，再区分已公布内容、试玩判断与玩家期待。",
       "category": "游戏",
       "momentum": "peak",
-      "urgency": "today",
-      "heat": 81,
+      "urgency": "now",
+      "heat": 93,
       "crossPlatform": 3,
-      "mathFit": 82,
-      "visualFit": 83,
+      "mathFit": 79,
+      "visualFit": 95,
+      "lifeFit": 76,
+      "questionDensity": 85,
+      "priority": 93,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 6,
+          "score": 90,
+          "trend": "上榜"
+        },
+        {
+          "id": "zhihu",
+          "rank": 16,
+          "score": 70,
+          "trend": "热议"
+        },
+        {
+          "id": "bilibili",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        }
+      ],
+      "keywords": [
+        "原神",
+        "7.3",
+        "版本前瞻"
+      ],
+      "mathAngles": [
+        "版本信息与玩家推测的边界",
+        "角色、活动与资源规划的叙事顺序"
+      ],
+      "hooks": [
+        "一场前瞻，创作者能提炼出几类内容？",
+        "先列已公布，再讲你的判断。"
+      ],
+      "recommendedFormat": {
+        "duration": "45-75秒",
+        "structure": "官方节目 → 三类玩家问题 → 发布前核对清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目",
+          "url": "https://www.zhihu.com/question/2112288864341696836",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目",
+          "url": "https://www.bilibili.com/video/BV1eTkxzQEo7",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "star-bloom-launch-first-day",
+      "rank": 6,
+      "title": "《星布谷地》开服同上抖音与知乎：新游创作者可做首日体验的证据化评测",
+      "brief": "抖音的开服与攻略词条、知乎的首日成绩讨论同时出现。适合把服务器体验、玩法循环与商业化感受分栏记录，不把个体体验扩写为全体结论。",
+      "category": "游戏",
+      "momentum": "rising",
+      "urgency": "now",
+      "heat": 86,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 91,
       "lifeFit": 70,
+      "questionDensity": 88,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 8,
+          "score": 86,
+          "trend": "上榜"
+        },
+        {
+          "id": "zhihu",
+          "rank": 23,
+          "score": 56,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "星布谷地",
+        "开服",
+        "首日体验"
+      ],
+      "mathAngles": [
+        "首日体验样本的局限",
+        "玩法、性能与付费观察的分栏记录"
+      ],
+      "hooks": [
+        "新游首日评测，别只剩“好玩/不好玩”。",
+        "把你亲测的和听说的分开。"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜背景 → 实测维度 → 样本与版本声明"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目",
+          "url": "https://www.zhihu.com/question/2112112837292209110",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "ai-portrait-consent-and-credit",
+      "rank": 7,
+      "title": "AI 写真争议横跨百度与知乎：创作者可讲授权、署名与平台传播边界",
+      "brief": "百度与知乎都出现与 AI 写真、素材使用有关的讨论标题。适合以案例为入口讲清照片来源、生成授权、署名和平台规则；个案事实需查当事方回应。",
+      "category": "创作与版权",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 84,
+      "crossPlatform": 2,
+      "mathFit": 92,
+      "visualFit": 89,
+      "lifeFit": 82,
+      "questionDensity": 94,
+      "priority": 91,
+      "platforms": [
+        {
+          "id": "zhihu",
+          "rank": 24,
+          "score": 54,
+          "trend": "热议"
+        },
+        {
+          "id": "baidu",
+          "rank": 19,
+          "score": 64,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "AI写真",
+        "授权",
+        "署名"
+      ],
+      "mathAngles": [
+        "素材来源与生成流程的可追溯性",
+        "个案叙事中的当事方回应与法律判断"
+      ],
+      "hooks": [
+        "AI 图能不能发，先别漏掉“图从哪来”。",
+        "一张图的授权链，该怎么讲清楚？"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜案例 → 权利链条 → 发布前自查表"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "知乎热榜条目",
+          "url": "https://www.zhihu.com/question/2111546754600657359",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目",
+          "url": "https://m.baidu.com/s?word=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "sleep-health-headlines-check",
+      "rank": 8,
+      "title": "睡眠与营养问题同上微博、百度：健康创作者可做“热搜标题的证据体检”",
+      "brief": "微博出现长期睡眠不足相关词条，百度出现睡前饮食与维生素 D 话题。内容可围绕共识、个体差异与就医边界展开，不能据热榜标题作诊断或给药。",
+      "category": "健康生活",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 78,
+      "crossPlatform": 2,
+      "mathFit": 93,
+      "visualFit": 70,
+      "lifeFit": 96,
       "questionDensity": 91,
       "priority": 85,
       "platforms": [
         {
           "id": "weibo",
-          "rank": 8,
-          "score": 93,
-          "trend": "高位"
+          "rank": 28,
+          "score": 46,
+          "trend": "热议"
         },
         {
           "id": "baidu",
-          "rank": 39,
-          "score": 62,
-          "trend": "上榜"
-        },
-        {
-          "id": "zhihu",
-          "rank": 21,
-          "score": 80,
+          "rank": 8,
+          "score": 86,
           "trend": "上榜"
         }
       ],
       "keywords": [
-        "GTA6",
-        "本地化",
-        "版本信息"
+        "睡眠",
+        "营养",
+        "健康科普"
       ],
       "mathAngles": [
-        "截图证据的来源链",
-        "版本、地区与翻译的区别"
+        "相关性和因果性的区别",
+        "健康建议的适用范围与转诊提示"
       ],
       "hooks": [
-        "一张游戏截图，怎样才算可核验？",
-        "争议越大，越要先找版本号和原始来源。"
+        "健康热搜能不能直接照着做？",
+        "先给标题做一次“证据体检”。"
       ],
       "recommendedFormat": {
-        "duration": "45-75秒",
-        "structure": "三榜话题 → 证据链 → 版本核验方法"
+        "duration": "60-90秒",
+        "structure": "热榜标题 → 证据等级 → 安全表达与就医提示"
       },
       "factStatus": "needs-review",
       "sources": [
         {
           "name": "微博热榜条目",
-          "url": "https://s.weibo.com/weibo?q=%23GTA6%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86%E5%90%8E%E4%BB%8D%E6%9C%AA%E4%BF%AE%E6%94%B9%23",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%9C%9F%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E8%BA%AB%E4%BD%93%E4%BC%9A%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%23",
           "type": "platform"
         },
         {
           "name": "百度热榜条目",
-          "url": "https://m.baidu.com/s?word=%E3%80%8AGTA6%E3%80%8B%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86&sa=fyb_news",
+          "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "school-safety-and-education-policy",
+      "rank": 9,
+      "title": "护学岗与体育课政策同上百度、知乎：教育创作者可对照政策目标与现场执行",
+      "brief": "百度出现护学岗与教育培养话题，知乎出现每天一节体育课讨论。适合先查政策全文及适用地区，再用家长、学生与学校三个视角解释执行差异。",
+      "category": "教育与家庭",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 83,
+      "crossPlatform": 2,
+      "mathFit": 89,
+      "visualFit": 75,
+      "lifeFit": 94,
+      "questionDensity": 90,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 27,
+          "score": 48,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "教育政策",
+        "校园安全",
+        "体育课"
+      ],
+      "mathAngles": [
+        "政策文本、适用范围与执行成本",
+        "多方视角下的需求冲突"
+      ],
+      "hooks": [
+        "一项教育政策，到了学校会变成什么？",
+        "别只读标题：先找政策原文。"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜问题 → 政策文本 → 三方执行场景"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度热榜条目",
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news",
           "type": "platform"
         },
         {
           "name": "知乎热榜条目",
-          "url": "https://www.zhihu.com/question/2106459781527617955",
+          "url": "https://www.zhihu.com/question/2111751735890928919",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
+      "updatedAt": "2026-12-04T20:08:30.895Z"
     },
     {
-      "id": "street-food-creator-format",
+      "id": "avengers-5-ticket-pricing",
       "rank": 10,
-      "title": "烤冷面教程与天津肉饼同日上榜：美食创作者可把“摊位流程”拍成可复用内容",
-      "brief": "B站烤冷面教程获百万播放标签，抖音天津卷馅肉饼也在榜。可用备料、节奏、成本和卫生条件做拆解，避免给出未经验证的经营承诺。",
-      "category": "美食与创业",
-      "momentum": "steady",
-      "urgency": "evergreen",
-      "heat": 78,
+      "title": "《复联5》预售与 IMAX 票价跨两榜：影视创作者可讲票价、排片与消费预期",
+      "brief": "抖音出现预售话题，百度同时出现 IMAX 票价和预售票房标题。适合把市场数据与观众感受分开，并在发布前核对院线平台的实时信息。",
+      "category": "影视娱乐",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 82,
       "crossPlatform": 2,
-      "mathFit": 84,
-      "visualFit": 93,
-      "lifeFit": 90,
-      "questionDensity": 79,
-      "priority": 84,
+      "mathFit": 85,
+      "visualFit": 90,
+      "lifeFit": 84,
+      "questionDensity": 84,
+      "priority": 86,
       "platforms": [
         {
-          "id": "bilibili",
-          "rank": 32,
-          "score": 69,
-          "trend": "上榜"
+          "id": "douyin",
+          "rank": 21,
+          "score": 60,
+          "trend": "热议"
         },
         {
-          "id": "douyin",
-          "rank": 47,
+          "id": "baidu",
+          "rank": 24,
           "score": 54,
-          "trend": "上榜"
+          "trend": "热议"
         }
       ],
       "keywords": [
-        "烤冷面",
-        "小吃",
-        "摆摊"
+        "复联5",
+        "预售",
+        "电影票价"
       ],
       "mathAngles": [
-        "流程镜头怎样服务教程理解",
-        "成本、时间与卫生条件的表达"
+        "票价、排片与票房不是同一指标",
+        "预售热度与最终口碑的区分"
       ],
       "hooks": [
-        "一份街头小吃视频，怎么拍得既香又有用？",
-        "镜头里最值得交代的不是“秘方”。"
+        "一张票超过 200 元，讨论的其实是什么？",
+        "预售数字能说明哪些，不能说明哪些？"
       ],
       "recommendedFormat": {
         "duration": "45-75秒",
-        "structure": "成品钩子 → 备料流程 → 条件与成本提示"
+        "structure": "热榜现象 → 三个市场指标 → 观众决策场景"
       },
       "factStatus": "needs-review",
       "sources": [
-        {
-          "name": "B站热榜条目",
-          "url": "https://www.bilibili.com/video/BV1FR1azREJk",
-          "type": "platform"
-        },
         {
           "name": "抖音热榜条目",
-          "url": "https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E5%8D%B7%E9%A6%85%E8%82%89%E9%A5%BC%E4%B9%9F%E5%A4%AA%E9%A6%99%E4%BA%86%E5%90%A7",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
-    },
-    {
-      "id": "everyday-science-explainers",
-      "rank": 11,
-      "title": "“不飞溅小便池”与 DMSO 问题同日上榜：科普创作者可从怪现象讲实验方法",
-      "brief": "两个 B 站科学/发明类视频同时在榜。适合将夸张标题还原成可重复的问题、变量和局限，而不是把单一演示扩成通用结论。",
-      "category": "科学科普",
-      "momentum": "steady",
-      "urgency": "evergreen",
-      "heat": 76,
-      "crossPlatform": 1,
-      "mathFit": 95,
-      "visualFit": 88,
-      "lifeFit": 82,
-      "questionDensity": 93,
-      "priority": 83,
-      "platforms": [
-        {
-          "id": "bilibili",
-          "rank": 36,
-          "score": 65,
-          "trend": "上榜"
-        }
-      ],
-      "keywords": [
-        "实验",
-        "DMSO",
-        "工程设计"
-      ],
-      "mathAngles": [
-        "演示与可重复实验的区别",
-        "变量、对照与适用范围"
-      ],
-      "hooks": [
-        "一个“永不飞溅”的标题，实验上要过几关？",
-        "科普视频最该讲清的，往往是它没测什么。"
-      ],
-      "recommendedFormat": {
-        "duration": "60-90秒",
-        "structure": "现象钩子 → 变量/对照 → 局限说明"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "B站热榜条目",
-          "url": "https://www.bilibili.com/video/BV1DKkkz4EHN",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E9%A2%84%E5%94%AE%E5%BC%80%E5%90%AF",
           "type": "platform"
         },
         {
-          "name": "B站热榜条目",
-          "url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+          "name": "百度热榜条目",
+          "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8BIMAX%E7%A5%A8%E4%BB%B7%E7%A0%B4200%E5%85%83&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
+      "updatedAt": "2026-12-04T20:08:30.895Z"
     },
     {
-      "id": "travel-photo-poetry",
-      "rank": 12,
-      "title": "旅行出片与古诗词影像占据小红书前列：旅拍创作者可从姿势教程升级为地方叙事",
-      "brief": "小红书公开聚合快照中的旅行与古诗词话题居前，但快照时间较早，不能当作实时趋势。可作为常青选题灵感，发布前应重新核对平台热度。",
+      "id": "travel-poetry-image-storytelling",
+      "rank": 11,
+      "title": "旅行出片与古诗词影像仍在小红书前列：旅拍创作者可从“机位”升级为“地方叙事”",
+      "brief": "小红书公开聚合快照中的旅行拍照与古诗词影像话题居前，抖音也有自然景观词条。由于小红书为受限快照，适合作常青灵感，发布前需重新核对实时热度。",
       "category": "旅行与摄影",
       "momentum": "steady",
       "urgency": "evergreen",
-      "heat": 71,
-      "crossPlatform": 1,
-      "mathFit": 77,
-      "visualFit": 97,
+      "heat": 73,
+      "crossPlatform": 2,
+      "mathFit": 78,
+      "visualFit": 98,
       "lifeFit": 86,
-      "questionDensity": 76,
-      "priority": 80,
+      "questionDensity": 78,
+      "priority": 81,
       "platforms": [
         {
           "id": "xiaohongshu",
           "rank": 1,
           "score": 100,
           "trend": "高位"
+        },
+        {
+          "id": "douyin",
+          "rank": 10,
+          "score": 82,
+          "trend": "上榜"
         }
       ],
       "keywords": [
@@ -811,16 +822,16 @@
         "地方叙事"
       ],
       "mathAngles": [
-        "姿势模板与场景故事的差别",
-        "拍摄路线的叙事节奏"
+        "机位模板和故事线索的差别",
+        "素材采集、地理信息与叙事节奏"
       ],
       "hooks": [
-        "旅行照除了“同款姿势”，还能留下什么？",
-        "用一首诗找路，而不是只找机位。"
+        "旅行照除了同款姿势，还能留下什么？",
+        "用一个地方线索，带观众走完一段路。"
       ],
       "recommendedFormat": {
         "duration": "45-75秒",
-        "structure": "常见模板 → 地方线索 → 路线/镜头设计"
+        "structure": "常见拍法 → 地方线索 → 三镜头叙事模板"
       },
       "factStatus": "needs-review",
       "sources": [
@@ -830,12 +841,73 @@
           "type": "platform"
         },
         {
-          "name": "小红书热榜条目",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD&type=51",
+          "name": "抖音热榜条目",
+          "url": "https://www.douyin.com/search/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%86%AC%E6%97%A5%E4%B8%8D%E5%86%BB%E6%B2%B3%E5%A5%87%E6%99%AF",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-03T20:05:34.998Z"
+      "updatedAt": "2026-12-04T20:08:30.895Z"
+    },
+    {
+      "id": "home-cooking-content-format",
+      "rank": 12,
+      "title": "日常美食教程跨小红书、知乎、B站：美食创作者可把“好吃”拍成可复现流程",
+      "brief": "小红书出现日常美食教程，知乎有家常菜讨论。适合围绕食材、步骤、火候和失败点组织镜头，避免作无依据的健康或经营承诺。",
+      "category": "美食与生活",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 76,
+      "crossPlatform": 2,
+      "mathFit": 83,
+      "visualFit": 96,
+      "lifeFit": 95,
+      "questionDensity": 81,
+      "priority": 84,
+      "platforms": [
+        {
+          "id": "xiaohongshu",
+          "rank": 4,
+          "score": 94,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 28,
+          "score": 46,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "美食教程",
+        "家常菜",
+        "流程拍摄"
+      ],
+      "mathAngles": [
+        "把口感描述翻译为可操作步骤",
+        "时间、火候与失败点的镜头顺序"
+      ],
+      "hooks": [
+        "美食视频最值得交代的，往往不是“秘方”。",
+        "怎样让观众真的能跟着做出来？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-75秒",
+        "structure": "成品钩子 → 关键变量 → 失败点与替代方案"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "小红书热榜条目",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目",
+          "url": "https://www.zhihu.com/question/2013942175864473073",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-04T20:08:30.895Z"
     }
   ]
 }
