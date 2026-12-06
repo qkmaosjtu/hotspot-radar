@@ -1,0 +1,990 @@
+{
+  "schemaVersion": 1,
+  "dataMode": "live",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:41:59.226Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topicCount": 12,
+    "urgentCount": 3,
+    "crossPlatformCount": 11,
+    "formulaReadyCount": 12
+  },
+  "sourceStatus": [
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 48,
+      "updatedAt": "2026-12-05T20:42:56.627Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-05T20:42:56.627Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 30,
+      "updatedAt": "2026-12-05T20:42:56.627Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 10,
+      "updatedAt": "2026-12-05T20:42:56.627Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-05T20:42:56.627Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-05T20:42:56.627Z"
+    }
+  ],
+  "trendHistory": {
+    "times": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "series": {
+      "douyin": [
+        50,
+        50,
+        48,
+        49,
+        49,
+        49,
+        48
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "xiaohongshu": [
+        10,
+        10,
+        20,
+        20,
+        20,
+        10,
+        10
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "bilibili": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "fujian-tunnel-fire-safety",
+      "rank": 1,
+      "title": "福建隧道火情跨三榜：公共安全创作者可做“遇险时的第一分钟”",
+      "brief": "抖音、微博与百度均出现隧道火情及逃生相关词条。适合以权威应急指引为核验入口，做一条按时间顺序解释的安全内容；伤亡与事故责任等信息须以主管部门通报为准。",
+      "category": "公共安全",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 98,
+      "crossPlatform": 3,
+      "mathFit": 90,
+      "visualFit": 88,
+      "lifeFit": 96,
+      "questionDensity": 96,
+      "priority": 98,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 2,
+          "score": 98,
+          "trend": "高位"
+        },
+        {
+          "id": "weibo",
+          "rank": 6,
+          "score": 90,
+          "trend": "上榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 9,
+          "score": 84,
+          "trend": "上榜"
+        }
+      ],
+      "keywords": [
+        "隧道火情",
+        "逃生",
+        "应急"
+      ],
+      "mathAngles": [
+        "把“看到烟—判断—撤离—求助”拆成时间线",
+        "区分现场传闻、平台热词与部门通报"
+      ],
+      "hooks": [
+        "隧道起火时，最容易做错的第一步是什么？",
+        "别只转发事故：把逃生顺序讲清楚。"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜问题 → 权威指引核验 → 动画时间线"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目：隧道内起火应该怎么办",
+          "url": "https://www.douyin.com/search/%E9%9A%A7%E9%81%93%E5%86%85%E8%B5%B7%E7%81%AB%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E",
+          "type": "platform"
+        },
+        {
+          "name": "微博热榜条目：沈海高速隧道事故已致26人死亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目：国务院安委会对福建隧道火灾挂牌督办",
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "bitcoin-volatility-risk",
+      "rank": 2,
+      "title": "比特币下跌与沉睡地址被激活跨微博、知乎：金融创作者可讲风险信息怎样读",
+      "brief": "微博与知乎同时出现比特币下跌、沉睡地址激活及爆仓讨论。适合做信息素养内容：区分价格波动、链上地址活动与未经证实的因果归因，不把热榜讨论当投资建议。",
+      "category": "财经与风险",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 95,
+      "crossPlatform": 4,
+      "mathFit": 92,
+      "visualFit": 75,
+      "lifeFit": 82,
+      "questionDensity": 95,
+      "priority": 96,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 9,
+          "score": 84,
+          "trend": "上榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 20,
+          "score": 62,
+          "trend": "热议"
+        },
+        {
+          "id": "zhihu",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 25,
+          "score": 52,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "比特币",
+        "链上地址",
+        "波动",
+        "风险"
+      ],
+      "mathAngles": [
+        "用时间轴区分同日事件与因果关系",
+        "解释价格、成交与清算数据的不同含义"
+      ],
+      "hooks": [
+        "一个沉睡地址被激活，为什么不等于“有人在砸盘”？",
+        "热搜里的币圈暴跌，先看哪三类数据？"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜截面 → 数据概念卡片 → 风险边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博热榜条目：币圈继续崩盘",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%81%E5%9C%88%E7%BB%A7%E7%BB%AD%E5%B4%A9%E7%9B%98%23",
+          "type": "platform"
+        },
+        {
+          "name": "微博热榜条目：又有3550枚BTC被激活",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB%23",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目：比特币跌破 4.1 万美元，71个沉寂十六七年的地址被激活，合计3550枚BTC，哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2112653176428152060",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目：比特币一夜跌到 4.4 万，24 小时 51 万人爆仓，这波到底是谁在砸盘？",
+          "url": "https://www.zhihu.com/question/2112472991862998074",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "high-speed-rail-speed-and-fares",
+      "rank": 3,
+      "title": "400公里高铁讨论与商务座计价同现：出行创作者可拆“速度、票价、体验”",
+      "brief": "微博、百度和知乎分别出现高铁速度、列车设计及商务座计价讨论。内容可把技术指标、线路运营与乘客价格体验分开解释，具体车型、时速和票价应回到铁路部门信息核验。",
+      "category": "出行与工程",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 91,
+      "crossPlatform": 3,
+      "mathFit": 94,
+      "visualFit": 83,
+      "lifeFit": 91,
+      "questionDensity": 90,
+      "priority": 94,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 3,
+          "score": 96,
+          "trend": "高位"
+        },
+        {
+          "id": "baidu",
+          "rank": 3,
+          "score": 96,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 20,
+          "score": 62,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "高铁",
+        "时速",
+        "商务座",
+        "票价"
+      ],
+      "mathAngles": [
+        "用速度—时间—运力的关系解释指标差异",
+        "用单位价格与适用场景比较票价感受"
+      ],
+      "hooks": [
+        "“400公里时代”会怎样改变一次出行？",
+        "高铁更快，为什么票价问题更值得单讲？"
+      ],
+      "recommendedFormat": {
+        "duration": "75-120秒",
+        "structure": "热榜词条 → 指标澄清 → 通勤场景比较"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博热榜条目：高铁时速400公里时代要来了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E9%93%81%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目：世界最快高铁列车完成设计定型",
+          "url": "https://m.baidu.com/s?word=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_news",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目：短途蹭饭商务座将成历史，高铁商务座起步价100千米算，有车次30元商务座将涨至约200元，有何影响？",
+          "url": "https://www.zhihu.com/question/2112157116400247163",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "ai-generated-faces-and-training",
+      "rank": 4,
+      "title": "AI人脸为何“长得像”登知乎与B站：创作者可做生成内容的审美与边界",
+      "brief": "知乎出现 AI 剧人脸相似的讨论，B站热门内容也包含 AI 创作赛道。适合从提示词、数据分布、后期流程与审美模板切入；对具体模型训练来源或制作方行为不作无证推断。",
+      "category": "AI与创作",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 89,
+      "crossPlatform": 3,
+      "mathFit": 96,
+      "visualFit": 94,
+      "lifeFit": 80,
+      "questionDensity": 94,
+      "priority": 93,
+      "platforms": [
+        {
+          "id": "zhihu",
+          "rank": 8,
+          "score": 86,
+          "trend": "上榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "bilibili",
+          "rank": 11,
+          "score": 80,
+          "trend": "上榜"
+        }
+      ],
+      "keywords": [
+        "AI生成",
+        "人脸相似",
+        "创作",
+        "审美"
+      ],
+      "mathAngles": [
+        "用“训练分布—提示词—筛选”解释相似感",
+        "讨论创作风格与肖像边界，而非猜测单个案例"
+      ],
+      "hooks": [
+        "为什么不同AI剧的脸，会让人觉得像同一个人？",
+        "AI脸的“同质感”到底从哪一步开始？"
+      ],
+      "recommendedFormat": {
+        "duration": "60-90秒",
+        "structure": "热榜提问 → 生成流程示意 → 边界提醒"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "知乎热榜条目：为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
+          "url": "https://www.zhihu.com/question/2110839680786874920",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目：带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+          "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目：【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1t7kWzTEGk",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "space-aviation-public-interest",
+      "rank": 5,
+      "title": "小行星采样与航展舰机同热：航天军迷创作者可做“看展前的识图课”",
+      "brief": "抖音出现天问二号小行星采样词条，百度和知乎集中讨论航展舰机。适合用公开资料解释任务名称、展品类别和基础工程概念；涉军性能、试验和推测须避免超出可靠公开信息。",
+      "category": "航天与国防科普",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 89,
+      "crossPlatform": 3,
+      "mathFit": 95,
+      "visualFit": 97,
+      "lifeFit": 73,
+      "questionDensity": 91,
+      "priority": 92,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 3,
+          "score": 96,
+          "trend": "高位"
+        },
+        {
+          "id": "baidu",
+          "rank": 4,
+          "score": 94,
+          "trend": "高位"
+        },
+        {
+          "id": "zhihu",
+          "rank": 2,
+          "score": 98,
+          "trend": "高位"
+        }
+      ],
+      "keywords": [
+        "天问二号",
+        "航展",
+        "舰机",
+        "采样"
+      ],
+      "mathAngles": [
+        "用任务流程图解释“采样”包含哪些环节",
+        "把外观识别、公开参数与推测性解读分层"
+      ],
+      "hooks": [
+        "小行星采样，取到样本之后还要经历什么？",
+        "航展上最容易被看错的三类信息。"
+      ],
+      "recommendedFormat": {
+        "duration": "90秒",
+        "structure": "热榜画面 → 任务流程 → 公开信息边界"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目：天问二号首次成功开展小行星采样",
+          "url": "https://www.douyin.com/search/%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目：有参照物才知道万吨级导弹驱逐舰多大",
+          "url": "https://m.baidu.com/s?word=%E6%9C%89%E5%8F%82%E7%85%A7%E7%89%A9%E6%89%8D%E7%9F%A5%E9%81%93%E4%B8%87%E5%90%A8%E7%BA%A7%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E5%A4%9A%E5%A4%A7&sa=fyb_news",
+          "type": "platform"
+        },
+        {
+          "name": "知乎热榜条目：183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？",
+          "url": "https://www.zhihu.com/question/2112470424575648178",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "drama-awards-and-fandom",
+      "rank": 6,
+      "title": "《逐玉》年度剧王跨三榜：影视创作者可做“奖项、榜单、口碑”分层解读",
+      "brief": "抖音、微博、百度都出现《逐玉》与尖叫之夜相关条目。适合从平台年度标签、活动奖项、观众二创与实际作品评价的差别切入，避免把粉丝讨论直接等同于行业结论。",
+      "category": "影视与娱乐",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 88,
+      "crossPlatform": 3,
+      "mathFit": 82,
+      "visualFit": 91,
+      "lifeFit": 84,
+      "questionDensity": 85,
+      "priority": 91,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 28,
+          "score": 46,
+          "trend": "热议"
+        },
+        {
+          "id": "weibo",
+          "rank": 7,
+          "score": 88,
+          "trend": "上榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 13,
+          "score": 76,
+          "trend": "上榜"
+        }
+      ],
+      "keywords": [
+        "逐玉",
+        "年度剧王",
+        "尖叫之夜",
+        "影视"
+      ],
+      "mathAngles": [
+        "区分平台标签、活动奖项与专业评价体系",
+        "观察热搜、切片与二创如何共同放大事件"
+      ],
+      "hooks": [
+        "“年度剧王”四个字，到底代表什么？",
+        "一场颁奖夜怎样把一部剧推回讨论中心？"
+      ],
+      "recommendedFormat": {
+        "duration": "60秒",
+        "structure": "三榜截面 → 标签拆解 → 作品讨论建议"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目：逐玉尖叫之夜年度剧王",
+          "url": "https://www.douyin.com/search/%E9%80%90%E7%8E%89%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B",
+          "type": "platform"
+        },
+        {
+          "name": "微博热榜条目：逐玉年度剧王",
+          "url": "https://s.weibo.com/weibo?q=%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目：爱奇艺年度剧王《逐玉》",
+          "url": "https://m.baidu.com/s?word=%E7%88%B1%E5%A5%87%E8%89%BA%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B%E3%80%8A%E9%80%90%E7%8E%89%E3%80%8B&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "animation-game-release-window",
+      "rank": 7,
+      "title": "《灵笼》联动、前瞻与新番集中上榜：ACG创作者可抓住“发布窗口”",
+      "brief": "抖音与B站出现《灵笼》相关内容，B站同时有新番导视和游戏PV。适合以预告、联动、上线和社区二创四类节点为线索做内容策划；档期和产品信息应以官方公告为准。",
+      "category": "动画与游戏",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 84,
+      "crossPlatform": 3,
+      "mathFit": 78,
+      "visualFit": 96,
+      "lifeFit": 78,
+      "questionDensity": 81,
+      "priority": 89,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 11,
+          "score": 80,
+          "trend": "上榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 14,
+          "score": 74,
+          "trend": "上榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 20,
+          "score": 62,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "灵笼",
+        "联动",
+        "PV",
+        "新番"
+      ],
+      "mathAngles": [
+        "用发布日历区分预告、联动与正式上线",
+        "拆解角色PV如何服务产品沟通"
+      ],
+      "hooks": [
+        "一条PV之后，创作者还能追哪三个节点？",
+        "“联动”不是一个词：它有哪几种内容节奏？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-60秒",
+        "structure": "热榜素材 → 发布节点图 → 选题清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音热榜条目：逆战未来灵笼联动给到夯",
+          "url": "https://www.douyin.com/search/%E9%80%86%E6%88%98%E6%9C%AA%E6%9D%A5%E7%81%B5%E7%AC%BC%E8%81%94%E5%8A%A8%E7%BB%99%E5%88%B0%E5%A4%AF",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目：【独家】《灵笼:落子无悔》前瞻PV",
+          "url": "https://www.bilibili.com/video/BV11k1CzaEBZ",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目：喂刚刚你有在偷看罢！2027年1月新番导视【泛式】",
+          "url": "https://www.bilibili.com/video/BV1VykYz6ETq",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "travel-poetry-visual-narrative",
+      "rank": 8,
+      "title": "古诗词里的中国与旅行出片同列：旅拍创作者可从姿势升级到叙事",
+      "brief": "小红书同时出现旅行拍照、古诗词影像和自然景观词条。适合用同一地点的远景、细节、人物与文字来讲“可复用的旅行叙事”，避免把单一景观热度误作目的地官方数据。",
+      "category": "旅行与影像",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 80,
+      "crossPlatform": 3,
+      "mathFit": 84,
+      "visualFit": 99,
+      "lifeFit": 90,
+      "questionDensity": 78,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "xiaohongshu",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 2,
+          "score": 98,
+          "trend": "高位"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 5,
+          "score": 92,
+          "trend": "高位"
+        }
+      ],
+      "keywords": [
+        "旅行拍照",
+        "古诗词",
+        "风景",
+        "影像"
+      ],
+      "mathAngles": [
+        "镜头顺序如何建立地点叙事",
+        "把“姿势教程”转化为可复用的分镜模板"
+      ],
+      "hooks": [
+        "旅行视频不靠摆拍，还能怎么讲一个地方？",
+        "一首古诗，怎样变成30秒的旅行分镜？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-75秒",
+        "structure": "成片对比 → 四镜头模板 → 文案落点"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "小红书热榜条目：用万能旅行拍照姿势美美出片",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "小红书热榜条目：耗时三年拍下古诗词里的中国",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "小红书热榜条目：定格这一刻的日照金山",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E6%A0%BC%E8%BF%99%E4%B8%80%E5%88%BB%E7%9A%84%E6%97%A5%E7%85%A7%E9%87%91%E5%B1%B1&type=51",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "home-cooking-repeatable-video",
+      "rank": 9,
+      "title": "日常美食教程与地方牛肉热视频并行：美食创作者可把“好吃”拍成可复现",
+      "brief": "小红书的日常美食教程和B站地方美食视频同时进入榜单。适合把食材、克数、火候、失败信号与成品判断拆成镜头，让观众获得能复做的流程，而不只停留在试吃反应。",
+      "category": "美食与生活",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 77,
+      "crossPlatform": 3,
+      "mathFit": 86,
+      "visualFit": 92,
+      "lifeFit": 95,
+      "questionDensity": 76,
+      "priority": 87,
+      "platforms": [
+        {
+          "id": "xiaohongshu",
+          "rank": 4,
+          "score": 94,
+          "trend": "高位"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 10,
+          "score": 82,
+          "trend": "上榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 30,
+          "score": 42,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "美食教程",
+        "地方美食",
+        "复现",
+        "流程"
+      ],
+      "mathAngles": [
+        "用变量表呈现克数、火候与时间",
+        "设计“失败信号”镜头降低复做门槛"
+      ],
+      "hooks": [
+        "一条美食视频，怎样让观众真的做得出来？",
+        "好吃之外，教程最该拍清楚的是什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-60秒",
+        "structure": "成品钩子 → 关键变量 → 失败避坑"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "小红书热榜条目：超日常美食教程速来 get",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "小红书热榜条目：蒸出了奶香爆米花馒头",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4&type=51",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目：在福建漳州诏安马路边吃极品卤牛肉，老板热情如火牛腩好吃到没朋友！宣判封顶#福建美食#漳州美食#诏安牛肉#春平牛肉",
+          "url": "https://www.bilibili.com/video/BV1X4kpz3E3z",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "table-tennis-match-storytelling",
+      "rank": 10,
+      "title": "国乒与中韩球员讨论上榜：体育创作者可把比分讲成可看懂的比赛故事",
+      "brief": "百度热榜同时出现国乒团体赛、球员表现及中韩选手互动。适合围绕比赛节点、技战术选择与镜头证据讲故事；比分、纪录和赛果应在发布前回查赛事官方信息。",
+      "category": "体育",
+      "momentum": "peak",
+      "urgency": "today",
+      "heat": 78,
+      "crossPlatform": 3,
+      "mathFit": 88,
+      "visualFit": 91,
+      "lifeFit": 82,
+      "questionDensity": 79,
+      "priority": 86,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 23,
+          "score": 56,
+          "trend": "热议"
+        },
+        {
+          "id": "baidu",
+          "rank": 31,
+          "score": 40,
+          "trend": "热议"
+        },
+        {
+          "id": "baidu",
+          "rank": 37,
+          "score": 30,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "乒乓球",
+        "国乒",
+        "比分",
+        "比赛"
+      ],
+      "mathAngles": [
+        "用回合与局分让观众理解比分变化",
+        "拆分赛后互动、场上表现与赛事结果"
+      ],
+      "hooks": [
+        "比分之外，这场球最值得回看的一个回合是什么？",
+        "体育短视频如何避免只报结果？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-75秒",
+        "structure": "关键回合 → 赛况图解 → 赛后核验"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度热榜条目：国乒8-1击败德国队",
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%B9%928-1%E5%87%BB%E8%B4%A5%E5%BE%B7%E5%9B%BD%E9%98%9F&sa=fyb_news",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目：王楚钦偶遇林诗栋火速下班",
+          "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%81%B6%E9%81%87%E6%9E%97%E8%AF%97%E6%A0%8B%E7%81%AB%E9%80%9F%E4%B8%8B%E7%8F%AD&sa=fyb_news",
+          "type": "platform"
+        },
+        {
+          "name": "百度热榜条目：韩国乒乓球运动员感谢中国球迷支持",
+          "url": "https://m.baidu.com/s?word=%E9%9F%A9%E5%9B%BD%E4%B9%92%E4%B9%93%E7%90%83%E8%BF%90%E5%8A%A8%E5%91%98%E6%84%9F%E8%B0%A2%E4%B8%AD%E5%9B%BD%E7%90%83%E8%BF%B7%E6%94%AF%E6%8C%81&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "family-aging-and-care",
+      "rank": 11,
+      "title": "“听见衰老”登微博榜首：生活创作者可做代际照护的具体沟通",
+      "brief": "微博热榜出现与母亲同住、感知衰老的叙事，B站也有以母亲与家常菜为核心的内容。适合从陪伴、照护协商和家庭记录讲起，避免将个体情绪经验泛化为医疗或心理结论。",
+      "category": "家庭与情感",
+      "momentum": "peak",
+      "urgency": "today",
+      "heat": 82,
+      "crossPlatform": 3,
+      "mathFit": 81,
+      "visualFit": 76,
+      "lifeFit": 98,
+      "questionDensity": 88,
+      "priority": 86,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 1,
+          "score": 100,
+          "trend": "高位"
+        },
+        {
+          "id": "weibo",
+          "rank": 10,
+          "score": 82,
+          "trend": "上榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 22,
+          "score": 58,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "衰老",
+        "家庭",
+        "陪伴",
+        "照护"
+      ],
+      "mathAngles": [
+        "用具体日常场景替代抽象说教",
+        "区分情感表达与医疗、心理建议"
+      ],
+      "hooks": [
+        "有些衰老不是看到的，是在日常声音里听见的。",
+        "如何把“关心父母”拍得不煽情也不空泛？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-60秒",
+        "structure": "生活细节 → 一句提问 → 可行动的陪伴建议"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博热榜条目：跟妈妈同住一个月听见衰老",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81",
+          "type": "platform"
+        },
+        {
+          "name": "微博热榜条目：终于懂了亲人离世是一辈子的潮湿",
+          "url": "https://s.weibo.com/weibo?q=%E7%BB%88%E4%BA%8E%E6%87%82%E4%BA%86%E4%BA%B2%E4%BA%BA%E7%A6%BB%E4%B8%96%E6%98%AF%E4%B8%80%E8%BE%88%E5%AD%90%E7%9A%84%E6%BD%AE%E6%B9%BF",
+          "type": "platform"
+        },
+        {
+          "name": "B站热榜条目：“烂大街的爱 不如妈妈炒的一盘菜 爱你老妈”",
+          "url": "https://www.bilibili.com/video/BV1vkkyz6EN4",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    },
+    {
+      "id": "livestream-commerce-authenticity",
+      "rank": 12,
+      "title": "“直播间爆单”贴片登百度：商业创作者可教观众识别增长叙事",
+      "brief": "百度热榜出现“直播间爆单”实际为贴片的讨论。适合从画面、来源、订单口径与可复验信息讲解商业内容识读；不对任何未列明主体作欺诈或违法判断。",
+      "category": "商业与媒介素养",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 76,
+      "crossPlatform": 1,
+      "mathFit": 91,
+      "visualFit": 82,
+      "lifeFit": 89,
+      "questionDensity": 90,
+      "priority": 85,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 19,
+          "score": 64,
+          "trend": "热议"
+        }
+      ],
+      "keywords": [
+        "直播电商",
+        "爆单",
+        "贴片",
+        "媒介素养"
+      ],
+      "mathAngles": [
+        "区分画面热闹与真实成交证据",
+        "用“来源—口径—可复核”框架读商业叙事"
+      ],
+      "hooks": [
+        "看到“爆单”画面，先别急着相信。",
+        "商业热搜里，哪几个数字最该追问？"
+      ],
+      "recommendedFormat": {
+        "duration": "45-60秒",
+        "structure": "热榜现象 → 三项核查 → 观众自检"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度热榜条目：“直播间爆单”实际是贴片",
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%9B%B4%E6%92%AD%E9%97%B4%E7%88%86%E5%8D%95%E2%80%9D%E5%AE%9E%E9%99%85%E6%98%AF%E8%B4%B4%E7%89%87&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-06T07:41:59.226Z"
+    }
+  ]
+}
