@@ -2,376 +2,878 @@
   "schemaVersion": 1,
   "dataMode": "live",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-13T20:03:03.056Z",
+  "generatedAt": "2026-12-14T19:58:40.341Z",
   "timezone": "Asia/Shanghai",
   "summary": {
     "topicCount": 12,
-    "urgentCount": 3,
-    "crossPlatformCount": 6,
-    "formulaReadyCount": 12
+    "urgentCount": 2,
+    "crossPlatformCount": 7,
+    "formulaReadyCount": 6
   },
   "sourceStatus": [
-    {"id": "douyin", "name": "抖音", "status": "fresh", "items": 49, "updatedAt": "2026-12-13T20:03:03.056Z"},
-    {"id": "weibo", "name": "微博", "status": "fresh", "items": 50, "updatedAt": "2026-12-13T20:03:03.056Z"},
-    {"id": "zhihu", "name": "知乎", "status": "partial", "items": 30, "updatedAt": "2026-12-13T20:03:03.056Z"},
-    {"id": "xiaohongshu", "name": "小红书", "status": "partial", "items": 10, "updatedAt": "2026-12-13T20:03:03.056Z"},
-    {"id": "baidu", "name": "百度", "status": "fresh", "items": 50, "updatedAt": "2026-12-13T20:03:03.056Z"},
-    {"id": "bilibili", "name": "B站", "status": "fresh", "items": 50, "updatedAt": "2026-12-13T20:03:03.056Z"}
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 49,
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 30,
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 10,
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    }
   ],
   "trendHistory": {
-    "times": ["2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"],
+    "times": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
     "series": {
-      "douyin": [48, 48, 48, 48, 49, 49, 49],
-      "weibo": [50, 50, 50, 50, 50, 50, 50],
-      "zhihu": [30, 30, 30, 30, 30, 30, 30],
-      "xiaohongshu": [10, 10, 10, 10, 10, 10, 10],
-      "baidu": [50, 50, 50, 50, 50, 50, 50],
-      "bilibili": [50, 50, 50, 50, 50, 50, 50]
+      "douyin": [
+        48,
+        48,
+        48,
+        48,
+        49,
+        49,
+        49
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "xiaohongshu": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        20
+      ],
+      "bilibili": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
     }
   },
   "topics": [
     {
-      "id": "sun-yingsha-championship-story",
+      "id": "gansu-quake-information-check",
       "rank": 1,
-      "title": "孙颖莎女单夺冠跨四榜：体育创作者可拆解一场决赛的连续叙事",
-      "brief": "冠军、赛果、世界排名与赛后情绪同时进入多个榜单。适合用赛前期待、比赛节点和赛后传播三层讲赛事，不以单一热搜标题代替完整赛况。",
-      "category": "体育与赛事",
+      "title": "会宁地震多榜高位：公共安全内容先做“信息怎么确认”",
+      "brief": "救援、震后夜晚与捐赠信息同时进入多份原榜。内容应把权威预警、伤情数字和互助渠道分开核验，避免转述未经确认的细节。",
+      "category": "公共安全与信息素养",
       "momentum": "peak",
       "urgency": "now",
-      "heat": 96,
-      "crossPlatform": 4,
-      "mathFit": 89,
-      "visualFit": 96,
-      "lifeFit": 84,
-      "questionDensity": 89,
-      "priority": 95,
+      "heat": 98,
+      "crossPlatform": 3,
+      "mathFit": 83,
+      "visualFit": 90,
+      "lifeFit": 92,
+      "questionDensity": 94,
+      "priority": 97,
       "platforms": [
-        {"id": "weibo", "rank": 2, "score": 100, "trend": "夺冠"},
-        {"id": "baidu", "rank": 7, "score": 97, "trend": "决赛赛果"},
-        {"id": "douyin", "rank": 8, "score": 95, "trend": "女单冠军"},
-        {"id": "zhihu", "rank": 27, "score": 73, "trend": "比赛评价"}
+        {
+          "id": "douyin",
+          "rank": 1,
+          "score": 99,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 19,
+          "score": 63,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 99,
+          "trend": "当日原榜"
+        }
       ],
-      "keywords": ["孙颖莎", "WTT", "乒乓球", "决赛", "体育传播"],
-      "mathAngles": ["用赛前、赛中、赛后三段时间线组织素材", "区分赛果、排名与情绪性内容，避免把它们混成同一结论"],
-      "hooks": ["一场决赛结束后，为什么热度还会继续走高？", "冠军消息之外，体育热点还能怎样讲得完整？"],
-      "recommendedFormat": {"duration": "60–90 秒", "structure": "榜单切片 → 赛事情节三段 → 可复用的体育叙事模板"},
+      "keywords": [
+        "会宁地震",
+        "应急信息",
+        "谣言辨别"
+      ],
+      "mathAngles": [
+        "按时间线拆分已确认与待确认信息",
+        "说明灾情数字的来源和更新时间",
+        "做一个可转发的正规求助与捐赠核验清单"
+      ],
+      "hooks": [
+        "灾害发生后，第一条该转什么？",
+        "同一条地震消息，怎样才算可核验？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "原榜信号 → 三步核验 → 权威信息入口"
+      },
       "factStatus": "needs-review",
       "sources": [
-        {"name": "百度热榜：孙颖莎4比3王艺迪夺得女单冠军", "url": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news", "type": "platform"},
-        {"name": "知乎热榜：WTT香港总决赛女单决赛讨论", "url": "https://www.zhihu.com/question/2115547109021837034", "type": "platform"}
+        {
+          "name": "抖音原榜：甘肃会宁救援持续进行中",
+          "url": "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E6%95%91%E6%8F%B4%E6%8C%81%E7%BB%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：会宁5.8级地震已安置甘肃受灾群众7525人",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E5%B7%B2%E5%AE%89%E7%BD%AE%E7%94%98%E8%82%83%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%977525%E4%BA%BA%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：习近平对甘肃会宁地震作出重要指示",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+          "type": "platform"
+        }
       ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
+      "updatedAt": "2026-12-14T19:58:40.341Z"
     },
     {
-      "id": "g20-explainer-framework",
+      "id": "g20-information-map",
       "rank": 2,
-      "title": "G20相关话题占三榜：时政创作者可先做一张“峰会信息地图”",
-      "brief": "G20的背景、举办地与参会消息被不同平台分别讨论。内容可用参与方、议题、会议进程和本国关联四格解释，所有即时进展应以权威发布为准。",
+      "title": "G20占多榜：国际议题创作者可先画一张峰会信息地图",
+      "brief": "G20 的会议、讲话与现场画面在抖音、微博和百度同时出现。适合用人物、议程、地点与可核验公开信息搭建低门槛背景图。",
       "category": "国际与公共议题",
       "momentum": "peak",
       "urgency": "now",
-      "heat": 94,
+      "heat": 95,
       "crossPlatform": 3,
-      "mathFit": 91,
-      "visualFit": 81,
-      "lifeFit": 70,
-      "questionDensity": 93,
-      "priority": 92,
+      "mathFit": 79,
+      "visualFit": 91,
+      "lifeFit": 73,
+      "questionDensity": 89,
+      "priority": 93,
       "platforms": [
-        {"id": "baidu", "rank": 1, "score": 100, "trend": "参会消息"},
-        {"id": "douyin", "rank": 2, "score": 99, "trend": "四个关键问题"},
-        {"id": "weibo", "rank": 3, "score": 96, "trend": "峰会科普"},
-        {"id": "weibo", "rank": 17, "score": 78, "trend": "迈阿密峰会"}
+        {
+          "id": "douyin",
+          "rank": 3,
+          "score": 95,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 3,
+          "score": 95,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 2,
+          "score": 97,
+          "trend": "当日原榜"
+        }
       ],
-      "keywords": ["G20", "峰会", "国际议题", "信息地图", "解释型内容"],
-      "mathAngles": ["用参与方、议题、时间与影响范围四格降低理解门槛", "把背景知识与即时新闻分开标注"],
-      "hooks": ["看G20新闻前，先补齐这四个坐标", "峰会报道很多，普通人怎样快速知道它在谈什么？"],
-      "recommendedFormat": {"duration": "75 秒", "structure": "三个榜单切口 → 四格信息地图 → 权威来源提示"},
+      "keywords": [
+        "G20",
+        "国际会议",
+        "信息地图"
+      ],
+      "mathAngles": [
+        "用一张图解释峰会的基本结构",
+        "区分现场画面、官方声明与媒体解读",
+        "把复杂议题翻译成普通人能问的三个问题"
+      ],
+      "hooks": [
+        "G20 到底在讨论什么？",
+        "一场国际峰会，怎么用60秒不讲乱？"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "峰会是什么 → 今日公开信号 → 关注信息源"
+      },
       "factStatus": "needs-review",
       "sources": [
-        {"name": "抖音热榜：四个关键问题带你了解G20", "url": "https://www.douyin.com/search/%E5%9B%9B%E4%B8%AA%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3G20", "type": "platform"},
-        {"name": "微博热搜：一起秒懂G20", "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20%23", "type": "platform"}
+        {
+          "name": "抖音原榜：带你了解二十国集团",
+          "url": "https://www.douyin.com/search/%E5%B8%A6%E4%BD%A0%E4%BA%86%E8%A7%A3%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：外媒聚焦G20中国方案",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：习近平出席G20峰会并发表重要讲话",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%8F%91%E8%A1%A8%E9%87%8D%E8%A6%81%E8%AE%B2%E8%AF%9D",
+          "type": "platform"
+        }
       ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
+      "updatedAt": "2026-12-14T19:58:40.341Z"
     },
     {
-      "id": "shandong-earthquake-information-boundary",
+      "id": "deepseek-release-literacy",
       "rank": 3,
-      "title": "山东地震进入三榜：应急内容先教“信息确认”，再谈感受与谣言",
-      "brief": "同一地震信息出现在抖音、微博和百度。适合做公共信息素养内容：时间、地点、震级、官方通报和个人感受必须分层，避免转发未核实的灾情描述。",
-      "category": "公共安全与信息素养",
-      "momentum": "rising",
-      "urgency": "now",
-      "heat": 91,
-      "crossPlatform": 3,
-      "mathFit": 95,
-      "visualFit": 65,
-      "lifeFit": 91,
-      "questionDensity": 98,
-      "priority": 91,
-      "platforms": [
-        {"id": "douyin", "rank": 6, "score": 98, "trend": "地震消息"},
-        {"id": "weibo", "rank": 10, "score": 93, "trend": "山东地震"},
-        {"id": "baidu", "rank": 19, "score": 82, "trend": "地点与震级"}
-      ],
-      "keywords": ["地震", "公共安全", "信息核验", "官方通报", "应急传播"],
-      "mathAngles": ["将事件信息拆成时间、地点、震级和来源四个可核验字段", "明确区分官方通报、目击描述和网络推测"],
-      "hooks": ["突发事件上热搜时，先确认哪四件事？", "一张表分清官方信息、现场感受与未经证实传言"],
-      "recommendedFormat": {"duration": "45–60 秒", "structure": "热榜提示 → 四字段核验法 → 官方渠道提醒"},
-      "factStatus": "needs-review",
-      "sources": [
-        {"name": "抖音热榜：山东济宁邹城发生3.3级地震", "url": "https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87", "type": "platform"},
-        {"name": "百度热榜：山东济宁邹城市发生3.3级地震", "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%B8%82%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news", "type": "platform"}
-      ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
-    },
-    {
-      "id": "ai-math-claims-verification",
-      "rank": 4,
-      "title": "AI数学突破传闻登知乎：科学创作者应先停在“待核验”的第一步",
-      "brief": "榜单中出现关于AI与重大数学猜想的强断言，但当前快照只证明这些说法正在被讨论，不足以证明研究结论本身。此选题只适合做论文、预印本、作者与同行评议的核验流程，不应转述为已证实突破。",
-      "category": "科学传播与AI",
+      "title": "DeepSeek新模型跨多榜：AI内容别只念跑分",
+      "brief": "模型发布、成本和跑分讨论在多个平台出现。可从“公告说了什么、演示能复现什么、第三方尚未证实什么”三层组织内容。",
+      "category": "AI与创作工具",
       "momentum": "rising",
       "urgency": "today",
-      "heat": 88,
-      "crossPlatform": 1,
-      "mathFit": 100,
-      "visualFit": 72,
-      "lifeFit": 64,
-      "questionDensity": 100,
-      "priority": 90,
+      "heat": 93,
+      "crossPlatform": 4,
+      "mathFit": 91,
+      "visualFit": 86,
+      "lifeFit": 82,
+      "questionDensity": 94,
+      "priority": 92,
       "platforms": [
-        {"id": "zhihu", "rank": 1, "score": 100, "trend": "数学断言"},
-        {"id": "zhihu", "rank": 16, "score": 85, "trend": "研究手稿"}
+        {
+          "id": "douyin",
+          "rank": 21,
+          "score": 59,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 10,
+          "score": 81,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "zhihu",
+          "rank": 1,
+          "score": 99,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 6,
+          "score": 89,
+          "trend": "当日原榜"
+        }
       ],
-      "keywords": ["AI", "数学", "预印本", "同行评议", "科学核验"],
-      "mathAngles": ["用主张、原始论文、作者声明、同行复核四层核验框架讲科学新闻", "将“被讨论”与“被证明”放在不同信息卡片中"],
-      "hooks": ["看到“AI攻克数学难题”，第一步不是转发", "一张图分清论文、预印本、新闻标题和正式结论"],
-      "recommendedFormat": {"duration": "60 秒", "structure": "热榜断言 → 四层核验框架 → 不下结论的示范"},
-      "factStatus": "blocked",
+      "keywords": [
+        "DeepSeek",
+        "模型发布",
+        "跑分",
+        "AI评测"
+      ],
+      "mathAngles": [
+        "公告、基准与真实任务分别能说明什么",
+        "设计一个普通人也能复现的小测试",
+        "解释速度、成本和可靠性为何不是同一指标"
+      ],
+      "hooks": [
+        "模型一发布，最容易被误读的三句话",
+        "跑分高，等于你手里的任务更好用吗？"
+      ],
+      "recommendedFormat": {
+        "duration": "60–100 秒",
+        "structure": "发布信号 → 三层证据 → 可复现实测"
+      },
+      "factStatus": "needs-review",
       "sources": [
-        {"name": "知乎热榜：关于“算术张量几何”的讨论", "url": "https://www.zhihu.com/question/2115281658421298540", "type": "platform"},
-        {"name": "知乎热榜：关于AI数学研究手稿的讨论", "url": "https://www.zhihu.com/question/2115266573271421948", "type": "platform"}
+        {
+          "name": "抖音原榜：DeepSeek更新Flash模型版本",
+          "url": "https://www.douyin.com/search/DeepSeek%E6%9B%B4%E6%96%B0Flash%E6%A8%A1%E5%9E%8B%E7%89%88%E6%9C%AC",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：DeepSeek正式发布新模型",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B%23",
+          "type": "platform"
+        },
+        {
+          "name": "知乎原榜：如何评价 Deepseek V4.1-Flash-1214？",
+          "url": "https://www.zhihu.com/question/2115879674416981763",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：“DeepSeek想要变成人了”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D",
+          "type": "platform"
+        }
       ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
+      "updatedAt": "2026-12-14T19:58:40.341Z"
     },
     {
-      "id": "ai-travel-video-workflow",
+      "id": "consumption-tax-household-ledger",
+      "rank": 4,
+      "title": "消费税调整进多榜：把政策词翻成家庭账本",
+      "brief": "小汽车、珠宝等消费税讨论在微博和知乎同时出现。适合只基于正式文本解释“谁缴、在哪个环节缴、与零售价有什么区别”。",
+      "category": "消费与个人财务",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 89,
+      "crossPlatform": 2,
+      "mathFit": 89,
+      "visualFit": 75,
+      "lifeFit": 91,
+      "questionDensity": 91,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 5,
+          "score": 91,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "zhihu",
+          "rank": 3,
+          "score": 95,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "消费税",
+        "汽车",
+        "珠宝",
+        "家庭账本"
+      ],
+      "mathAngles": [
+        "用商品价格链解释征收环节",
+        "区分政策发布时间、生效时间与价格影响",
+        "列出查阅正式文件时该看的字段"
+      ],
+      "hooks": [
+        "消费税调整，为什么不能直接等同于涨价？",
+        "一张家庭账本看懂征收环节"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "原榜问题 → 价格链示意 → 正式文本核验"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：买车买首饰消费税新规来了",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23",
+          "type": "platform"
+        },
+        {
+          "name": "知乎原榜：明年起消费税部分应税消费品征收环节后移，涵盖小汽车、珠宝玉石等品目，哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2115841419592180054",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "winter-travel-shot-list",
       "rank": 5,
-      "title": "AI文旅宣传片两榜出现：创作者可把“实测”拆成可复现工作流",
-      "brief": "同一AI文旅宣传片话题出现在抖音和百度。适合展示提示词、素材授权、生成失败、人工剪辑和交付标准，避免把一次演示写成对工具能力的普遍承诺。",
+      "title": "冰雪内容走高：旅行创作者把“出片”做成可执行镜头表",
+      "brief": "哈尔滨大雪人、日照金山和赛里木湖等冬季景观同时上榜。与其只堆氛围，不如把天气窗口、机位、装备和安全提示做成路线化内容。",
+      "category": "旅行与生活方式",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 86,
+      "crossPlatform": 2,
+      "mathFit": 73,
+      "visualFit": 98,
+      "lifeFit": 85,
+      "questionDensity": 82,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 4,
+          "score": 93,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "xiaohongshu",
+          "rank": 5,
+          "score": 91,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "冰雪旅行",
+        "哈尔滨",
+        "日照金山",
+        "拍摄攻略"
+      ],
+      "mathAngles": [
+        "按光线和天气拆镜头窗口",
+        "把路线、预算和装备写成选择表",
+        "明确景区规则与低温安全边界"
+      ],
+      "hooks": [
+        "冬季风景片，真正决定出片的不是滤镜",
+        "把旅行照拍好：先看这张镜头表"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜画面 → 时间/机位表 → 安全与规则"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：哈尔滨网红大雪人限定回归",
+          "url": "https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E9%99%90%E5%AE%9A%E5%9B%9E%E5%BD%92",
+          "type": "platform"
+        },
+        {
+          "name": "小红书原榜：定格这一刻的日照金山",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E6%A0%BC%E8%BF%99%E4%B8%80%E5%88%BB%E7%9A%84%E6%97%A5%E7%85%A7%E9%87%91%E5%B1%B1&type=51",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "power-bank-flight-rules",
+      "rank": 6,
+      "title": "充电宝乘机规则受关注：出行内容做一张登机前核验卡",
+      "brief": "民航局拟升级充电宝乘机要求进入抖音前列。可提醒观众以承运航司和机场公告为准，并说明容量标识、携带位置和临时规定的差别。",
+      "category": "出行与消费",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 84,
+      "crossPlatform": 1,
+      "mathFit": 78,
+      "visualFit": 78,
+      "lifeFit": 93,
+      "questionDensity": 87,
+      "priority": 87,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 6,
+          "score": 89,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "充电宝",
+        "航空出行",
+        "登机规则"
+      ],
+      "mathAngles": [
+        "把容量单位与常见标识讲清楚",
+        "区分安检规则、航司规则与目的地规则",
+        "提供出发前核验顺序"
+      ],
+      "hooks": [
+        "带充电宝上飞机，出门前只查这一张卡",
+        "规则更新时，别只看标题"
+      ],
+      "recommendedFormat": {
+        "duration": "30–60 秒",
+        "structure": "原榜提醒 → 三项检查 → 官方查询入口"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：民航局拟升级充电宝乘机要求",
+          "url": "https://www.douyin.com/search/%E6%B0%91%E8%88%AA%E5%B1%80%E6%8B%9F%E5%8D%87%E7%BA%A7%E5%85%85%E7%94%B5%E5%AE%9D%E4%B9%98%E6%9C%BA%E8%A6%81%E6%B1%82",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "bank-wealth-management-drawdown",
+      "rank": 7,
+      "title": "银行理财回撤上榜：个人财务内容先拆“净值为什么会动”",
+      "brief": "“银行理财大面积回撤”进入百度榜。适合用风险等级、底层资产、持有期限与净值波动解释产品，不把单日变化写成确定性收益结论。",
+      "category": "个人财务",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 81,
+      "crossPlatform": 1,
+      "mathFit": 92,
+      "visualFit": 74,
+      "lifeFit": 90,
+      "questionDensity": 93,
+      "priority": 86,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 14,
+          "score": 73,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "银行理财",
+        "净值",
+        "回撤",
+        "风险"
+      ],
+      "mathAngles": [
+        "用一条净值曲线解释回撤",
+        "区分产品风险、市场波动和个人流动性需求",
+        "列出投资者该从产品说明书核对的字段"
+      ],
+      "hooks": [
+        "理财净值跌了，先别问会不会回本",
+        "回撤不是一个词，是四个不同的问题"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "榜单信号 → 净值机制 → 风险核对清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：银行理财大面积回撤",
+          "url": "https://www.baidu.com/s?wd=%E9%93%B6%E8%A1%8C%E7%90%86%E8%B4%A2%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%9B%9E%E6%92%A4",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "anti-inflammatory-bundle-claims",
+      "rank": 8,
+      "title": "“抗炎三件套”走红：健康创作者应先拆广告词与证据",
+      "brief": "“山姆399元的抗炎三件套”出现在百度原榜。可用成分、剂量、适用人群和证据等级逐项追问，避免把流行消费直接包装成医疗建议。",
+      "category": "健康与消费辨识",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 80,
+      "crossPlatform": 1,
+      "mathFit": 86,
+      "visualFit": 84,
+      "lifeFit": 89,
+      "questionDensity": 94,
+      "priority": 85,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 18,
+          "score": 65,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "抗炎",
+        "营养补充剂",
+        "健康消费",
+        "证据等级"
+      ],
+      "mathAngles": [
+        "把营销表述拆成可检验的健康主张",
+        "说明观察研究与因果证据的差别",
+        "明确需咨询医生或药师的情况"
+      ],
+      "hooks": [
+        "“抗炎”两个字，到底是功效还是广告？",
+        "健康爆款，先过这四道证据关"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热词 → 主张拆解 → 证据与风险提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：山姆399元的抗炎三件套火了",
+          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "ai-animation-prompt-benchmark",
+      "rank": 9,
+      "title": "同提示词动画对比受关注：AI创作者做一次公平盲测",
+      "brief": "B站出现同一提示词交给不同模型制作动画的对比。适合把提示词、生成次数、后期干预和评判标准公开，让“谁更好”变成可复验的制作实验。",
       "category": "创作工具与AI",
       "momentum": "rising",
       "urgency": "today",
-      "heat": 85,
-      "crossPlatform": 2,
-      "mathFit": 92,
-      "visualFit": 95,
-      "lifeFit": 78,
-      "questionDensity": 93,
-      "priority": 88,
-      "platforms": [
-        {"id": "douyin", "rank": 9, "score": 95, "trend": "实测文旅宣传片"},
-        {"id": "baidu", "rank": 12, "score": 90, "trend": "AI创作工具"}
-      ],
-      "keywords": ["AI视频", "文旅宣传片", "创作流程", "提示词", "素材授权"],
-      "mathAngles": ["将一次成片拆成输入、生成、筛选、剪辑和审核五步", "公开失败样本与人工成本，让结果可比较"],
-      "hooks": ["AI做文旅片最该展示的，不是最终成片", "把一次“实测”拍成别人也能复现的流程"],
-      "recommendedFormat": {"duration": "60–90 秒", "structure": "热榜案例 → 五步工作流 → 失败片段 → 版权与交付提醒"},
-      "factStatus": "needs-review",
-      "sources": [
-        {"name": "抖音热榜：实测用GPT-6.3Astra做文旅宣传片", "url": "https://www.douyin.com/search/%E5%AE%9E%E6%B5%8B%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%96%87%E6%97%85%E5%AE%A3%E4%BC%A0%E7%89%87", "type": "platform"},
-        {"name": "百度热榜：用GPT-6.3Astra做文旅宣传片", "url": "https://m.baidu.com/s?word=%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%96%87%E6%97%85%E5%AE%A3%E4%BC%A0%E7%89%87&sa=fyb_news", "type": "platform"}
-      ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
-    },
-    {
-      "id": "parent-homework-emotion-plan",
-      "rank": 6,
-      "title": "陪孩子写作业情绪失控受关注：亲子创作者可先设计“暂停机制”",
-      "brief": "亲子辅导中的情绪问题进入知乎热榜。可从任务拆分、约定暂停词、反馈节奏和求助边界做服务型内容，不将个别家庭经历当作诊断或普遍规律。",
-      "category": "亲子与教育",
-      "momentum": "steady",
-      "urgency": "evergreen",
-      "heat": 79,
+      "heat": 78,
       "crossPlatform": 1,
       "mathFit": 90,
-      "visualFit": 74,
-      "lifeFit": 96,
-      "questionDensity": 94,
-      "priority": 86,
-      "platforms": [{"id": "zhihu", "rank": 2, "score": 100, "trend": "作业辅导"}],
-      "keywords": ["亲子", "作业辅导", "情绪管理", "暂停机制", "家庭沟通"],
-      "mathAngles": ["把一次辅导拆成任务、时长、休息和反馈四个变量", "用可执行的暂停规则替代临场硬扛"],
-      "hooks": ["陪写作业崩溃前，可以先约好哪一句暂停词？", "亲子辅导不只靠耐心：试试一套可执行的节奏表"],
-      "recommendedFormat": {"duration": "60 秒", "structure": "常见场景 → 四步暂停机制 → 家庭约定卡"},
+      "visualFit": 97,
+      "lifeFit": 77,
+      "questionDensity": 90,
+      "priority": 84,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 4,
+          "score": 93,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "AI动画",
+        "提示词",
+        "模型对比",
+        "盲测"
+      ],
+      "mathAngles": [
+        "固定变量并公开提示词版本",
+        "把生成、挑选和后期的成本分开记",
+        "用任务完成度而非单张截图评判"
+      ],
+      "hooks": [
+        "同一个提示词，模型对比怎样才公平？",
+        "别只看成片：AI动画盲测该记录什么"
+      ],
+      "recommendedFormat": {
+        "duration": "60–120 秒",
+        "structure": "实验规则 → 对比片段 → 可复验结论"
+      },
       "factStatus": "needs-review",
-      "sources": [{"name": "知乎热榜：陪孩子写作业如何避免情绪失控", "url": "https://www.zhihu.com/question/2114007911869556536", "type": "platform"}],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
+      "sources": [
+        {
+          "name": "B站原榜：【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？",
+          "url": "https://www.bilibili.com/video/BV1kVCyzWEAd",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
     },
     {
-      "id": "coffee-shop-demand-metrics",
-      "rank": 7,
-      "title": "好咖啡店与排队营销同榜：餐饮创作者可讲清“喜欢”与“复购”",
-      "brief": "关于咖啡店经营的问题进入知乎热榜。适合用位置、客单、复购、出品稳定性和传播成本解释经营观察，不把个例或主观体验包装成行业统计。",
-      "category": "餐饮与小生意",
+      "id": "heritage-forgery-visual-literacy",
+      "rank": 10,
+      "title": "“如何造假一件国宝”登榜：文博内容可讲真伪判断的证据链",
+      "brief": "B站文博向内容进入原榜。创作者可从材质、工艺、来源记录和检测边界讲解“证据链”，避免把戏剧化叙事写成具体鉴定结论。",
+      "category": "文化与知识传播",
       "momentum": "steady",
       "urgency": "evergreen",
-      "heat": 76,
-      "crossPlatform": 1,
-      "mathFit": 97,
-      "visualFit": 80,
-      "lifeFit": 91,
-      "questionDensity": 96,
-      "priority": 84,
-      "platforms": [{"id": "zhihu", "rank": 10, "score": 88, "trend": "咖啡店经营"}],
-      "keywords": ["咖啡店", "餐饮经营", "复购", "营销", "客单价"],
-      "mathAngles": ["用到店、转化、复购和口碑四段漏斗讨论经营", "区分产品偏好、客流和盈利，避免用排队感替代经营数据"],
-      "hooks": ["一家店被喜欢，为什么不等于它能活下去？", "咖啡店的排队，到底说明了什么、又没说明什么？"],
-      "recommendedFormat": {"duration": "75 秒", "structure": "热榜问题 → 四段经营漏斗 → 一家店的观察清单"},
-      "factStatus": "needs-review",
-      "sources": [{"name": "知乎热榜：品质咖啡店与营销店的经营讨论", "url": "https://www.zhihu.com/question/2106440494200918339", "type": "platform"}],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
-    },
-    {
-      "id": "auto-price-and-claim-check",
-      "rank": 8,
-      "title": "汽车价格与测试争议同榜：汽车内容先拆价格、口径与证据",
-      "brief": "车型降价、海外市场价格与充电测试争议同时被讨论。适合教观众区分指导价、成交价、地区政策、测试条件和当事方回应；不要根据热榜标题判断产品优劣。",
-      "category": "汽车与消费",
-      "momentum": "rising",
-      "urgency": "today",
-      "heat": 82,
-      "crossPlatform": 2,
-      "mathFit": 98,
-      "visualFit": 76,
-      "lifeFit": 88,
-      "questionDensity": 98,
-      "priority": 85,
-      "platforms": [
-        {"id": "weibo", "rank": 14, "score": 91, "trend": "车型价格"},
-        {"id": "zhihu", "rank": 11, "score": 89, "trend": "测试争议"},
-        {"id": "zhihu", "rank": 14, "score": 85, "trend": "海外降价"}
-      ],
-      "keywords": ["汽车价格", "测试口径", "消费决策", "新能源车", "证据核验"],
-      "mathAngles": ["建立指导价、成交价、金融方案与用车成本的四层价格卡", "比较测试视频时先对齐工况、路线和数据来源"],
-      "hooks": ["一条“降到26万”的热搜，离买车决策还差几步？", "汽车测试起争议时，先对齐哪三个条件？"],
-      "recommendedFormat": {"duration": "75–90 秒", "structure": "三类热榜标题 → 价格与证据两张卡 → 购车核验清单"},
-      "factStatus": "needs-review",
-      "sources": [
-        {"name": "微博热搜：奥迪A6L降至26万", "url": "https://s.weibo.com/weibo?q=%23%E5%A5%A5%E8%BF%AAA6L%E9%99%8D%E8%87%B326%E4%B8%87%23", "type": "platform"},
-        {"name": "知乎热榜：蔚来致歉与充电测试视频讨论", "url": "https://www.zhihu.com/question/2115418737289589134", "type": "platform"}
-      ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
-    },
-    {
-      "id": "household-budget-conversations",
-      "rank": 9,
-      "title": "婚后经济紧张与补贴讨论并列：生活创作者可做家庭现金流体检",
-      "brief": "家庭经济压力与消费补贴范围的讨论同时出现。适合以固定支出、可变支出、应急金和长期目标组织家庭预算，不对具体补贴政策或资格作未核验说明。",
-      "category": "家庭与个人理财",
-      "momentum": "steady",
-      "urgency": "today",
-      "heat": 78,
-      "crossPlatform": 2,
-      "mathFit": 99,
-      "visualFit": 70,
-      "lifeFit": 98,
-      "questionDensity": 92,
-      "priority": 83,
-      "platforms": [
-        {"id": "weibo", "rank": 23, "score": 81, "trend": "婚后经济"},
-        {"id": "zhihu", "rank": 5, "score": 94, "trend": "消费补贴"}
-      ],
-      "keywords": ["家庭预算", "现金流", "婚后经济", "消费补贴", "理财入门"],
-      "mathAngles": ["把家庭账本分为固定、可变、应急与目标四个账户", "政策新闻只作为预算复盘的提醒，资格和规则回到官方渠道确认"],
-      "hooks": ["结婚后觉得钱不够，先别急着怪收入", "一张四账户表，先把家庭现金流看清楚"],
-      "recommendedFormat": {"duration": "60–75 秒", "structure": "热榜提问 → 四账户模板 → 官方政策查询提醒"},
-      "factStatus": "needs-review",
-      "sources": [
-        {"name": "微博热搜：为什么婚后经济会更紧张", "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A9%9A%E5%90%8E%E7%BB%8F%E6%B5%8E%E4%BC%9A%E6%9B%B4%E7%B4%A7%E5%BC%A0", "type": "platform"},
-        {"name": "知乎热榜：2027年继续国补的讨论", "url": "https://www.zhihu.com/question/2114450159992160268", "type": "platform"}
-      ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
-    },
-    {
-      "id": "home-cleaning-risk-checklist",
-      "rank": 10,
-      "title": "机洗窗帘意外话题受关注：家居创作者可做“材质—承重—操作”清单",
-      "brief": "窗帘清洗相关热搜具有强生活场景感。可做家居安全检查单，强调不同安装方式、墙体条件和清洁方法差异，不把个案解释成通用因果。",
-      "category": "家居与生活方式",
-      "momentum": "rising",
-      "urgency": "today",
       "heat": 74,
       "crossPlatform": 1,
-      "mathFit": 87,
-      "visualFit": 86,
-      "lifeFit": 96,
-      "questionDensity": 85,
-      "priority": 80,
-      "platforms": [{"id": "weibo", "rank": 15, "score": 88, "trend": "窗帘清洗"}],
-      "keywords": ["窗帘", "家居安全", "清洁", "承重", "生活清单"],
-      "mathAngles": ["按材质、安装方式、承重和操作动作制作四项检查单", "提醒观众先阅读产品说明并在不确定时咨询专业人员"],
-      "hooks": ["洗窗帘前，别只看洗涤标签", "家居清洁里哪些动作可能同时改变承重条件？"],
-      "recommendedFormat": {"duration": "45–60 秒", "structure": "热榜场景 → 四项检查 → 不确定时的止步原则"},
-      "factStatus": "needs-review",
-      "sources": [{"name": "微博热搜：女子机洗窗帘后天塌了", "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%9C%BA%E6%B4%97%E7%AA%97%E5%B8%98%E5%90%8E%E5%A4%A9%E5%A1%8C%E4%BA%86%23", "type": "platform"}],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
-    },
-    {
-      "id": "health-headline-literacy",
-      "rank": 11,
-      "title": "肠道、睡眠与锻炼说法同榜：健康创作者应先教观众读证据等级",
-      "brief": "多条健康相关标题在微博集中出现。适合做“症状不等于诊断、科普不等于个体建议”的媒体素养内容；不应根据热搜标题给出筛查、治疗或运动处方。",
-      "category": "健康与科学素养",
-      "momentum": "steady",
-      "urgency": "today",
-      "heat": 73,
-      "crossPlatform": 1,
-      "mathFit": 98,
-      "visualFit": 68,
-      "lifeFit": 97,
-      "questionDensity": 99,
-      "priority": 81,
+      "mathFit": 88,
+      "visualFit": 93,
+      "lifeFit": 72,
+      "questionDensity": 88,
+      "priority": 79,
       "platforms": [
-        {"id": "weibo", "rank": 22, "score": 85, "trend": "肠道症状"},
-        {"id": "weibo", "rank": 32, "score": 76, "trend": "健康警示"},
-        {"id": "weibo", "rank": 36, "score": 70, "trend": "睡眠与锻炼"}
+        {
+          "id": "bilibili",
+          "rank": 19,
+          "score": 63,
+          "trend": "当日原榜"
+        }
       ],
-      "keywords": ["健康信息", "睡眠", "运动", "症状", "证据等级"],
-      "mathAngles": ["用研究类型、适用人群、风险信号和就医边界四项审视健康内容", "把“可能相关”和“确定因果”分开呈现"],
-      "hooks": ["健康热搜最需要补上的，往往不是更多建议", "看到“四个异常”这类标题，先问哪四个问题？"],
-      "recommendedFormat": {"duration": "60 秒", "structure": "三个标题并列 → 证据等级卡 → 就医与专业咨询边界"},
+      "keywords": [
+        "文物",
+        "鉴定",
+        "造假",
+        "证据链"
+      ],
+      "mathAngles": [
+        "展示鉴定需要的多类证据",
+        "解释图像观察与实验室检测的边界",
+        "提醒来源记录为何同样重要"
+      ],
+      "hooks": [
+        "一件器物的真伪，为什么不是凭眼缘？",
+        "文物鉴定真正要拼的，是证据链"
+      ],
+      "recommendedFormat": {
+        "duration": "60–100 秒",
+        "structure": "热门标题 → 四类证据 → 鉴定边界"
+      },
       "factStatus": "needs-review",
       "sources": [
-        {"name": "微博热搜：肠癌来临时上厕所会有4个异常", "url": "https://s.weibo.com/weibo?q=%23%E8%82%A0%E7%99%8C%E6%9D%A5%E4%B8%B4%E6%97%B6%E4%B8%8A%E5%8E%95%E6%89%80%E4%BC%9A%E6%9C%894%E4%B8%AA%E5%BC%82%E5%B8%B8%23", "type": "platform"},
-        {"name": "微博热搜：为什么睡眠不足反而建议锻炼", "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E5%8F%8D%E8%80%8C%E5%BB%BA%E8%AE%AE%E9%94%BB%E7%82%BC%23", "type": "platform"}
+        {
+          "name": "B站原榜：如何造假一件国宝？",
+          "url": "https://www.bilibili.com/video/BV1vzCtzaECm",
+          "type": "platform"
+        }
       ],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
+      "updatedAt": "2026-12-14T19:58:40.341Z"
     },
     {
-      "id": "city-happiness-indicator-story",
-      "rank": 12,
-      "title": "“最具幸福感城市”发布：城市创作者可追问指标如何影响生活感受",
-      "brief": "城市幸福感发布进入微博热搜。可将城市评价拆为指标来源、样本范围、主观感受和公共服务体验，避免只用一张榜单给城市下结论。",
-      "category": "城市与公共生活",
+      "id": "year-in-review-template",
+      "rank": 11,
+      "title": "年终回顾热度出现：把“我的2026”做成可参与的数据叙事",
+      "brief": "短视频年度回顾与B站年度总结都在原榜中。生活、品牌和知识创作者可用时间线、地图或个人数据生成模板，让观众能补齐自己的故事。",
+      "category": "年度内容与生活记录",
       "momentum": "rising",
       "urgency": "today",
-      "heat": 71,
-      "crossPlatform": 1,
-      "mathFit": 94,
-      "visualFit": 77,
-      "lifeFit": 94,
-      "questionDensity": 89,
-      "priority": 78,
-      "platforms": [{"id": "weibo", "rank": 1, "score": 100, "trend": "幸福感城市"}],
-      "keywords": ["城市幸福感", "城市观察", "指标", "公共服务", "生活体验"],
-      "mathAngles": ["追问指标来自何处、样本覆盖谁、如何加权", "用公共服务、通勤、住房与社区体验补充榜单叙事"],
-      "hooks": ["一座城市“幸福”到底是怎么算出来的？", "城市榜单发布后，比排名更值得问的三个问题"],
-      "recommendedFormat": {"duration": "60 秒", "structure": "热榜标题 → 三个指标问题 → 居民体验征集"},
+      "heat": 76,
+      "crossPlatform": 2,
+      "mathFit": 81,
+      "visualFit": 96,
+      "lifeFit": 91,
+      "questionDensity": 80,
+      "priority": 81,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 7,
+          "score": 87,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 2,
+          "score": 97,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "年度回顾",
+        "2026",
+        "短视频模板",
+        "个人数据"
+      ],
+      "mathAngles": [
+        "选择不侵犯隐私的个人数据",
+        "用时间线让故事有起伏",
+        "把模板设计成观众可二创的结构"
+      ],
+      "hooks": [
+        "别再把年终总结做成相册：试试一条时间线",
+        "我的2026，有哪些数字值得留下？"
+      ],
+      "recommendedFormat": {
+        "duration": "30–60 秒",
+        "structure": "年度热词 → 模板骨架 → 用户参与入口"
+      },
       "factStatus": "needs-review",
-      "sources": [{"name": "微博热搜：2026最具幸福感城市发布", "url": "https://s.weibo.com/weibo?q=%232026%E6%9C%80%E5%85%B7%E5%B9%B8%E7%A6%8F%E6%84%9F%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B8%83%23", "type": "platform"}],
-      "updatedAt": "2026-12-13T20:03:03.056Z"
+      "sources": [
+        {
+          "name": "抖音原榜：一条视频带你回顾2026",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E5%9B%9E%E9%A1%BE2026",
+          "type": "platform"
+        },
+        {
+          "name": "B站原榜：b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+          "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
+    },
+    {
+      "id": "game-launch-player-guide",
+      "rank": 12,
+      "title": "《白银之城》公测讨论：游戏创作者做“新手信息架构”",
+      "brief": "公测、剧情与角色养成内容分别出现在抖音、知乎和B站。适合按首日目标、资源优先级、版本信息和剧透边界做结构化攻略。",
+      "category": "游戏与社群内容",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 75,
+      "crossPlatform": 3,
+      "mathFit": 82,
+      "visualFit": 92,
+      "lifeFit": 77,
+      "questionDensity": 87,
+      "priority": 80,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 19,
+          "score": 63,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "zhihu",
+          "rank": 29,
+          "score": 43,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 25,
+          "score": 51,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "白银之城",
+        "公测",
+        "新手攻略",
+        "资源规划"
+      ],
+      "mathAngles": [
+        "把开服信息按重要性分层",
+        "区分实测、经验与版本后可能变化的判断",
+        "用资源表帮助新手避免信息过载"
+      ],
+      "hooks": [
+        "公测第一天，攻略到底先看哪三条？",
+        "游戏新手最缺的不是答案，而是信息顺序"
+      ],
+      "recommendedFormat": {
+        "duration": "60–90 秒",
+        "structure": "开服热榜 → 新手路径 → 更新与剧透提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：白银之城全球公测",
+          "url": "https://www.douyin.com/search/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%A8%E7%90%83%E5%85%AC%E6%B5%8B",
+          "type": "platform"
+        },
+        {
+          "name": "知乎原榜：《白银之城》正式公测上线！你的游玩体验如何？",
+          "url": "https://www.zhihu.com/question/2115900699707969749",
+          "type": "platform"
+        },
+        {
+          "name": "B站原榜：【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析",
+          "url": "https://www.bilibili.com/video/BV1DNCUzLEXD",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-14T19:58:40.341Z"
     }
   ]
 }
