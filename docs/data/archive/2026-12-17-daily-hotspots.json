@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "dataMode": "live",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T20:03:30.000Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topicCount": 12,
+    "urgentCount": 3,
+    "crossPlatformCount": 11,
+    "formulaReadyCount": 12
+  },
+  "sourceStatus": [
+    {"id": "douyin", "name": "抖音", "status": "fresh", "items": 49, "updatedAt": "2026-12-16T20:00:53.814Z"},
+    {"id": "weibo", "name": "微博", "status": "fresh", "items": 50, "updatedAt": "2026-12-16T20:00:53.814Z"},
+    {"id": "zhihu", "name": "知乎", "status": "partial", "items": 28, "updatedAt": "2026-12-16T20:00:53.814Z"},
+    {"id": "xiaohongshu", "name": "小红书", "status": "partial", "items": 10, "updatedAt": "2026-12-16T20:00:53.814Z"},
+    {"id": "baidu", "name": "百度", "status": "fresh", "items": 50, "updatedAt": "2026-12-16T20:00:53.814Z"},
+    {"id": "bilibili", "name": "B站", "status": "fresh", "items": 50, "updatedAt": "2026-12-16T20:00:53.814Z"}
+  ],
+  "trendHistory": {
+    "times": ["2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17"],
+    "series": {
+      "douyin": [48, 48, 48, 49, 49, 49, 49],
+      "weibo": [50, 50, 50, 50, 50, 50, 50],
+      "zhihu": [30, 30, 30, 30, 30, 30, 28],
+      "xiaohongshu": [10, 10, 10, 10, 10, 10, 10],
+      "baidu": [50, 50, 50, 50, 50, 20, 50],
+      "bilibili": [50, 50, 50, 50, 50, 50, 50]
+    }
+  },
+  "topics": [
+    {
+      "id": "avengers-five-audience-verdict",
+      "rank": 1,
+      "title": "《复联5》密集上榜：把“好不好看”拆成可复盘的观影判断",
+      "brief": "上映、口碑、评分与剧透讨论同时出现在五个平台。影视创作者可把第一波评价按剧情、角色、视效、情怀和预期管理分层，明确主观感受与可核验信息的边界。",
+      "category": "影视与娱乐",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 98,
+      "crossPlatform": 5,
+      "mathFit": 84,
+      "visualFit": 97,
+      "lifeFit": 90,
+      "questionDensity": 94,
+      "priority": 96,
+      "platforms": [
+        {"id": "douyin", "rank": 16, "score": 77, "trend": "当日原榜"},
+        {"id": "weibo", "rank": 4, "score": 93, "trend": "当日原榜"},
+        {"id": "zhihu", "rank": 7, "score": 87, "trend": "当日原榜"},
+        {"id": "baidu", "rank": 13, "score": 80, "trend": "当日原榜"},
+        {"id": "bilibili", "rank": 7, "score": 87, "trend": "当日原榜"}
+      ],
+      "keywords": ["复联5", "观后感", "电影口碑", "剧透边界"],
+      "mathAngles": ["把主观评价按维度可视化", "比较首映预期与实际体验", "标出剧透、传闻和已验证信息"],
+      "hooks": ["一部电影的“烂”或“好”，到底由谁决定？", "首批口碑涌来时，怎样做一条不带节奏的观后感？"],
+      "recommendedFormat": {"duration": "60–90 秒", "structure": "热榜切片 → 五维评价卡 → 无剧透结论"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "抖音原榜：复仇者联盟5正式上映", "url": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%AD%A3%E5%BC%8F%E4%B8%8A%E6%98%A0", "type": "platform"},
+        {"name": "微博原榜：复联5 滥用死亡", "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%20%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1", "type": "platform"},
+        {"name": "知乎原榜：复仇者联盟5豆瓣开分讨论", "url": "https://www.zhihu.com/question/2116605824663556729", "type": "platform"},
+        {"name": "B站原榜：复联5观后感", "url": "https://www.bilibili.com/video/BV1nJmUz6EvR", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "wuhan-snow-information-service",
+      "rank": 2,
+      "title": "武汉强降雪讨论集中：做一张“天气—出行—服务”信息卡",
+      "brief": "暴雪成因、积雪画面和雪天配送同时进入多个原榜。城市生活、气象和本地服务创作者可按预警、路况、公共交通、配送与出行选择组织内容，避免把单条网传消息当作全城结论。",
+      "category": "城市生活与公共信息",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 95,
+      "crossPlatform": 4,
+      "mathFit": 91,
+      "visualFit": 95,
+      "lifeFit": 96,
+      "questionDensity": 93,
+      "priority": 95,
+      "platforms": [
+        {"id": "douyin", "rank": 43, "score": 50, "trend": "当日原榜"},
+        {"id": "weibo", "rank": 13, "score": 80, "trend": "当日原榜"},
+        {"id": "zhihu", "rank": 5, "score": 90, "trend": "当日原榜"},
+        {"id": "baidu", "rank": 4, "score": 92, "trend": "当日原榜"}
+      ],
+      "keywords": ["武汉暴雪", "雨雪天气", "配送", "出行安全"],
+      "mathAngles": ["按时间线区分预报、实况与个人见闻", "把出行决策拆为风险与替代方案", "标注信息的城市范围和更新时间"],
+      "hooks": ["大雪天最有用的内容，不是一段雪景", "一张卡讲清：雪天到底先看什么信息？"],
+      "recommendedFormat": {"duration": "45–75 秒", "structure": "原榜信号 → 信息优先级 → 官方核验入口"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "知乎原榜：武汉这轮暴雪为什么下得又急又大", "url": "https://www.zhihu.com/question/2116110195482943765", "type": "platform"},
+        {"name": "百度原榜：武汉暴雪后又有暴雪", "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%90%8E%E5%8F%88%E6%9C%89%E6%9A%B4%E9%9B%AA&sa=fyb_news", "type": "platform"},
+        {"name": "微博原榜：外卖员回应雪天别点外卖", "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96%23", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "power-bank-rules-checklist",
+      "rank": 3,
+      "title": "充电宝规则三处上榜：出发前先做一次“证件式”核验",
+      "brief": "民航新规、充电宝标准变化和3C标识讨论同时出现。出行与消费创作者可讲清设备铭牌、承运方要求和临时规定不是同一件事；具体携带要求应在发布前以机场、航司或监管公告复核。",
+      "category": "出行与消费",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 92,
+      "crossPlatform": 3,
+      "mathFit": 88,
+      "visualFit": 82,
+      "lifeFit": 96,
+      "questionDensity": 93,
+      "priority": 93,
+      "platforms": [
+        {"id": "weibo", "rank": 2, "score": 96, "trend": "当日原榜"},
+        {"id": "zhihu", "rank": 9, "score": 83, "trend": "当日原榜"},
+        {"id": "baidu", "rank": 37, "score": 56, "trend": "当日原榜"}
+      ],
+      "keywords": ["充电宝", "民航", "3C", "新国标"],
+      "mathAngles": ["用核验顺序代替单句结论", "区分容量、标识和携带规则", "让观众保存可更新的检查卡"],
+      "hooks": ["有3C标识，为什么还要再查？", "带充电宝出门前，三步别省"],
+      "recommendedFormat": {"duration": "30–60 秒", "structure": "原榜提醒 → 三栏核验卡 → 官方查询提示"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "微博原榜：民航局回应充电宝新规", "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23", "type": "platform"},
+        {"name": "知乎原榜：充电宝三次标准变化讨论", "url": "https://www.zhihu.com/question/2116285932609594302", "type": "platform"},
+        {"name": "百度原榜：有了3C充电宝为何还需新国标", "url": "https://m.baidu.com/s?word=%E6%9C%89%E4%BA%863C+%E5%85%85%E7%94%B5%E5%AE%9D%E4%B8%BA%E4%BD%95%E8%BF%98%E9%9C%80%E2%80%9C%E6%96%B0%E5%9B%BD%E6%A0%87%E2%80%9D&sa=fyb_news", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "summit-news-reading-map",
+      "rank": 4,
+      "title": "峰会叙事密集出现：国际新闻内容可先画“信息关系图”",
+      "brief": "峰会、会晤、晚宴与现场解读分布于微博、知乎、百度和B站。时事创作者可把参与方、议题、来源、原话和评论拆开呈现，让观众看见同一事件中的事实层与解读层。",
+      "category": "时事与媒体素养",
+      "momentum": "peak",
+      "urgency": "today",
+      "heat": 90,
+      "crossPlatform": 4,
+      "mathFit": 92,
+      "visualFit": 91,
+      "lifeFit": 76,
+      "questionDensity": 94,
+      "priority": 90,
+      "platforms": [
+        {"id": "weibo", "rank": 3, "score": 95, "trend": "当日原榜"},
+        {"id": "zhihu", "rank": 1, "score": 98, "trend": "当日原榜"},
+        {"id": "baidu", "rank": 1, "score": 98, "trend": "当日原榜"},
+        {"id": "bilibili", "rank": 43, "score": 50, "trend": "当日原榜"}
+      ],
+      "keywords": ["峰会", "会晤", "国际新闻", "信息图"],
+      "mathAngles": ["用关系图区分人物、议题与来源", "把事实、转述与评论分层", "为每个结论留下可点击出处"],
+      "hooks": ["国际新闻太碎，先别急着站队", "一张图，读懂峰会报道里谁说了什么"],
+      "recommendedFormat": {"duration": "60–100 秒", "structure": "热榜对照 → 来源关系图 → 待核验清单"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "微博原榜：两场峰会中国主张如一", "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23", "type": "platform"},
+        {"name": "知乎原榜：中美元首会晤信息关注", "url": "https://www.zhihu.com/question/2116436456860395057", "type": "platform"},
+        {"name": "百度原榜：特朗普罕见点名台湾地区领导人", "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "ai-metric-literacy",
+      "rank": 5,
+      "title": "AI产品与性能词上榜：别把“日活、速度、跑分”混成一个结论",
+      "brief": "豆包工作日活、国产超节点、AI短片、DeepSeek推理速度与榜单分数均在当日原榜中出现。科技创作者可讲清用户规模、吞吐、基准测试和实际任务体验回答的是不同问题。",
+      "category": "科技与AI",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 89,
+      "crossPlatform": 3,
+      "mathFit": 98,
+      "visualFit": 94,
+      "lifeFit": 84,
+      "questionDensity": 96,
+      "priority": 91,
+      "platforms": [
+        {"id": "douyin", "rank": 6, "score": 89, "trend": "当日原榜"},
+        {"id": "zhihu", "rank": 8, "score": 85, "trend": "当日原榜"},
+        {"id": "bilibili", "rank": 8, "score": 85, "trend": "当日原榜"}
+      ],
+      "keywords": ["AI", "日活", "tokens/s", "基准测试", "AI短片"],
+      "mathAngles": ["给不同指标各自的分子和分母", "展示速度、质量与成本的取舍", "把产品声称和独立测评分开"],
+      "hooks": ["500 tokens/s 到底快在哪里？", "日活破千万和模型更强，是同一回事吗？"],
+      "recommendedFormat": {"duration": "60–120 秒", "structure": "热词拼图 → 指标拆解 → 可复验问题"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "抖音原榜：豆包工作日活突破1200万", "url": "https://www.douyin.com/search/%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E6%97%A5%E6%B4%BB%E7%AA%81%E7%A0%B41200%E4%B8%87", "type": "platform"},
+        {"name": "知乎原榜：DeepSeek逼近500 tokens/s讨论", "url": "https://www.zhihu.com/question/2116243809835152317", "type": "platform"},
+        {"name": "抖音原榜：全国产超节点刷新性能纪录", "url": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E4%BA%A7%E8%B6%85%E8%8A%82%E7%82%B9%E5%88%B7%E6%96%B0%E6%80%A7%E8%83%BD%E7%BA%AA%E5%BD%95", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "winter-travel-shot-plan",
+      "rank": 6,
+      "title": "冰雪目的地升温：旅行片用“时段—机位—安全”替代滤镜清单",
+      "brief": "哈尔滨、日照金山、赛里木湖与长白山等冬季景观同时出现。旅行创作者可把一条路线拆成到达窗口、拍摄位置、费用和低温安全提示，让观众能据此做自己的选择。",
+      "category": "旅行与生活方式",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 87,
+      "crossPlatform": 3,
+      "mathFit": 82,
+      "visualFit": 99,
+      "lifeFit": 88,
+      "questionDensity": 85,
+      "priority": 89,
+      "platforms": [
+        {"id": "douyin", "rank": 8, "score": 85, "trend": "当日原榜"},
+        {"id": "xiaohongshu", "rank": 5, "score": 90, "trend": "当日原榜"},
+        {"id": "baidu", "rank": 6, "score": 89, "trend": "当日原榜"}
+      ],
+      "keywords": ["冰雪旅行", "哈尔滨", "日照金山", "赛里木湖", "长白山"],
+      "mathAngles": ["把天气和光线放进时间轴", "用选择表对照交通、预算与装备", "把景区公告和安全边界放在成片里"],
+      "hooks": ["冬天出片，最重要的不是滤镜", "一份路线表，帮你避开旅行片最常见的空话"],
+      "recommendedFormat": {"duration": "45–75 秒", "structure": "原榜风景 → 三维路线表 → 安全与规则"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "抖音原榜：哈尔滨冰雪大世界正式开园", "url": "https://www.douyin.com/search/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%9B%AD", "type": "platform"},
+        {"name": "小红书原榜：定格这一刻的日照金山", "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E6%A0%BC%E8%BF%99%E4%B8%80%E5%88%BB%E7%9A%84%E6%97%A5%E7%85%A7%E9%87%91%E5%B1%B1&type=51", "type": "platform"},
+        {"name": "百度原榜：哈尔滨冰雪奇缘来了海量艾莎公主", "url": "https://m.baidu.com/s?word=%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A5%87%E7%BC%98%E6%9D%A5%E4%BA%86%E6%B5%B7%E9%87%8F%E8%89%BE%E8%8E%8E%E5%85%AC%E4%B8%BB&sa=fyb_news", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "esports-tournament-comeback",
+      "rank": 7,
+      "title": "刺激杯赛况刷屏：赛事内容要把“最后一把”讲成一条决策线",
+      "brief": "淘汰、追分、晋级争议和选手回应在抖音与微博形成连续讨论。电竞创作者可用局势、资源、时间和风险变化重放关键回合，而不只截取结果或情绪。",
+      "category": "电竞与赛事叙事",
+      "momentum": "peak",
+      "urgency": "now",
+      "heat": 86,
+      "crossPlatform": 2,
+      "mathFit": 94,
+      "visualFit": 96,
+      "lifeFit": 78,
+      "questionDensity": 91,
+      "priority": 88,
+      "platforms": [
+        {"id": "douyin", "rank": 4, "score": 93, "trend": "当日原榜"},
+        {"id": "weibo", "rank": 1, "score": 98, "trend": "当日原榜"}
+      ],
+      "keywords": ["和平精英", "刺激杯", "追分", "比赛复盘"],
+      "mathAngles": ["用时间线重放局势变化", "区分结果、可见信息与当时可选策略", "把高光回合放回整局上下文"],
+      "hooks": ["连追14分，到底改写了哪一步？", "别只剪高光：一场逆转该怎么复盘？"],
+      "recommendedFormat": {"duration": "45–90 秒", "structure": "关键片段 → 局势时间线 → 决策复盘"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "抖音原榜：白小纯和平精英刺激杯被淘汰", "url": "https://www.douyin.com/search/%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%E8%A2%AB%E6%B7%98%E6%B1%B0", "type": "platform"},
+        {"name": "微博原榜：白小纯咚咚最后一把连追14分", "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%9A%E5%92%9A%E6%9C%80%E5%90%8E%E4%B8%80%E6%8A%8A%E8%BF%9E%E8%BF%BD14%E5%88%86%23", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "health-claim-evidence-card",
+      "rank": 8,
+      "title": "控糖与脂肪肝话题走热：健康短内容先列“证据卡”",
+      "brief": "微博热榜中出现控糖食物和脂肪肝风险相关说法。健康创作者应把营销标签、风险提示、研究证据和个体诊疗明确分开；具体医学主张须补充权威指南或专业人士核验。",
+      "category": "健康与消费辨识",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 80,
+      "crossPlatform": 1,
+      "mathFit": 93,
+      "visualFit": 78,
+      "lifeFit": 94,
+      "questionDensity": 96,
+      "priority": 86,
+      "platforms": [{"id": "weibo", "rank": 23, "score": 67, "trend": "当日原榜"}],
+      "keywords": ["控糖", "脂肪肝", "健康传播", "证据等级"],
+      "mathAngles": ["把相关性与因果性分开", "说明单个标题不能替代个体诊断", "把证据来源、样本和限制做成卡片"],
+      "hooks": ["“巨升糖”四个字，能直接拿来做健康结论吗？", "健康标题很刺激，证据卡必须更清楚"],
+      "recommendedFormat": {"duration": "45–75 秒", "structure": "热词 → 主张拆解 → 证据与就医边界"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "微博原榜：看似在控糖实则巨升糖的食物", "url": "https://s.weibo.com/weibo?q=%23%E7%9C%8B%E4%BC%BC%E5%9C%A8%E6%8E%A7%E7%B3%96%E5%AE%9E%E5%88%99%E5%B7%A8%E5%8D%87%E7%B3%96%E7%9A%84%E9%A3%9F%E7%89%A9%23", "type": "platform"},
+        {"name": "微博原榜：脂肪肝发展到肝癌只有4步", "url": "https://s.weibo.com/weibo?q=%23%E8%84%82%E8%82%AA%E8%82%9D%E5%8F%91%E5%B1%95%E5%88%B0%E8%82%9D%E7%99%8C%E5%8F%AA%E6%9C%894%E6%AD%A5%23", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "viral-claim-verification",
+      "rank": 9,
+      "title": "捐款截图争议双榜出现：用“可核验链”替代情绪转发",
+      "brief": "同一类捐款截图争议出现在微博和百度。公共事件创作者可示范如何区分当事人声明、平台页面、支付凭证和二次转述，并避免在证据不足时扩大指控。",
+      "category": "公共议题与媒体素养",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 79,
+      "crossPlatform": 2,
+      "mathFit": 95,
+      "visualFit": 81,
+      "lifeFit": 87,
+      "questionDensity": 97,
+      "priority": 85,
+      "platforms": [
+        {"id": "weibo", "rank": 16, "score": 77, "trend": "当日原榜"},
+        {"id": "baidu", "rank": 38, "score": 55, "trend": "当日原榜"}
+      ],
+      "keywords": ["捐款", "截图", "事实核验", "网络传言"],
+      "mathAngles": ["把证据按来源强度排序", "记录时间、金额和主体是否可交叉验证", "区分提问、核验与定性指控"],
+      "hooks": ["一张捐款截图，能证明什么又不能证明什么？", "面对争议，先画证据链再下结论"],
+      "recommendedFormat": {"duration": "45–75 秒", "structure": "原榜争议 → 证据层级 → 安全表达边界"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "微博原榜：博主晒百万捐款截图实际捐一毛", "url": "https://s.weibo.com/weibo?q=%23%E5%8D%9A%E4%B8%BB%E6%99%92%E7%99%BE%E4%B8%87%E6%8D%90%E6%AC%BE%E6%88%AA%E5%9B%BE%E5%AE%9E%E9%99%85%E6%8D%90%E4%B8%80%E6%AF%9B%23", "type": "platform"},
+        {"name": "百度原榜：博主称向甘肃地震捐款100万实际捐1毛", "url": "https://m.baidu.com/s?word=%E5%8D%9A%E4%B8%BB%E7%A7%B0%E5%90%91%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%901%E6%AF%9B&sa=fyb_news", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "home-cooking-skill-ladder",
+      "rank": 10,
+      "title": "家常菜与刀工内容同现：零基础教学先设计一条技能阶梯",
+      "brief": "小红书美食教程、知乎家常菜提问和B站刀工入门内容共同上榜。美食创作者可以从工具安全、一个基础动作、两道练习菜到误区复盘设计系列，而不是一次塞满菜谱。",
+      "category": "美食与技能教学",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 77,
+      "crossPlatform": 3,
+      "mathFit": 87,
+      "visualFit": 94,
+      "lifeFit": 95,
+      "questionDensity": 86,
+      "priority": 84,
+      "platforms": [
+        {"id": "xiaohongshu", "rank": 4, "score": 92, "trend": "当日原榜"},
+        {"id": "zhihu", "rank": 25, "score": 55, "trend": "当日原榜"},
+        {"id": "bilibili", "rank": 14, "score": 75, "trend": "当日原榜"}
+      ],
+      "keywords": ["家常菜", "刀工", "美食教程", "零基础"],
+      "mathAngles": ["按难度和风险安排练习顺序", "把动作拆成可观察步骤", "用对照镜头展示常见错误"],
+      "hooks": ["零基础做菜，第一课不是背菜谱", "厨房小白最该先练的，是哪一个动作？"],
+      "recommendedFormat": {"duration": "45–90 秒", "structure": "痛点 → 技能阶梯 → 一次可练的动作"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "小红书原榜：超日常美食教程速来get", "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5%20get&type=51", "type": "platform"},
+        {"name": "知乎原榜：零基础做菜先学哪几道家常菜", "url": "https://www.zhihu.com/question/2068411724097643168", "type": "platform"},
+        {"name": "B站原榜：零基础学中餐第一课刀工入门", "url": "https://www.bilibili.com/video/BV1v6CDzFExM", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "year-end-personal-story-template",
+      "rank": 11,
+      "title": "年末节点提前出现：把年度总结做成观众能补写的个人叙事",
+      "brief": "年度总结、跨年和元旦请假讨论已经出现在短视频与社区内容中。生活、品牌和知识创作者可用时间线、地图或三项数据搭一个可参与模板，同时避免要求观众暴露不必要的私人信息。",
+      "category": "年度内容与生活记录",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 75,
+      "crossPlatform": 2,
+      "mathFit": 83,
+      "visualFit": 96,
+      "lifeFit": 92,
+      "questionDensity": 79,
+      "priority": 82,
+      "platforms": [
+        {"id": "douyin", "rank": 10, "score": 82, "trend": "当日原榜"},
+        {"id": "bilibili", "rank": 36, "score": 57, "trend": "当日原榜"}
+      ],
+      "keywords": ["年度总结", "跨年", "元旦", "个人数据"],
+      "mathAngles": ["选择不敏感的个人数据", "用时间线建立叙事起伏", "设计可复用而非同质化的模板"],
+      "hooks": ["年终总结别只放照片，试试这一条时间线", "你的2026，哪三个数字值得留下？"],
+      "recommendedFormat": {"duration": "30–60 秒", "structure": "年末热词 → 模板骨架 → 用户补写入口"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "抖音原榜：我的年度总结是吃好玩好", "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%98%AF%E5%90%83%E5%A5%BD%E7%8E%A9%E5%A5%BD", "type": "platform"},
+        {"name": "B站原榜：元旦休假请4休9讨论", "url": "https://www.bilibili.com/video/BV1pMC9zUEaa", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    },
+    {
+      "id": "sports-decision-replay",
+      "rank": 12,
+      "title": "球星驱逐与比赛对阵上榜：体育内容用回放还原“判罚为何改变比赛”",
+      "brief": "球星遭驱逐和足球对阵进入抖音前列，微博亦有体坛讨论。体育创作者可把回合、规则、比分和后续影响拆开，先还原赛场信息，再表达立场或情绪。",
+      "category": "体育与赛事解读",
+      "momentum": "rising",
+      "urgency": "today",
+      "heat": 73,
+      "crossPlatform": 2,
+      "mathFit": 90,
+      "visualFit": 92,
+      "lifeFit": 78,
+      "questionDensity": 88,
+      "priority": 80,
+      "platforms": [
+        {"id": "douyin", "rank": 1, "score": 98, "trend": "当日原榜"},
+        {"id": "weibo", "rank": 8, "score": 85, "trend": "当日原榜"}
+      ],
+      "keywords": ["篮球", "足球", "驱逐", "比赛回放"],
+      "mathAngles": ["按回合还原关键状态变化", "区分规则事实与主观评价", "比较一个判罚前后的比分和策略"],
+      "hooks": ["一次驱逐，究竟怎样改写一场比赛？", "体育热评之前，先把这个回合看完"],
+      "recommendedFormat": {"duration": "45–90 秒", "structure": "关键片段 → 规则/比分时间线 → 观点"},
+      "factStatus": "needs-review",
+      "sources": [
+        {"name": "抖音原榜：约基奇莫兰特双双遭驱逐", "url": "https://www.douyin.com/search/%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%8F%8C%E5%8F%8C%E9%81%AD%E9%A9%B1%E9%80%90", "type": "platform"},
+        {"name": "微博原榜：体坛超话", "url": "https://s.weibo.com/weibo?q=%E4%BD%93%E5%9D%9B%E8%B6%85%E8%AF%9D", "type": "platform"}
+      ],
+      "updatedAt": "2026-12-16T20:03:30.000Z"
+    }
+  ]
+}
