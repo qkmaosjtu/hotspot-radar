@@ -1,0 +1,2536 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T20:01:47.306Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "totalItems": 240,
+    "platformCount": 6,
+    "freshPlatformCount": 4,
+    "partialPlatformCount": 2
+  },
+  "platforms": [
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "sourceKind": "official",
+      "sourceUrl": "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383&channel=channel_pc_web",
+      "note": "",
+      "collectedAt": "2026-12-19T20:01:47.306Z",
+      "collectedCount": 50,
+      "items": [
+        {
+          "id": "douyin-2819288",
+          "rank": 1,
+          "title": "AQ击败UR晋级启点赛",
+          "url": "https://www.douyin.com/search/AQ%E5%87%BB%E8%B4%A5UR%E6%99%8B%E7%BA%A7%E5%90%AF%E7%82%B9%E8%B5%9B",
+          "hotValue": 11958619,
+          "hotLabel": "3",
+          "category": "12000",
+          "publishedAt": "2026-12-19T10:13:25.000Z"
+        },
+        {
+          "id": "douyin-2816884",
+          "rank": 2,
+          "title": "2026最值得打卡的机位",
+          "url": "https://www.douyin.com/search/2026%E6%9C%80%E5%80%BC%E5%BE%97%E6%89%93%E5%8D%A1%E7%9A%84%E6%9C%BA%E4%BD%8D",
+          "hotValue": 11391553,
+          "hotLabel": "3",
+          "category": "10000",
+          "publishedAt": "2026-12-18T09:30:51.000Z"
+        },
+        {
+          "id": "douyin-2819656",
+          "rank": 3,
+          "title": "农业强链激发乡村新活力",
+          "url": "https://www.douyin.com/search/%E5%86%9C%E4%B8%9A%E5%BC%BA%E9%93%BE%E6%BF%80%E5%8F%91%E4%B9%A1%E6%9D%91%E6%96%B0%E6%B4%BB%E5%8A%9B",
+          "hotValue": 11388557,
+          "hotLabel": "3",
+          "category": "3001",
+          "publishedAt": "2026-12-19T12:51:06.000Z"
+        },
+        {
+          "id": "douyin-2817922",
+          "rank": 4,
+          "title": "特朗普警告韩国不给钱就撤军",
+          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%A6%E5%91%8A%E9%9F%A9%E5%9B%BD%E4%B8%8D%E7%BB%99%E9%92%B1%E5%B0%B1%E6%92%A4%E5%86%9B",
+          "hotValue": 11101228,
+          "hotLabel": "",
+          "category": "3002",
+          "publishedAt": "2026-12-19T01:20:16.000Z"
+        },
+        {
+          "id": "douyin-2817849",
+          "rank": 5,
+          "title": "2027考研开考",
+          "url": "https://www.douyin.com/search/2027%E8%80%83%E7%A0%94%E5%BC%80%E8%80%83",
+          "hotValue": 10505621,
+          "hotLabel": "",
+          "category": "14000",
+          "publishedAt": "2026-12-19T00:54:20.000Z"
+        },
+        {
+          "id": "douyin-2819166",
+          "rank": 6,
+          "title": "剑出鞘恩怨了谁笑",
+          "url": "https://www.douyin.com/search/%E5%89%91%E5%87%BA%E9%9E%98%E6%81%A9%E6%80%A8%E4%BA%86%E8%B0%81%E7%AC%91",
+          "hotValue": 10491981,
+          "hotLabel": "9",
+          "category": "1002",
+          "publishedAt": "2026-12-19T09:08:41.000Z"
+        },
+        {
+          "id": "douyin-2818914",
+          "rank": 7,
+          "title": "不小心拍出了人生街拍",
+          "url": "https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D",
+          "hotValue": 9347640,
+          "hotLabel": "",
+          "category": "20002",
+          "publishedAt": "2026-12-19T07:15:21.000Z"
+        },
+        {
+          "id": "douyin-2818085",
+          "rank": 8,
+          "title": "哈兰德丁俊晖吴宜泽同框合影",
+          "url": "https://www.douyin.com/search/%E5%93%88%E5%85%B0%E5%BE%B7%E4%B8%81%E4%BF%8A%E6%99%96%E5%90%B4%E5%AE%9C%E6%B3%BD%E5%90%8C%E6%A1%86%E5%90%88%E5%BD%B1",
+          "hotValue": 9312001,
+          "hotLabel": "",
+          "category": "5000",
+          "publishedAt": "2026-12-19T02:13:22.000Z"
+        },
+        {
+          "id": "douyin-2819148",
+          "rank": 9,
+          "title": "永劫无间凡人修仙传联动",
+          "url": "https://www.douyin.com/search/%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%E8%81%94%E5%8A%A8",
+          "hotValue": 9286289,
+          "hotLabel": "",
+          "category": "12000",
+          "publishedAt": "2026-12-19T09:03:25.000Z"
+        },
+        {
+          "id": "douyin-2819922",
+          "rank": 10,
+          "title": "抖音非遗年终大赏来了",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%B9%B4%E7%BB%88%E5%A4%A7%E8%B5%8F%E6%9D%A5%E4%BA%86",
+          "hotValue": 9254148,
+          "hotLabel": "",
+          "category": "20002",
+          "publishedAt": "2026-12-19T15:12:52.000Z"
+        },
+        {
+          "id": "douyin-2819862",
+          "rank": 11,
+          "title": "这届网友开始自己手搓春晚短片",
+          "url": "https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87",
+          "hotValue": 9245034,
+          "hotLabel": "",
+          "category": "20001",
+          "publishedAt": "2026-12-19T14:24:18.000Z"
+        },
+        {
+          "id": "douyin-2818960",
+          "rank": 12,
+          "title": "西湖初雪美成古风壁纸",
+          "url": "https://www.douyin.com/search/%E8%A5%BF%E6%B9%96%E5%88%9D%E9%9B%AA%E7%BE%8E%E6%88%90%E5%8F%A4%E9%A3%8E%E5%A3%81%E7%BA%B8",
+          "hotValue": 9180827,
+          "hotLabel": "",
+          "category": "22001",
+          "publishedAt": "2026-12-19T07:38:07.000Z"
+        },
+        {
+          "id": "douyin-2819504",
+          "rank": 13,
+          "title": "热敏纸经常摸会致癌吗",
+          "url": "https://www.douyin.com/search/%E7%83%AD%E6%95%8F%E7%BA%B8%E7%BB%8F%E5%B8%B8%E6%91%B8%E4%BC%9A%E8%87%B4%E7%99%8C%E5%90%97",
+          "hotValue": 9120101,
+          "hotLabel": "16",
+          "category": "20001",
+          "publishedAt": "2026-12-19T12:03:22.000Z"
+        },
+        {
+          "id": "douyin-2818057",
+          "rank": 14,
+          "title": "周末熟人见面不咕嘟",
+          "url": "https://www.douyin.com/search/%E5%91%A8%E6%9C%AB%E7%86%9F%E4%BA%BA%E8%A7%81%E9%9D%A2%E4%B8%8D%E5%92%95%E5%98%9F",
+          "hotValue": 9084324,
+          "hotLabel": "",
+          "category": "20002",
+          "publishedAt": "2026-12-19T02:05:47.000Z"
+        },
+        {
+          "id": "douyin-2818747",
+          "rank": 15,
+          "title": "新年将至手势舞",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
+          "hotValue": 9077652,
+          "hotLabel": "9",
+          "category": "1001",
+          "publishedAt": "2026-12-19T05:52:34.000Z"
+        },
+        {
+          "id": "douyin-2819496",
+          "rank": 16,
+          "title": "王嘉尔合肥演唱会",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%90%88%E8%82%A5%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hotValue": 9042019,
+          "hotLabel": "3",
+          "category": "2005",
+          "publishedAt": "2026-12-19T11:59:10.000Z"
+        },
+        {
+          "id": "douyin-2818353",
+          "rank": 17,
+          "title": "刘德华香港演唱会直拍",
+          "url": "https://www.douyin.com/search/%E5%88%98%E5%BE%B7%E5%8D%8E%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%8B%8D",
+          "hotValue": 8985672,
+          "hotLabel": "3",
+          "category": "2005",
+          "publishedAt": "2026-12-19T03:26:03.000Z"
+        },
+        {
+          "id": "douyin-2819855",
+          "rank": 18,
+          "title": "徐杰23分率广东胜北京控股",
+          "url": "https://www.douyin.com/search/%E5%BE%90%E6%9D%B023%E5%88%86%E7%8E%87%E5%B9%BF%E4%B8%9C%E8%83%9C%E5%8C%97%E4%BA%AC%E6%8E%A7%E8%82%A1",
+          "hotValue": 8870650,
+          "hotLabel": "",
+          "category": "5000",
+          "publishedAt": "2026-12-19T14:19:08.000Z"
+        },
+        {
+          "id": "douyin-2819198",
+          "rank": 19,
+          "title": "隐瞒之事每个人都好疯",
+          "url": "https://www.douyin.com/search/%E9%9A%90%E7%9E%92%E4%B9%8B%E4%BA%8B%E6%AF%8F%E4%B8%AA%E4%BA%BA%E9%83%BD%E5%A5%BD%E7%96%AF",
+          "hotValue": 8846202,
+          "hotLabel": "5",
+          "category": "2002",
+          "publishedAt": "2026-12-19T09:23:22.000Z"
+        },
+        {
+          "id": "douyin-2818430",
+          "rank": 20,
+          "title": "复联5细节越扒越有",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%BB%86%E8%8A%82%E8%B6%8A%E6%89%92%E8%B6%8A%E6%9C%89",
+          "hotValue": 8751427,
+          "hotLabel": "8",
+          "category": "2001",
+          "publishedAt": "2026-12-19T03:46:44.000Z"
+        },
+        {
+          "id": "douyin-2818578",
+          "rank": 21,
+          "title": "当你的发丝微乱有阵风吹过",
+          "url": "https://www.douyin.com/search/%E5%BD%93%E4%BD%A0%E7%9A%84%E5%8F%91%E4%B8%9D%E5%BE%AE%E4%B9%B1%E6%9C%89%E9%98%B5%E9%A3%8E%E5%90%B9%E8%BF%87",
+          "hotValue": 8735280,
+          "hotLabel": "9",
+          "category": "1002",
+          "publishedAt": "2026-12-19T04:52:04.000Z"
+        },
+        {
+          "id": "douyin-2818668",
+          "rank": 22,
+          "title": "心诉观后感",
+          "url": "https://www.douyin.com/search/%E5%BF%83%E8%AF%89%E8%A7%82%E5%90%8E%E6%84%9F",
+          "hotValue": 8698204,
+          "hotLabel": "5",
+          "category": "2002",
+          "publishedAt": "2026-12-19T05:18:46.000Z"
+        },
+        {
+          "id": "douyin-2818035",
+          "rank": 23,
+          "title": "同曦董事长质疑CBA裁判判罚",
+          "url": "https://www.douyin.com/search/%E5%90%8C%E6%9B%A6%E8%91%A3%E4%BA%8B%E9%95%BF%E8%B4%A8%E7%96%91CBA%E8%A3%81%E5%88%A4%E5%88%A4%E7%BD%9A",
+          "hotValue": 8464668,
+          "hotLabel": "",
+          "category": "5000",
+          "publishedAt": "2026-12-19T01:55:04.000Z"
+        },
+        {
+          "id": "douyin-2816771",
+          "rank": 24,
+          "title": "有缘无份这结局我认",
+          "url": "https://www.douyin.com/search/%E6%9C%89%E7%BC%98%E6%97%A0%E4%BB%BD%E8%BF%99%E7%BB%93%E5%B1%80%E6%88%91%E8%AE%A4",
+          "hotValue": 8374464,
+          "hotLabel": "9",
+          "category": "1002",
+          "publishedAt": "2026-12-18T09:09:50.000Z"
+        },
+        {
+          "id": "douyin-2818015",
+          "rank": 25,
+          "title": "范丞丞申请成为你的专属欧巴",
+          "url": "https://www.douyin.com/search/%E8%8C%83%E4%B8%9E%E4%B8%9E%E7%94%B3%E8%AF%B7%E6%88%90%E4%B8%BA%E4%BD%A0%E7%9A%84%E4%B8%93%E5%B1%9E%E6%AC%A7%E5%B7%B4",
+          "hotValue": 8364010,
+          "hotLabel": "3",
+          "category": "2012",
+          "publishedAt": "2026-12-19T01:48:23.000Z"
+        },
+        {
+          "id": "douyin-2816088",
+          "rank": 26,
+          "title": "小个子的跨年穿搭",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+          "hotValue": 8291235,
+          "hotLabel": "",
+          "category": "16000",
+          "publishedAt": "2026-12-18T06:06:52.000Z"
+        },
+        {
+          "id": "douyin-2817831",
+          "rank": 27,
+          "title": "八国外长发表涉海湾局势联合声明",
+          "url": "https://www.douyin.com/search/%E5%85%AB%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E6%B6%89%E6%B5%B7%E6%B9%BE%E5%B1%80%E5%8A%BF%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E",
+          "hotValue": 8288461,
+          "hotLabel": "",
+          "category": "3002",
+          "publishedAt": "2026-12-19T00:36:57.000Z"
+        },
+        {
+          "id": "douyin-2818759",
+          "rank": 28,
+          "title": "雪花多舍不得冬天",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E8%8A%B1%E5%A4%9A%E8%88%8D%E4%B8%8D%E5%BE%97%E5%86%AC%E5%A4%A9",
+          "hotValue": 8267169,
+          "hotLabel": "",
+          "category": "16000",
+          "publishedAt": "2026-12-19T05:57:39.000Z"
+        },
+        {
+          "id": "douyin-2816234",
+          "rank": 29,
+          "title": "冷都女的衣橱不止黑色",
+          "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E7%9A%84%E8%A1%A3%E6%A9%B1%E4%B8%8D%E6%AD%A2%E9%BB%91%E8%89%B2",
+          "hotValue": 8257054,
+          "hotLabel": "",
+          "category": "16000",
+          "publishedAt": "2026-12-18T06:46:14.000Z"
+        },
+        {
+          "id": "douyin-2817351",
+          "rank": 30,
+          "title": "周杰伦三亚演唱会",
+          "url": "https://www.douyin.com/search/%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%89%E4%BA%9A%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hotValue": 8193945,
+          "hotLabel": "",
+          "category": "2005",
+          "publishedAt": "2026-12-18T12:33:54.000Z"
+        },
+        {
+          "id": "douyin-2818405",
+          "rank": 31,
+          "title": "复联5结尾最后一分钟好震撼",
+          "url": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%BB%93%E5%B0%BE%E6%9C%80%E5%90%8E%E4%B8%80%E5%88%86%E9%92%9F%E5%A5%BD%E9%9C%87%E6%92%BC",
+          "hotValue": 8022455,
+          "hotLabel": "8",
+          "category": "2001",
+          "publishedAt": "2026-12-19T03:36:30.000Z"
+        },
+        {
+          "id": "douyin-2819489",
+          "rank": 32,
+          "title": "火影手游coke杯官宣",
+          "url": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8coke%E6%9D%AF%E5%AE%98%E5%AE%A3",
+          "hotValue": 8005096,
+          "hotLabel": "3",
+          "category": "12000",
+          "publishedAt": "2026-12-19T11:54:16.000Z"
+        },
+        {
+          "id": "douyin-2817959",
+          "rank": 33,
+          "title": "虞书欣上海场造型大赏",
+          "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%B8%8A%E6%B5%B7%E5%9C%BA%E9%80%A0%E5%9E%8B%E5%A4%A7%E8%B5%8F",
+          "hotValue": 7836185,
+          "hotLabel": "",
+          "category": "2005",
+          "publishedAt": "2026-12-19T01:27:30.000Z"
+        },
+        {
+          "id": "douyin-2818484",
+          "rank": 34,
+          "title": "王小羽vs羽毛球机器人",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%B0%8F%E7%BE%BDvs%E7%BE%BD%E6%AF%9B%E7%90%83%E6%9C%BA%E5%99%A8%E4%BA%BA",
+          "hotValue": 7827940,
+          "hotLabel": "",
+          "category": "5000",
+          "publishedAt": "2026-12-19T04:11:22.000Z"
+        },
+        {
+          "id": "douyin-2817080",
+          "rank": 35,
+          "title": "晒出葡萄成熟时",
+          "url": "https://www.douyin.com/search/%E6%99%92%E5%87%BA%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6",
+          "hotValue": 7824430,
+          "hotLabel": "9",
+          "category": "1001",
+          "publishedAt": "2026-12-18T10:36:30.000Z"
+        },
+        {
+          "id": "douyin-2817516",
+          "rank": 36,
+          "title": "A2O三团年末舞台",
+          "url": "https://www.douyin.com/search/A2O%E4%B8%89%E5%9B%A2%E5%B9%B4%E6%9C%AB%E8%88%9E%E5%8F%B0",
+          "hotValue": 7824179,
+          "hotLabel": "3",
+          "category": "2005",
+          "publishedAt": "2026-12-18T14:31:43.000Z"
+        },
+        {
+          "id": "douyin-2819362",
+          "rank": 37,
+          "title": "武动乾坤林动绝境反杀",
+          "url": "https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E6%9E%97%E5%8A%A8%E7%BB%9D%E5%A2%83%E5%8F%8D%E6%9D%80",
+          "hotValue": 7784244,
+          "hotLabel": "",
+          "category": "13000",
+          "publishedAt": "2026-12-19T10:55:07.000Z"
+        },
+        {
+          "id": "douyin-2819412",
+          "rank": 38,
+          "title": "全网沦陷雪中悍刀行",
+          "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E6%B2%A6%E9%99%B7%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C",
+          "hotValue": 7769815,
+          "hotLabel": "3",
+          "category": "13000",
+          "publishedAt": "2026-12-19T11:13:36.000Z"
+        },
+        {
+          "id": "douyin-2819507",
+          "rank": 39,
+          "title": "烽火夸雪中动画做得好",
+          "url": "https://www.douyin.com/search/%E7%83%BD%E7%81%AB%E5%A4%B8%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E5%81%9A%E5%BE%97%E5%A5%BD",
+          "hotValue": 7761243,
+          "hotLabel": "3",
+          "category": "13000",
+          "publishedAt": "2026-12-19T12:04:00.000Z"
+        },
+        {
+          "id": "douyin-2818703",
+          "rank": 40,
+          "title": "今年考研政治难吗",
+          "url": "https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E9%9A%BE%E5%90%97",
+          "hotValue": 7756672,
+          "hotLabel": "",
+          "category": "14000",
+          "publishedAt": "2026-12-19T05:32:02.000Z"
+        },
+        {
+          "id": "douyin-2818581",
+          "rank": 41,
+          "title": "王鹤棣回应自己身上最离谱的新闻",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E9%B9%A4%E6%A3%A3%E5%9B%9E%E5%BA%94%E8%87%AA%E5%B7%B1%E8%BA%AB%E4%B8%8A%E6%9C%80%E7%A6%BB%E8%B0%B1%E7%9A%84%E6%96%B0%E9%97%BB",
+          "hotValue": 7732018,
+          "hotLabel": "3",
+          "category": "2003",
+          "publishedAt": "2026-12-19T04:53:40.000Z"
+        },
+        {
+          "id": "douyin-2818064",
+          "rank": 42,
+          "title": "雪中徐家军全员硬骨头",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%BE%90%E5%AE%B6%E5%86%9B%E5%85%A8%E5%91%98%E7%A1%AC%E9%AA%A8%E5%A4%B4",
+          "hotValue": 7728591,
+          "hotLabel": "",
+          "category": "13000",
+          "publishedAt": "2026-12-19T02:09:13.000Z"
+        },
+        {
+          "id": "douyin-2818069",
+          "rank": 43,
+          "title": "雪中悍刀行动画世子归来",
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E4%B8%96%E5%AD%90%E5%BD%92%E6%9D%A5",
+          "hotValue": 7728501,
+          "hotLabel": "",
+          "category": "13000",
+          "publishedAt": "2026-12-19T02:10:05.000Z"
+        },
+        {
+          "id": "douyin-2817050",
+          "rank": 44,
+          "title": "抖音画师集体请客吃粮",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%94%BB%E5%B8%88%E9%9B%86%E4%BD%93%E8%AF%B7%E5%AE%A2%E5%90%83%E7%B2%AE",
+          "hotValue": 7728045,
+          "hotLabel": "17",
+          "category": "13000",
+          "publishedAt": "2026-12-18T10:22:22.000Z"
+        },
+        {
+          "id": "douyin-2816076",
+          "rank": 45,
+          "title": "恭喜老己拿到大奖状了",
+          "url": "https://www.douyin.com/search/%E6%81%AD%E5%96%9C%E8%80%81%E5%B7%B1%E6%8B%BF%E5%88%B0%E5%A4%A7%E5%A5%96%E7%8A%B6%E4%BA%86",
+          "hotValue": 7727775,
+          "hotLabel": "9",
+          "category": "1001",
+          "publishedAt": "2026-12-18T06:02:36.000Z"
+        },
+        {
+          "id": "douyin-2815761",
+          "rank": 46,
+          "title": "小姨牌噜噜鞋太可爱了叭",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E5%A7%A8%E7%89%8C%E5%99%9C%E5%99%9C%E9%9E%8B%E5%A4%AA%E5%8F%AF%E7%88%B1%E4%BA%86%E5%8F%AD",
+          "hotValue": 7727645,
+          "hotLabel": "3",
+          "category": "16000",
+          "publishedAt": "2026-12-18T04:16:21.000Z"
+        },
+        {
+          "id": "douyin-2815334",
+          "rank": 47,
+          "title": "冬日淡色猫眼美甲太温柔",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%B7%A1%E8%89%B2%E7%8C%AB%E7%9C%BC%E7%BE%8E%E7%94%B2%E5%A4%AA%E6%B8%A9%E6%9F%94",
+          "hotValue": 7721049,
+          "hotLabel": "",
+          "category": "16000",
+          "publishedAt": "2026-12-18T02:22:55.000Z"
+        },
+        {
+          "id": "douyin-2819384",
+          "rank": 48,
+          "title": "JCK双冠军之夜开战",
+          "url": "https://www.douyin.com/search/JCK%E5%8F%8C%E5%86%A0%E5%86%9B%E4%B9%8B%E5%A4%9C%E5%BC%80%E6%88%98",
+          "hotValue": 7719499,
+          "hotLabel": "",
+          "category": "5000",
+          "publishedAt": "2026-12-19T11:04:48.000Z"
+        },
+        {
+          "id": "douyin-2819190",
+          "rank": 49,
+          "title": "喜人奇妙夜3第二期repo",
+          "url": "https://www.douyin.com/search/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E7%AC%AC%E4%BA%8C%E6%9C%9Frepo",
+          "hotValue": 7717636,
+          "hotLabel": "3",
+          "category": "2003",
+          "publishedAt": "2026-12-19T09:20:50.000Z"
+        },
+        {
+          "id": "douyin-2818882",
+          "rank": 50,
+          "title": "檀健次看长沙初雪",
+          "url": "https://www.douyin.com/search/%E6%AA%80%E5%81%A5%E6%AC%A1%E7%9C%8B%E9%95%BF%E6%B2%99%E5%88%9D%E9%9B%AA",
+          "hotValue": 7715074,
+          "hotLabel": "",
+          "category": "2012",
+          "publishedAt": "2026-12-19T07:02:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "sourceKind": "official",
+      "sourceUrl": "https://weibo.com/ajax/side/hotSearch",
+      "note": "",
+      "collectedAt": "2026-12-19T20:01:47.306Z",
+      "collectedCount": 50,
+      "items": [
+        {
+          "id": "weibo-日本上空出现大量乌鸦宛如末日景象",
+          "rank": 1,
+          "title": "日本上空出现大量乌鸦宛如末日景象",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23",
+          "hotValue": 256485,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-好声音学员伍佳丽离世",
+          "rank": 2,
+          "title": "好声音学员伍佳丽离世",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23",
+          "hotValue": 222873,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-中国在g20发出强音",
+          "rank": 3,
+          "title": "中国在G20发出强音",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%9C%A8G20%E5%8F%91%E5%87%BA%E5%BC%BA%E9%9F%B3%23",
+          "hotValue": 198703,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-白小纯输了",
+          "rank": 4,
+          "title": "白小纯输了",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BE%93%E4%BA%86",
+          "hotValue": 182734,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-特朗普称中国台湾让台当局气急败坏",
+          "rank": 5,
+          "title": "特朗普称中国台湾让台当局气急败坏",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F%23",
+          "hotValue": 95171,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-唐艺昕瘦成这样了礼服还勒",
+          "rank": 6,
+          "title": "唐艺昕瘦成这样了礼服还勒",
+          "url": "https://s.weibo.com/weibo?q=%E5%94%90%E8%89%BA%E6%98%95%E7%98%A6%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E7%A4%BC%E6%9C%8D%E8%BF%98%E5%8B%92",
+          "hotValue": 84668,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-兰香如故一晚拿了8个奖",
+          "rank": 7,
+          "title": "兰香如故一晚拿了8个奖",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96%23",
+          "hotValue": 69087,
+          "hotLabel": "",
+          "category": "盛典",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-笔记本电脑价格涨疯了商家愁死了",
+          "rank": 8,
+          "title": "笔记本电脑价格涨疯了商家愁死了",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E6%B6%A8%E7%96%AF%E4%BA%86%E5%95%86%E5%AE%B6%E6%84%81%E6%AD%BB%E4%BA%86%23",
+          "hotValue": 64896,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-金鹅荣誉没有尚公主",
+          "rank": 9,
+          "title": "金鹅荣誉没有尚公主",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%B9%85%E8%8D%A3%E8%AA%89%E6%B2%A1%E6%9C%89%E5%B0%9A%E5%85%AC%E4%B8%BB%23",
+          "hotValue": 61827,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-章莹颖男友讲述遗体搜寻受阻原因",
+          "rank": 10,
+          "title": "章莹颖男友讲述遗体搜寻受阻原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0%23",
+          "hotValue": 61823,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "rank": 11,
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23",
+          "hotValue": 61821,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-刘思慕第一次参加漫威晚宴没人理",
+          "rank": 12,
+          "title": "刘思慕第一次参加漫威晚宴没人理",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%80%9D%E6%85%95%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8F%82%E5%8A%A0%E6%BC%AB%E5%A8%81%E6%99%9A%E5%AE%B4%E6%B2%A1%E4%BA%BA%E7%90%86%23",
+          "hotValue": 61817,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-花花输给青稚的原因",
+          "rank": 13,
+          "title": "花花输给青稚的原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E8%8A%B1%E8%BE%93%E7%BB%99%E9%9D%92%E7%A8%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+          "hotValue": 61814,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-陈钰琪怀孕风波后首次活动状态",
+          "rank": 14,
+          "title": "陈钰琪怀孕风波后首次活动状态",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E9%92%B0%E7%90%AA%E6%80%80%E5%AD%95%E9%A3%8E%E6%B3%A2%E5%90%8E%E9%A6%96%E6%AC%A1%E6%B4%BB%E5%8A%A8%E7%8A%B6%E6%80%81%23",
+          "hotValue": 61810,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-檀健次卢昱晓雪中共舞",
+          "rank": 15,
+          "title": "檀健次卢昱晓雪中共舞",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%AA%80%E5%81%A5%E6%AC%A1%E5%8D%A2%E6%98%B1%E6%99%93%E9%9B%AA%E4%B8%AD%E5%85%B1%E8%88%9E%23",
+          "hotValue": 61803,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-玛莎拉蒂跌破35万元",
+          "rank": 16,
+          "title": "玛莎拉蒂跌破35万元",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E8%B7%8C%E7%A0%B435%E4%B8%87%E5%85%83%23",
+          "hotValue": 61800,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-白小纯直播",
+          "rank": 17,
+          "title": "白小纯直播",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9B%B4%E6%92%AD",
+          "hotValue": 61798,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-领域说和青稚单挑被打到手抖",
+          "rank": 18,
+          "title": "领域说和青稚单挑被打到手抖",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A2%86%E5%9F%9F%E8%AF%B4%E5%92%8C%E9%9D%92%E7%A8%9A%E5%8D%95%E6%8C%91%E8%A2%AB%E6%89%93%E5%88%B0%E6%89%8B%E6%8A%96%23",
+          "hotValue": 61795,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-金饰克价年内已暴跌超600元",
+          "rank": 19,
+          "title": "金饰克价年内已暴跌超600元",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E5%B9%B4%E5%86%85%E5%B7%B2%E6%9A%B4%E8%B7%8C%E8%B6%85600%E5%85%83%23",
+          "hotValue": 61789,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-骄阳似我",
+          "rank": 20,
+          "title": "骄阳似我",
+          "url": "https://s.weibo.com/weibo?q=%E9%AA%84%E9%98%B3%E4%BC%BC%E6%88%91",
+          "hotValue": 61786,
+          "hotLabel": "",
+          "category": "盛典",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-倒车10分钟被奔驰男求加微信",
+          "rank": 21,
+          "title": "倒车10分钟被奔驰男求加微信",
+          "url": "https://s.weibo.com/weibo?q=%E5%80%92%E8%BD%A610%E5%88%86%E9%92%9F%E8%A2%AB%E5%A5%94%E9%A9%B0%E7%94%B7%E6%B1%82%E5%8A%A0%E5%BE%AE%E4%BF%A1",
+          "hotValue": 61781,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-星星人跟羊有啥关系",
+          "rank": 22,
+          "title": "星星人跟羊有啥关系",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E6%98%9F%E4%BA%BA%E8%B7%9F%E7%BE%8A%E6%9C%89%E5%95%A5%E5%85%B3%E7%B3%BB",
+          "hotValue": 61778,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-pel刺激杯单挑王8进4分组",
+          "rank": 23,
+          "title": "PEL刺激杯单挑王8进4分组",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E5%88%BA%E6%BF%80%E6%9D%AF%E5%8D%95%E6%8C%91%E7%8E%8B8%E8%BF%9B4%E5%88%86%E7%BB%84%23",
+          "hotValue": 61772,
+          "hotLabel": "新",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-男朋友说一上来就索取很反感",
+          "rank": 24,
+          "title": "男朋友说一上来就索取很反感",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E6%9C%8B%E5%8F%8B%E8%AF%B4%E4%B8%80%E4%B8%8A%E6%9D%A5%E5%B0%B1%E7%B4%A2%E5%8F%96%E5%BE%88%E5%8F%8D%E6%84%9F",
+          "hotValue": 61772,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-蔚来et5t",
+          "rank": 25,
+          "title": "蔚来et5t",
+          "url": "https://s.weibo.com/weibo?q=%E8%94%9A%E6%9D%A5et5t",
+          "hotValue": 61767,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-白鹿陈哲远朝玉阶横店下雪玄学",
+          "rank": 26,
+          "title": "白鹿陈哲远朝玉阶横店下雪玄学",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E9%99%88%E5%93%B2%E8%BF%9C%E6%9C%9D%E7%8E%89%E9%98%B6%E6%A8%AA%E5%BA%97%E4%B8%8B%E9%9B%AA%E7%8E%84%E5%AD%A6%23",
+          "hotValue": 61764,
+          "hotLabel": "",
+          "category": "剧集",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-周杰伦晴天5700万却排第三",
+          "rank": 27,
+          "title": "周杰伦晴天5700万却排第三",
+          "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%99%B4%E5%A4%A95700%E4%B8%87%E5%8D%B4%E6%8E%92%E7%AC%AC%E4%B8%89",
+          "hotValue": 61760,
+          "hotLabel": "",
+          "category": "音乐",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-王菲几乎零宣发拿下年度卓越歌手",
+          "rank": 28,
+          "title": "王菲几乎零宣发拿下年度卓越歌手",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%8F%B2%E5%87%A0%E4%B9%8E%E9%9B%B6%E5%AE%A3%E5%8F%91%E6%8B%BF%E4%B8%8B%E5%B9%B4%E5%BA%A6%E5%8D%93%E8%B6%8A%E6%AD%8C%E6%89%8B%23",
+          "hotValue": 61755,
+          "hotLabel": "",
+          "category": "音乐",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-中国博主伦敦遭种族歧视辱骂",
+          "rank": 29,
+          "title": "中国博主伦敦遭种族歧视辱骂",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%9A%E4%B8%BB%E4%BC%A6%E6%95%A6%E9%81%AD%E7%A7%8D%E6%97%8F%E6%AD%A7%E8%A7%86%E8%BE%B1%E9%AA%82",
+          "hotValue": 61753,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-南方暴雪大暴雪又来了",
+          "rank": 30,
+          "title": "南方暴雪大暴雪又来了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E6%96%B9%E6%9A%B4%E9%9B%AA%E5%A4%A7%E6%9A%B4%E9%9B%AA%E5%8F%88%E6%9D%A5%E4%BA%86%23",
+          "hotValue": 61745,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-墨宝非宝说十二年故人戏没卖版权",
+          "rank": 31,
+          "title": "墨宝非宝说十二年故人戏没卖版权",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A2%A8%E5%AE%9D%E9%9D%9E%E5%AE%9D%E8%AF%B4%E5%8D%81%E4%BA%8C%E5%B9%B4%E6%95%85%E4%BA%BA%E6%88%8F%E6%B2%A1%E5%8D%96%E7%89%88%E6%9D%83%23",
+          "hotValue": 61741,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-白日提灯",
+          "rank": 32,
+          "title": "白日提灯",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E6%97%A5%E6%8F%90%E7%81%AF",
+          "hotValue": 61740,
+          "hotLabel": "",
+          "category": "剧集",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-朱珠私宴邀请了刘冲李现刘亦菲杨天真",
+          "rank": 33,
+          "title": "朱珠私宴邀请了刘冲李现刘亦菲杨天真",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9C%B1%E7%8F%A0%E7%A7%81%E5%AE%B4%E9%82%80%E8%AF%B7%E4%BA%86%E5%88%98%E5%86%B2%E6%9D%8E%E7%8E%B0%E5%88%98%E4%BA%A6%E8%8F%B2%E6%9D%A8%E5%A4%A9%E7%9C%9F%23",
+          "hotValue": 61737,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-小孩读书真的不需要管吗",
+          "rank": 34,
+          "title": "小孩读书真的不需要管吗",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E5%AD%A9%E8%AF%BB%E4%B9%A6%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%9C%80%E8%A6%81%E7%AE%A1%E5%90%97",
+          "hotValue": 61731,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-女子爬山意外找到去世发小坟墓",
+          "rank": 35,
+          "title": "女子爬山意外找到去世发小坟墓",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E7%88%AC%E5%B1%B1%E6%84%8F%E5%A4%96%E6%89%BE%E5%88%B0%E5%8E%BB%E4%B8%96%E5%8F%91%E5%B0%8F%E5%9D%9F%E5%A2%93%23",
+          "hotValue": 61725,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-吴青峰怎么了",
+          "rank": 36,
+          "title": "吴青峰怎么了",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E9%9D%92%E5%B3%B0%E6%80%8E%E4%B9%88%E4%BA%86",
+          "hotValue": 61725,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-沈阳保洁大叔火了之后活动不断",
+          "rank": 37,
+          "title": "沈阳保洁大叔火了之后活动不断",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%81%AB%E4%BA%86%E4%B9%8B%E5%90%8E%E6%B4%BB%E5%8A%A8%E4%B8%8D%E6%96%AD%23",
+          "hotValue": 61718,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-王楚然丞磊否认恋情",
+          "rank": 38,
+          "title": "王楚然丞磊否认恋情",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E5%90%A6%E8%AE%A4%E6%81%8B%E6%83%85",
+          "hotValue": 61714,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-宋亚轩刘耀文又去滑雪了",
+          "rank": 39,
+          "title": "宋亚轩刘耀文又去滑雪了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%8B%E4%BA%9A%E8%BD%A9%E5%88%98%E8%80%80%E6%96%87%E5%8F%88%E5%8E%BB%E6%BB%91%E9%9B%AA%E4%BA%86%23",
+          "hotValue": 61711,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-奶奶床上铺了32层床单",
+          "rank": 40,
+          "title": "奶奶床上铺了32层床单",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B6%E5%A5%B6%E5%BA%8A%E4%B8%8A%E9%93%BA%E4%BA%8632%E5%B1%82%E5%BA%8A%E5%8D%95",
+          "hotValue": 61709,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-官方回应买家将鹦鹉冲进马桶",
+          "rank": 41,
+          "title": "官方回应买家将鹦鹉冲进马桶",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%B0%E5%AE%B6%E5%B0%86%E9%B9%A6%E9%B9%89%E5%86%B2%E8%BF%9B%E9%A9%AC%E6%A1%B6%23",
+          "hotValue": 61704,
+          "hotLabel": "新",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-监控ai思考只剩3到12个月",
+          "rank": 42,
+          "title": "监控AI思考只剩3到12个月",
+          "url": "https://s.weibo.com/weibo?q=%E7%9B%91%E6%8E%A7AI%E6%80%9D%E8%80%83%E5%8F%AA%E5%89%A93%E5%88%B012%E4%B8%AA%E6%9C%88",
+          "hotValue": 61702,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-flandre安慰viper",
+          "rank": 43,
+          "title": "Flandre安慰Viper",
+          "url": "https://s.weibo.com/weibo?q=%23Flandre%E5%AE%89%E6%85%B0Viper%23",
+          "hotValue": 61696,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-许飞听到独美的反应",
+          "rank": 44,
+          "title": "许飞听到独美的反应",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%90%AC%E5%88%B0%E7%8B%AC%E7%BE%8E%E7%9A%84%E5%8F%8D%E5%BA%94%23",
+          "hotValue": 61691,
+          "hotLabel": "新",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-舔我的人直播火了后把我删了",
+          "rank": 45,
+          "title": "舔我的人直播火了后把我删了",
+          "url": "https://s.weibo.com/weibo?q=%E8%88%94%E6%88%91%E7%9A%84%E4%BA%BA%E7%9B%B4%E6%92%AD%E7%81%AB%E4%BA%86%E5%90%8E%E6%8A%8A%E6%88%91%E5%88%A0%E4%BA%86",
+          "hotValue": 61687,
+          "hotLabel": "新",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-腾讯今年四部赚钱大剧",
+          "rank": 46,
+          "title": "腾讯今年四部赚钱大剧",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E4%BB%8A%E5%B9%B4%E5%9B%9B%E9%83%A8%E8%B5%9A%E9%92%B1%E5%A4%A7%E5%89%A7%23",
+          "hotValue": 61687,
+          "hotLabel": "",
+          "category": "盛典",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-梁朝伟去看刘德华演唱会",
+          "rank": 47,
+          "title": "梁朝伟去看刘德华演唱会",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9C%9D%E4%BC%9F%E5%8E%BB%E7%9C%8B%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%23",
+          "hotValue": 61682,
+          "hotLabel": "",
+          "category": "演出",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-特朗普说不卖给中国芯片相当荒唐",
+          "rank": 48,
+          "title": "特朗普说不卖给中国芯片相当荒唐",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%B8%8D%E5%8D%96%E7%BB%99%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%9B%B8%E5%BD%93%E8%8D%92%E5%94%90%23",
+          "hotValue": 61678,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-王俊凯给董子健的生日祝福",
+          "rank": 49,
+          "title": "王俊凯给董子健的生日祝福",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E7%BB%99%E8%91%A3%E5%AD%90%E5%81%A5%E7%9A%84%E7%94%9F%E6%97%A5%E7%A5%9D%E7%A6%8F%23",
+          "hotValue": 61671,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "weibo-et5t引领旅行车黄金时代",
+          "rank": 50,
+          "title": "ET5T引领旅行车黄金时代",
+          "url": "https://s.weibo.com/weibo?q=%23ET5T%E5%BC%95%E9%A2%86%E6%97%85%E8%A1%8C%E8%BD%A6%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%23",
+          "hotValue": 61669,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "sourceKind": "third-party",
+      "sourceUrl": "https://tgmeng.com/community/zhihu",
+      "note": "知乎官方热榜接口需要鉴权；本次使用保留知乎直达链接的公开聚合快照。",
+      "collectedAt": "2026-12-19T20:01:47.306Z",
+      "collectedCount": 30,
+      "items": [
+        {
+          "id": "zhihu-1-如何看待特朗普称-芯片产自中国-准确的说是中国台湾-有什么理由不卖芯片给出产芯片的国家",
+          "rank": 1,
+          "title": "如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+          "url": "https://www.zhihu.com/question/2117742550350160135",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-2-004型航母-会成为全球史上最大战舰吗",
+          "rank": 2,
+          "title": "“004型航母”会成为全球史上最大战舰吗？",
+          "url": "https://www.zhihu.com/question/2007777533496677142",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-3-博主称向甘肃灾区捐款-100-万元-实际仅捐-0-1-元-已被行政拘留-他还将承担哪些法律责任",
+          "rank": 3,
+          "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+          "url": "https://www.zhihu.com/question/2117004512871446450",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-4-怎么看-deepseek-回应用-claude-code-跑分-称绝不会像某些模型一样只适配自家产品",
+          "rank": 4,
+          "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
+          "url": "https://www.zhihu.com/question/2117543860473684943",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-5-正常城市通勤-一个月400-500的油费-有必要换电车吗",
+          "rank": 5,
+          "title": "正常城市通勤，一个月400-500的油费，有必要换电车吗？",
+          "url": "https://www.zhihu.com/question/2116853954965522362",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-6-给古代军队每人每天一瓶550-毫升的矿泉水-一罐红牛-一桶泡面-三选一哪项能对军队的加成更大",
+          "rank": 6,
+          "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
+          "url": "https://www.zhihu.com/question/2095250067158463978",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-7-网友拍到哈尔滨极地公园的企鹅抖个不停-是因为冷吗-为啥企鹅也会被冻得发抖",
+          "rank": 7,
+          "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+          "url": "https://www.zhihu.com/question/2116295283046999441",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-8-日本关西经济界代表团将访问北京-访华团规模约-80-人-释放了哪些信号-哪些信息值得关注",
+          "rank": 8,
+          "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2117654940298638639",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-9-胖东来称卡蓓诺洗发水品牌和质量没有问题-是因价格及品牌营销模式问题下架-是这样吗-后续将如何处理",
+          "rank": 9,
+          "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
+          "url": "https://www.zhihu.com/question/2117704458897584565",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-10-小学生把-我重生了-写进作文-怎样看待这一现象-短剧对未成年人的生活可能有怎样的影响",
+          "rank": 10,
+          "title": "小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？",
+          "url": "https://www.zhihu.com/question/2116960411773882659",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-11-如何评价-复仇者联盟-5-中刘思慕饰演的尚气",
+          "rank": 11,
+          "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
+          "url": "https://www.zhihu.com/question/2116522469888747220",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-12-英国首相伯纳姆提议废除近700年历史的贵族院-王室罕见表态-他能做到么-君主立宪制会受影响吗",
+          "rank": 12,
+          "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
+          "url": "https://www.zhihu.com/question/2116993718838416263",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-13-如何看待诺奖得主-david-baker-用-ai-自查实验室论文-结果发现-4-篇有问题的论文",
+          "rank": 13,
+          "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
+          "url": "https://www.zhihu.com/question/2117572483922633444",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-14-怎么看-openai-用ai给-deepseek-和-kimi-做性能优化-推理速度最高提升116",
+          "rank": 14,
+          "title": "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
+          "url": "https://www.zhihu.com/question/2117571799584133320",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-15-如何评价网友爆料-赵一鸣零食-责成门店员工自掏腰包买下店内未售完的临期商品",
+          "rank": 15,
+          "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
+          "url": "https://www.zhihu.com/question/2115244752308270598",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-16-网传-本质哥-张林患双相情感障碍-真实情况如何-ai-行业极速内卷-会给从业者带来怎样的心理压力",
+          "rank": 16,
+          "title": "网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？",
+          "url": "https://www.zhihu.com/question/2117276225890807907",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-17-为什么王力宏这种六边形战士都会在婚恋上翻车",
+          "rank": 17,
+          "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+          "url": "https://www.zhihu.com/question/2116642261735949983",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-18-郑州一烧烤店遭同行刷近千条恶意差评-3元一条的差评拖垮60万的小店-暴露出哪些问题-商家该如何维权",
+          "rank": 18,
+          "title": "郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？",
+          "url": "https://www.zhihu.com/question/2117644265862067478",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-19-如何评价-复仇者联盟-5-中由佩德罗-帕斯卡饰演的神奇先生",
+          "rank": 19,
+          "title": "如何评价《复仇者联盟 5》中由佩德罗·帕斯卡饰演的神奇先生？",
+          "url": "https://www.zhihu.com/question/2116524725417669838",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-20-为什么现在很多90后-00后对领导缺乏敬畏之心",
+          "rank": 20,
+          "title": "为什么现在很多90后，00后对领导缺乏敬畏之心？",
+          "url": "https://www.zhihu.com/question/2116090977890977578",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-21-如何看待足协主席宋凯说-做足球-稳定很重要-并点名成都蓉城-董事长三年换了仨-总经理换了俩",
+          "rank": 21,
+          "title": "如何看待足协主席宋凯说「做足球，稳定很重要」，并点名成都蓉城「董事长三年换了仨，总经理换了俩」？",
+          "url": "https://www.zhihu.com/question/2117326455273285495",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-22-服务器-ddr5-内存现货价格较峰值下跌近四成-为啥装电脑买内存还是这么贵-现在继续当-等等党-吗",
+          "rank": 22,
+          "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
+          "url": "https://www.zhihu.com/question/2116897274458661401",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-23-大学里有哪些习惯是看起来不起眼-坚持后却能带来复利的",
+          "rank": 23,
+          "title": "大学里有哪些习惯是看起来不起眼，坚持后却能带来复利的？",
+          "url": "https://www.zhihu.com/question/2115858847084683281",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-24-硬件已经预装好了-座椅加热-部分智驾功能还要付费订阅-这种模式合理吗",
+          "rank": 24,
+          "title": "硬件已经预装好了，座椅加热、部分智驾功能还要付费订阅，这种模式合理吗？",
+          "url": "https://www.zhihu.com/question/2112614278733873265",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-25-为什么有些人存款已经有50万了-买一杯20元的奶茶还是要犹豫半天",
+          "rank": 25,
+          "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
+          "url": "https://www.zhihu.com/question/2113663642373837377",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-26-如何评价-潜伏-里的戴笠",
+          "rank": 26,
+          "title": "如何评价《潜伏》里的戴笠？",
+          "url": "https://www.zhihu.com/question/732583940",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-27-火车和铁路工作人员怎么看待铁路迷",
+          "rank": 27,
+          "title": "火车和铁路工作人员怎么看待铁路迷？",
+          "url": "https://www.zhihu.com/question/55975283",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-28-哪座城市的小吃让你至今念念不忘-每每想起来都会流口水-他们本地都有哪些出名好吃的美食",
+          "rank": 28,
+          "title": "哪座城市的小吃让你至今念念不忘？每每想起来都会流口水，他们本地都有哪些出名好吃的美食？",
+          "url": "https://www.zhihu.com/question/2106055740213421862",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-29-试用期觉得工作不合适-应该趁早离职吗",
+          "rank": 29,
+          "title": "试用期觉得工作不合适，应该趁早离职吗？",
+          "url": "https://www.zhihu.com/question/2095475799944122396",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "zhihu-30-2026-年-你最庆幸自己及时离开了什么",
+          "rank": 30,
+          "title": "2026 年，你最庆幸自己及时离开了什么？",
+          "url": "https://www.zhihu.com/question/2115920411359814377",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "sourceKind": "third-party",
+      "sourceUrl": "https://neodrop.ai/zh-cn/post/xAyrXxjOnVS",
+      "note": "小红书公开网页接口需要动态签名；本次使用保留原平台直达链接和排名的公开聚合快照（TOP10）。",
+      "collectedAt": "2026-12-19T20:01:47.306Z",
+      "collectedCount": 10,
+      "items": [
+        {
+          "id": "xiaohongshu-1-用万能旅行拍照姿势美美出片",
+          "rank": 1,
+          "title": "用万能旅行拍照姿势美美出片",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87&type=51",
+          "hotValue": 9186000,
+          "hotLabel": "918.6w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-2-耗时三年拍下古诗词里的中国",
+          "rank": 2,
+          "title": "耗时三年拍下古诗词里的中国",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD&type=51",
+          "hotValue": 9070000,
+          "hotLabel": "907w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-3-我拍到了海鸥雨",
+          "rank": 3,
+          "title": "我拍到了海鸥雨",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8&type=51",
+          "hotValue": 8875000,
+          "hotLabel": "887.5w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-4-超日常美食教程速来-get",
+          "rank": 4,
+          "title": "超日常美食教程速来 get",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get&type=51",
+          "hotValue": 8676000,
+          "hotLabel": "867.6w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-5-定格这一刻的日照金山",
+          "rank": 5,
+          "title": "定格这一刻的日照金山",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E6%A0%BC%E8%BF%99%E4%B8%80%E5%88%BB%E7%9A%84%E6%97%A5%E7%85%A7%E9%87%91%E5%B1%B1&type=51",
+          "hotValue": 8570000,
+          "hotLabel": "857w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-6-你可以永远相信赛里木湖的美景",
+          "rank": 6,
+          "title": "你可以永远相信赛里木湖的美景",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF&type=51",
+          "hotValue": 8460000,
+          "hotLabel": "846w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-7-拼豆上也可以作画了",
+          "rank": 7,
+          "title": "拼豆上也可以作画了",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8B%BC%E8%B1%86%E4%B8%8A%E4%B9%9F%E5%8F%AF%E4%BB%A5%E4%BD%9C%E7%94%BB%E4%BA%86&type=51",
+          "hotValue": 8331000,
+          "hotLabel": "833.1w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-8-我的家庭旅行更像是打副本",
+          "rank": 8,
+          "title": "我的家庭旅行更像是打副本",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC&type=51",
+          "hotValue": 8120000,
+          "hotLabel": "812w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-9-原来古诗词里的河南真的存在",
+          "rank": 9,
+          "title": "原来古诗词里的河南真的存在",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8&type=51",
+          "hotValue": 8017000,
+          "hotLabel": "801.7w",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "xiaohongshu-10-蒸出了奶香爆米花馒头",
+          "rank": 10,
+          "title": "蒸出了奶香爆米花馒头",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4&type=51",
+          "hotValue": 7882000,
+          "hotLabel": "788.2w",
+          "category": "",
+          "publishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "sourceKind": "official",
+      "sourceUrl": "https://top.baidu.com/api/board?platform=wise&tab=realtime",
+      "note": "",
+      "collectedAt": "2026-12-19T20:01:47.306Z",
+      "collectedCount": 50,
+      "items": [
+        {
+          "id": "baidu-1-天气转折要出现了",
+          "rank": 1,
+          "title": "天气转折要出现了",
+          "url": "https://m.baidu.com/s?word=%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%8A%98%E8%A6%81%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-2-正常咖啡杯到姚明手里秒变mini杯",
+          "rank": 2,
+          "title": "正常咖啡杯到姚明手里秒变mini杯",
+          "url": "https://m.baidu.com/s?word=%E6%AD%A3%E5%B8%B8%E5%92%96%E5%95%A1%E6%9D%AF%E5%88%B0%E5%A7%9A%E6%98%8E%E6%89%8B%E9%87%8C%E7%A7%92%E5%8F%98mini%E6%9D%AF&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-3-为世界经济开辟更广阔的发展空间",
+          "rank": 3,
+          "title": "为世界经济开辟更广阔的发展空间",
+          "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-4-取这种微信名称将被封号",
+          "rank": 4,
+          "title": "取这种微信名称将被封号",
+          "url": "https://m.baidu.com/s?word=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-5-日本约80人代表团明起访华",
+          "rank": 5,
+          "title": "日本约80人代表团明起访华",
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热议",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-6-注意-手机出现这行字马上拔卡",
+          "rank": 6,
+          "title": "注意！手机出现这行字马上拔卡",
+          "url": "https://m.baidu.com/s?word=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-7-澳门回归27周年",
+          "rank": 7,
+          "title": "澳门回归27周年",
+          "url": "https://m.baidu.com/s?word=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-8-导演魏东去世-享年58岁",
+          "rank": 8,
+          "title": "导演魏东去世 享年58岁",
+          "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-9-快递小哥用海姆立克法救下卡喉少年",
+          "rank": 9,
+          "title": "快递小哥用海姆立克法救下卡喉少年",
+          "url": "https://m.baidu.com/s?word=%E5%BF%AB%E9%80%92%E5%B0%8F%E5%93%A5%E7%94%A8%E6%B5%B7%E5%A7%86%E7%AB%8B%E5%85%8B%E6%B3%95%E6%95%91%E4%B8%8B%E5%8D%A1%E5%96%89%E5%B0%91%E5%B9%B4&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-10-cba-同曦董事长停赛10场罚款10万",
+          "rank": 10,
+          "title": "CBA：同曦董事长停赛10场罚款10万",
+          "url": "https://m.baidu.com/s?word=CBA%EF%BC%9A%E5%90%8C%E6%9B%A6%E8%91%A3%E4%BA%8B%E9%95%BF%E5%81%9C%E8%B5%9B10%E5%9C%BA%E7%BD%9A%E6%AC%BE10%E4%B8%87&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-11-茶卡盐湖边捡的盐能炒菜-不实",
+          "rank": 11,
+          "title": "茶卡盐湖边捡的盐能炒菜？不实",
+          "url": "https://m.baidu.com/s?word=%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96%E8%BE%B9%E6%8D%A1%E7%9A%84%E7%9B%90%E8%83%BD%E7%82%92%E8%8F%9C%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "辟谣",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-12-又一位-中国好声音-歌手去世年仅40岁",
+          "rank": 12,
+          "title": "又一位《中国好声音》歌手去世年仅40岁",
+          "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-13-免费的hpv疫苗靠谱吗-专家回应",
+          "rank": 13,
+          "title": "免费的HPV疫苗靠谱吗 专家回应",
+          "url": "https://m.baidu.com/s?word=%E5%85%8D%E8%B4%B9%E7%9A%84HPV%E7%96%AB%E8%8B%97%E9%9D%A0%E8%B0%B1%E5%90%97+%E4%B8%93%E5%AE%B6%E5%9B%9E%E5%BA%94&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-14-日本发生8级或以上大地震概率提高",
+          "rank": 14,
+          "title": "日本发生8级或以上大地震概率提高",
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-15-考研英语",
+          "rank": 15,
+          "title": "考研英语",
+          "url": "https://m.baidu.com/s?word=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热贴",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-16-剑桥大学校长被暂停履行部分职责",
+          "rank": 16,
+          "title": "剑桥大学校长被暂停履行部分职责",
+          "url": "https://m.baidu.com/s?word=%E5%89%91%E6%A1%A5%E5%A4%A7%E5%AD%A6%E6%A0%A1%E9%95%BF%E8%A2%AB%E6%9A%82%E5%81%9C%E5%B1%A5%E8%A1%8C%E9%83%A8%E5%88%86%E8%81%8C%E8%B4%A3&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-17-小伙撞脸少年张雪直播卖机车销量大涨",
+          "rank": 17,
+          "title": "小伙撞脸少年张雪直播卖机车销量大涨",
+          "url": "https://m.baidu.com/s?word=%E5%B0%8F%E4%BC%99%E6%92%9E%E8%84%B8%E5%B0%91%E5%B9%B4%E5%BC%A0%E9%9B%AA%E7%9B%B4%E6%92%AD%E5%8D%96%E6%9C%BA%E8%BD%A6%E9%94%80%E9%87%8F%E5%A4%A7%E6%B6%A8&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-18-男子花10余万闪婚-两晚后新娘跑了",
+          "rank": 18,
+          "title": "男子花10余万闪婚 两晚后新娘跑了",
+          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%8A%B110%E4%BD%99%E4%B8%87%E9%97%AA%E5%A9%9A+%E4%B8%A4%E6%99%9A%E5%90%8E%E6%96%B0%E5%A8%98%E8%B7%91%E4%BA%86&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-19-日本防卫省盯上了硫磺岛",
+          "rank": 19,
+          "title": "日本防卫省盯上了硫磺岛",
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-20-考研政治",
+          "rank": 20,
+          "title": "考研政治",
+          "url": "https://m.baidu.com/s?word=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热贴",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-21-向鹏独得两分-浙江队晋级男团决赛",
+          "rank": 21,
+          "title": "向鹏独得两分 浙江队晋级男团决赛",
+          "url": "https://m.baidu.com/s?word=%E5%90%91%E9%B9%8F%E7%8B%AC%E5%BE%97%E4%B8%A4%E5%88%86+%E6%B5%99%E6%B1%9F%E9%98%9F%E6%99%8B%E7%BA%A7%E7%94%B7%E5%9B%A2%E5%86%B3%E8%B5%9B&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-22-六小龄童在花果山有新身份",
+          "rank": 22,
+          "title": "六小龄童在花果山有新身份",
+          "url": "https://m.baidu.com/s?word=%E5%85%AD%E5%B0%8F%E9%BE%84%E7%AB%A5%E5%9C%A8%E8%8A%B1%E6%9E%9C%E5%B1%B1%E6%9C%89%E6%96%B0%E8%BA%AB%E4%BB%BD&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-23-梁文锋投的项目为何让投资人看不懂",
+          "rank": 23,
+          "title": "梁文锋投的项目为何让投资人看不懂",
+          "url": "https://m.baidu.com/s?word=%E6%A2%81%E6%96%87%E9%94%8B%E6%8A%95%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9C%8B%E4%B8%8D%E6%87%82&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-24-在国产大飞机上也能实时冲浪",
+          "rank": 24,
+          "title": "在国产大飞机上也能实时冲浪",
+          "url": "https://m.baidu.com/s?word=%E5%9C%A8%E5%9B%BD%E4%BA%A7%E5%A4%A7%E9%A3%9E%E6%9C%BA%E4%B8%8A%E4%B9%9F%E8%83%BD%E5%AE%9E%E6%97%B6%E5%86%B2%E6%B5%AA&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-25-跨性别女性告别奥运女子赛场",
+          "rank": 25,
+          "title": "跨性别女性告别奥运女子赛场",
+          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E6%80%A7%E5%88%AB%E5%A5%B3%E6%80%A7%E5%91%8A%E5%88%AB%E5%A5%A5%E8%BF%90%E5%A5%B3%E5%AD%90%E8%B5%9B%E5%9C%BA&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-26-神仙公司-的-神-是守住劳动底线",
+          "rank": 26,
+          "title": "“神仙公司”的“神”是守住劳动底线",
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%A5%9E%E4%BB%99%E5%85%AC%E5%8F%B8%E2%80%9D%E7%9A%84%E2%80%9C%E7%A5%9E%E2%80%9D%E6%98%AF%E5%AE%88%E4%BD%8F%E5%8A%B3%E5%8A%A8%E5%BA%95%E7%BA%BF&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-27-南京同曦总经理回应冲突",
+          "rank": 27,
+          "title": "南京同曦总经理回应冲突",
+          "url": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%90%8C%E6%9B%A6%E6%80%BB%E7%BB%8F%E7%90%86%E5%9B%9E%E5%BA%94%E5%86%B2%E7%AA%81&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-28-莫斯科市中心一餐厅起火-致1死多伤",
+          "rank": 28,
+          "title": "莫斯科市中心一餐厅起火 致1死多伤",
+          "url": "https://m.baidu.com/s?word=%E8%8E%AB%E6%96%AF%E7%A7%91%E5%B8%82%E4%B8%AD%E5%BF%83%E4%B8%80%E9%A4%90%E5%8E%85%E8%B5%B7%E7%81%AB+%E8%87%B41%E6%AD%BB%E5%A4%9A%E4%BC%A4&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-29-杭州断桥上站满了追雪的人",
+          "rank": 29,
+          "title": "杭州断桥上站满了追雪的人",
+          "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E6%96%AD%E6%A1%A5%E4%B8%8A%E7%AB%99%E6%BB%A1%E4%BA%86%E8%BF%BD%E9%9B%AA%E7%9A%84%E4%BA%BA&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-30-为什么打了流感疫苗后还可能中招",
+          "rank": 30,
+          "title": "为什么打了流感疫苗后还可能中招",
+          "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%89%93%E4%BA%86%E6%B5%81%E6%84%9F%E7%96%AB%E8%8B%97%E5%90%8E%E8%BF%98%E5%8F%AF%E8%83%BD%E4%B8%AD%E6%8B%9B&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-31-不咳嗽也可能查出肺癌",
+          "rank": 31,
+          "title": "不咳嗽也可能查出肺癌",
+          "url": "https://m.baidu.com/s?word=%E4%B8%8D%E5%92%B3%E5%97%BD%E4%B9%9F%E5%8F%AF%E8%83%BD%E6%9F%A5%E5%87%BA%E8%82%BA%E7%99%8C&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-32-苟师现场清唱直接梦回-主角",
+          "rank": 32,
+          "title": "苟师现场清唱直接梦回《主角》",
+          "url": "https://m.baidu.com/s?word=%E8%8B%9F%E5%B8%88%E7%8E%B0%E5%9C%BA%E6%B8%85%E5%94%B1%E7%9B%B4%E6%8E%A5%E6%A2%A6%E5%9B%9E%E3%80%8A%E4%B8%BB%E8%A7%92%E3%80%8B&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-33-日本边喊缺钱边扩舰队-打的什么算盘",
+          "rank": 33,
+          "title": "日本边喊缺钱边扩舰队 打的什么算盘",
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E8%BE%B9%E5%96%8A%E7%BC%BA%E9%92%B1%E8%BE%B9%E6%89%A9%E8%88%B0%E9%98%9F+%E6%89%93%E7%9A%84%E4%BB%80%E4%B9%88%E7%AE%97%E7%9B%98&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-34-长白山雾凇漂流走红",
+          "rank": 34,
+          "title": "长白山雾凇漂流走红",
+          "url": "https://m.baidu.com/s?word=%E9%95%BF%E7%99%BD%E5%B1%B1%E9%9B%BE%E5%87%87%E6%BC%82%E6%B5%81%E8%B5%B0%E7%BA%A2&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-35-男子醉酒落水-仰面漂在河上打起呼噜",
+          "rank": 35,
+          "title": "男子醉酒落水 仰面漂在河上打起呼噜",
+          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%86%89%E9%85%92%E8%90%BD%E6%B0%B4+%E4%BB%B0%E9%9D%A2%E6%BC%82%E5%9C%A8%E6%B2%B3%E4%B8%8A%E6%89%93%E8%B5%B7%E5%91%BC%E5%99%9C&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-36-空军-四剑客-不止是多了一架战机",
+          "rank": 36,
+          "title": "空军“四剑客”不止是多了一架战机",
+          "url": "https://m.baidu.com/s?word=%E7%A9%BA%E5%86%9B%E2%80%9C%E5%9B%9B%E5%89%91%E5%AE%A2%E2%80%9D%E4%B8%8D%E6%AD%A2%E6%98%AF%E5%A4%9A%E4%BA%86%E4%B8%80%E6%9E%B6%E6%88%98%E6%9C%BA&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-37-东北姑娘在杭州被冷哭",
+          "rank": 37,
+          "title": "东北姑娘在杭州被冷哭",
+          "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E5%A7%91%E5%A8%98%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%A2%AB%E5%86%B7%E5%93%AD&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-38-警方发现恩比德与应召女郎短信往来",
+          "rank": 38,
+          "title": "警方发现恩比德与应召女郎短信往来",
+          "url": "https://m.baidu.com/s?word=%E8%AD%A6%E6%96%B9%E5%8F%91%E7%8E%B0%E6%81%A9%E6%AF%94%E5%BE%B7%E4%B8%8E%E5%BA%94%E5%8F%AC%E5%A5%B3%E9%83%8E%E7%9F%AD%E4%BF%A1%E5%BE%80%E6%9D%A5&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-39-杭州发布主城区暴雪蓝色预警",
+          "rank": 39,
+          "title": "杭州发布主城区暴雪蓝色预警",
+          "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E5%8F%91%E5%B8%83%E4%B8%BB%E5%9F%8E%E5%8C%BA%E6%9A%B4%E9%9B%AA%E8%93%9D%E8%89%B2%E9%A2%84%E8%AD%A6&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-40-37岁穆勒斩获生涯第36冠",
+          "rank": 40,
+          "title": "37岁穆勒斩获生涯第36冠",
+          "url": "https://m.baidu.com/s?word=37%E5%B2%81%E7%A9%86%E5%8B%92%E6%96%A9%E8%8E%B7%E7%94%9F%E6%B6%AF%E7%AC%AC36%E5%86%A0&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-41-长沙橘子洲冬季限定皮肤已上线",
+          "rank": 41,
+          "title": "长沙橘子洲冬季限定皮肤已上线",
+          "url": "https://m.baidu.com/s?word=%E9%95%BF%E6%B2%99%E6%A9%98%E5%AD%90%E6%B4%B2%E5%86%AC%E5%AD%A3%E9%99%90%E5%AE%9A%E7%9A%AE%E8%82%A4%E5%B7%B2%E4%B8%8A%E7%BA%BF&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-42-杭州一民宿店长一拖二救起落水者",
+          "rank": 42,
+          "title": "杭州一民宿店长一拖二救起落水者",
+          "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E4%B8%80%E6%B0%91%E5%AE%BF%E5%BA%97%E9%95%BF%E4%B8%80%E6%8B%96%E4%BA%8C%E6%95%91%E8%B5%B7%E8%90%BD%E6%B0%B4%E8%80%85&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-43-nba-最能打-的主教练",
+          "rank": 43,
+          "title": "NBA“最能打”的主教练",
+          "url": "https://m.baidu.com/s?word=NBA%E2%80%9C%E6%9C%80%E8%83%BD%E6%89%93%E2%80%9D%E7%9A%84%E4%B8%BB%E6%95%99%E7%BB%83&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-44-深入推进-会移动的烟囱-减排治理",
+          "rank": 44,
+          "title": "深入推进“会移动的烟囱”减排治理",
+          "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%85%A5%E6%8E%A8%E8%BF%9B%E2%80%9C%E4%BC%9A%E7%A7%BB%E5%8A%A8%E7%9A%84%E7%83%9F%E5%9B%B1%E2%80%9D%E5%87%8F%E6%8E%92%E6%B2%BB%E7%90%86&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-45-卢昱晓机场被挤到疑似干呕",
+          "rank": 45,
+          "title": "卢昱晓机场被挤到疑似干呕",
+          "url": "https://m.baidu.com/s?word=%E5%8D%A2%E6%98%B1%E6%99%93%E6%9C%BA%E5%9C%BA%E8%A2%AB%E6%8C%A4%E5%88%B0%E7%96%91%E4%BC%BC%E5%B9%B2%E5%91%95&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-46-10岁女孩偷拿家里12700元买苹果手机",
+          "rank": 46,
+          "title": "10岁女孩偷拿家里12700元买苹果手机",
+          "url": "https://m.baidu.com/s?word=10%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%81%B7%E6%8B%BF%E5%AE%B6%E9%87%8C12700%E5%85%83%E4%B9%B0%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-47-一张身份证竟有-两张脸",
+          "rank": 47,
+          "title": "一张身份证竟有“两张脸”",
+          "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%BC%A0%E8%BA%AB%E4%BB%BD%E8%AF%81%E7%AB%9F%E6%9C%89%E2%80%9C%E4%B8%A4%E5%BC%A0%E8%84%B8%E2%80%9D&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-48-杭州西湖雪景惊艳",
+          "rank": 48,
+          "title": "杭州西湖雪景惊艳",
+          "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96%E9%9B%AA%E6%99%AF%E6%83%8A%E8%89%B3&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "热",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-49-蒯曼回应3比0袁雪娇",
+          "rank": 49,
+          "title": "蒯曼回应3比0袁雪娇",
+          "url": "https://m.baidu.com/s?word=%E8%92%AF%E6%9B%BC%E5%9B%9E%E5%BA%943%E6%AF%940%E8%A2%81%E9%9B%AA%E5%A8%87&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        },
+        {
+          "id": "baidu-50-openai新功能或淘汰键盘鼠标",
+          "rank": 50,
+          "title": "OpenAI新功能或淘汰键盘鼠标",
+          "url": "https://m.baidu.com/s?word=OpenAI%E6%96%B0%E5%8A%9F%E8%83%BD%E6%88%96%E6%B7%98%E6%B1%B0%E9%94%AE%E7%9B%98%E9%BC%A0%E6%A0%87&sa=fyb_news",
+          "hotValue": null,
+          "hotLabel": "",
+          "category": "",
+          "publishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "sourceKind": "official",
+      "sourceUrl": "https://api.bilibili.com/x/web-interface/popular?ps=50&pn=1",
+      "note": "",
+      "collectedAt": "2026-12-19T20:01:47.306Z",
+      "collectedCount": 50,
+      "items": [
+        {
+          "id": "bilibili-BV1QvUazEEEJ",
+          "rank": 1,
+          "title": "用胳膊测试椰子蟹夹力，手差点被夹断 #趣味实验",
+          "url": "https://www.bilibili.com/video/BV1QvUazEEEJ",
+          "hotValue": 657178,
+          "hotLabel": "",
+          "category": "野生动物·动物解说科普",
+          "author": "伙计探探",
+          "publishedAt": "2026-12-18T08:12:49.000Z"
+        },
+        {
+          "id": "bilibili-BV1V1U4zTEuS",
+          "rank": 2,
+          "title": "在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】",
+          "url": "https://www.bilibili.com/video/BV1V1U4zTEuS",
+          "hotValue": 682952,
+          "hotLabel": "5万点赞",
+          "category": "AI影视",
+          "author": "CZKP",
+          "publishedAt": "2026-12-17T17:11:54.000Z"
+        },
+        {
+          "id": "bilibili-BV1GFUizfE5s",
+          "rank": 3,
+          "title": "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】",
+          "url": "https://www.bilibili.com/video/BV1GFUizfE5s",
+          "hotValue": 4314522,
+          "hotLabel": "百万播放",
+          "category": "国产动画",
+          "author": "哔哩哔哩国创",
+          "publishedAt": "2026-12-19T03:00:02.000Z"
+        },
+        {
+          "id": "bilibili-BV15PU7z5ERK",
+          "rank": 4,
+          "title": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天",
+          "url": "https://www.bilibili.com/video/BV15PU7z5ERK",
+          "hotValue": 168790,
+          "hotLabel": "人气飙升",
+          "category": "其他游戏",
+          "author": "烟墨JIMOJI",
+          "publishedAt": "2026-12-19T14:21:18.000Z"
+        },
+        {
+          "id": "bilibili-BV1cfUezrEzt",
+          "rank": 5,
+          "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
+          "url": "https://www.bilibili.com/video/BV1cfUezrEzt",
+          "hotValue": 1799428,
+          "hotLabel": "百万播放",
+          "category": "动漫剪辑",
+          "author": "在下老酷",
+          "publishedAt": "2026-12-18T11:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1kcUvzuEuW",
+          "rank": 6,
+          "title": "“雨爱，但是冻雨”",
+          "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
+          "hotValue": 4771426,
+          "hotLabel": "百万播放",
+          "category": "演奏",
+          "author": "十五的月亮廿九圆",
+          "publishedAt": "2026-12-18T10:37:29.000Z"
+        },
+        {
+          "id": "bilibili-BV1RYUeztE6J",
+          "rank": 7,
+          "title": "《百万英镑》前7集合集",
+          "url": "https://www.bilibili.com/video/BV1RYUeztE6J",
+          "hotValue": 1071020,
+          "hotLabel": "百万播放",
+          "category": "影视正片搬运",
+          "author": "阿飞AIGC",
+          "publishedAt": "2026-12-18T11:33:20.000Z"
+        },
+        {
+          "id": "bilibili-BV1mSUez2Epe",
+          "rank": 8,
+          "title": "《绝区零》耀嘉音EP | 十万次心跳",
+          "url": "https://www.bilibili.com/video/BV1mSUez2Epe",
+          "hotValue": 749051,
+          "hotLabel": "12万点赞",
+          "category": "原创音乐",
+          "author": "绝区零",
+          "publishedAt": "2026-12-19T04:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1EkUYzYEko",
+          "rank": 9,
+          "title": "2026年全球总决赛LPL纪录片《风起今朝》",
+          "url": "https://www.bilibili.com/video/BV1EkUYzYEko",
+          "hotValue": 1269464,
+          "hotLabel": "",
+          "category": "人文·历史",
+          "author": "哔哩哔哩纪录片",
+          "publishedAt": "2026-12-19T11:00:02.000Z"
+        },
+        {
+          "id": "bilibili-BV1FLU8zsEkD",
+          "rank": 10,
+          "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+          "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+          "hotValue": 1572426,
+          "hotLabel": "百万播放",
+          "category": "AI音乐",
+          "author": "抽乐个大象",
+          "publishedAt": "2026-12-18T04:14:08.000Z"
+        },
+        {
+          "id": "bilibili-BV1eQUYz4E7R",
+          "rank": 11,
+          "title": "mj宇宙灭建国在主宇宙开启了新冒险",
+          "url": "https://www.bilibili.com/video/BV1eQUYz4E7R",
+          "hotValue": 748072,
+          "hotLabel": "6万点赞",
+          "category": "AI影视",
+          "author": "弩歌",
+          "publishedAt": "2026-12-18T12:20:51.000Z"
+        },
+        {
+          "id": "bilibili-BV19iC2zjEKZ",
+          "rank": 12,
+          "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
+          "url": "https://www.bilibili.com/video/BV19iC2zjEKZ",
+          "hotValue": 756910,
+          "hotLabel": "19万点赞",
+          "category": "鬼畜综合",
+          "author": "哦呼w",
+          "publishedAt": "2026-12-18T08:41:29.000Z"
+        },
+        {
+          "id": "bilibili-BV17SUvziE6f",
+          "rank": 13,
+          "title": "不通关……就永远无法逃离这场噩梦……",
+          "url": "https://www.bilibili.com/video/BV17SUvziE6f",
+          "hotValue": 742016,
+          "hotLabel": "8万点赞",
+          "category": "其他游戏",
+          "author": "老番茄",
+          "publishedAt": "2026-12-19T03:35:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1SzUaz1EgB",
+          "rank": 14,
+          "title": "《你看我像啥》",
+          "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
+          "hotValue": 5046021,
+          "hotLabel": "百万播放",
+          "category": "AI影视",
+          "author": "Flicker2045",
+          "publishedAt": "2026-12-18T06:50:35.000Z"
+        },
+        {
+          "id": "bilibili-BV1kZUez3EQW",
+          "rank": 15,
+          "title": "酒鬼女神OP｜但是纯手绘亿帧版                                             【bilibilionly同人扶持计划】",
+          "url": "https://www.bilibili.com/video/BV1kZUez3EQW",
+          "hotValue": 1384067,
+          "hotLabel": "百万播放",
+          "category": "同人动画",
+          "author": "蹦蹦是天才呐",
+          "publishedAt": "2026-12-18T10:32:18.000Z"
+        },
+        {
+          "id": "bilibili-BV18umRzrEBX",
+          "rank": 16,
+          "title": "《今天有神仙来视察》",
+          "url": "https://www.bilibili.com/video/BV18umRzrEBX",
+          "hotValue": 1567112,
+          "hotLabel": "百万播放",
+          "category": "AI影视",
+          "author": "Flicker2045",
+          "publishedAt": "2026-12-17T06:06:09.000Z"
+        },
+        {
+          "id": "bilibili-BV1wVUazeEgV",
+          "rank": 17,
+          "title": "大家好，我是m0NESY，今天我终于入驻B站啦！",
+          "url": "https://www.bilibili.com/video/BV1wVUazeEgV",
+          "hotValue": 762346,
+          "hotLabel": "8万点赞",
+          "category": "射击游戏",
+          "author": "realm0NESY",
+          "publishedAt": "2026-12-19T09:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1QVUhzyEVs",
+          "rank": 18,
+          "title": "接下来便是众神的反攻时间!",
+          "url": "https://www.bilibili.com/video/BV1QVUhzyEVs",
+          "hotValue": 1482999,
+          "hotLabel": "百万播放",
+          "category": "同人动画",
+          "author": "橙岚ck",
+          "publishedAt": "2026-12-18T02:53:05.000Z"
+        },
+        {
+          "id": "bilibili-BV1X6UizhE2r",
+          "rank": 19,
+          "title": "电诈新据点！反复政变的非洲岛国【东非08丨马达加斯加】",
+          "url": "https://www.bilibili.com/video/BV1X6UizhE2r",
+          "hotValue": 716340,
+          "hotLabel": "",
+          "category": "人文历史",
+          "author": "小王Albert",
+          "publishedAt": "2026-12-19T01:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV17jU8z9EDo",
+          "rank": 20,
+          "title": "【纪录片】守护解放西·传承季 第5集 青春“修正”时",
+          "url": "https://www.bilibili.com/video/BV17jU8z9EDo",
+          "hotValue": 1317289,
+          "hotLabel": "",
+          "category": "社会观察",
+          "author": "哔哩哔哩纪录片",
+          "publishedAt": "2026-12-18T12:00:01.000Z"
+        },
+        {
+          "id": "bilibili-BV168U7zxEkC",
+          "rank": 21,
+          "title": "小时候我就这样打架",
+          "url": "https://www.bilibili.com/video/BV168U7zxEkC",
+          "hotValue": 83154,
+          "hotLabel": "很多人分享",
+          "category": "同人动画",
+          "author": "乐吔chckW7X",
+          "publishedAt": "2026-12-19T14:00:50.000Z"
+        },
+        {
+          "id": "bilibili-BV1sFUtzoErg",
+          "rank": 22,
+          "title": "一口气跳完2026年热门舞蹈！",
+          "url": "https://www.bilibili.com/video/BV1sFUtzoErg",
+          "hotValue": 5593569,
+          "hotLabel": "百万播放",
+          "category": "舞蹈综合",
+          "author": "伢伢gagako",
+          "publishedAt": "2026-12-18T04:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1xhUvzUEX5",
+          "rank": 23,
+          "title": "鳌太线模拟器百人联机模式现已上线！带上你的好友一起来征服赛博鳌太线吧！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1xhUvzUEX5",
+          "hotValue": 593919,
+          "hotLabel": "",
+          "category": "徒步",
+          "author": "胖蟹工坊",
+          "publishedAt": "2026-12-19T00:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1eLUvzfELS",
+          "rank": 24,
+          "title": "终于从中国走到欧洲了！拉在路上正式完结",
+          "url": "https://www.bilibili.com/video/BV1eLUvzfELS",
+          "hotValue": 722138,
+          "hotLabel": "人气飙升",
+          "category": "骑行",
+          "author": "拉宏桑",
+          "publishedAt": "2026-12-19T04:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1m2UezUED9",
+          "rank": 25,
+          "title": "互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林",
+          "url": "https://www.bilibili.com/video/BV1m2UezUED9",
+          "hotValue": 1342217,
+          "hotLabel": "百万播放",
+          "category": "旅游记录",
+          "author": "杰克小兔",
+          "publishedAt": "2026-12-18T11:03:17.000Z"
+        },
+        {
+          "id": "bilibili-BV1YYUazDEca",
+          "rank": 26,
+          "title": "朋友说，他在MC复刻了《Call Your name》",
+          "url": "https://www.bilibili.com/video/BV1YYUazDEca",
+          "hotValue": 388632,
+          "hotLabel": "5万点赞",
+          "category": "演奏",
+          "author": "爱吃奶酪酱_",
+          "publishedAt": "2026-12-18T08:23:35.000Z"
+        },
+        {
+          "id": "bilibili-BV1TUUezEE2P",
+          "rank": 27,
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "hotValue": 302210,
+          "hotLabel": "8万点赞",
+          "category": "其他游戏",
+          "author": "土豆味小哲",
+          "publishedAt": "2026-12-18T10:01:39.000Z"
+        },
+        {
+          "id": "bilibili-BV1ZjU8zXEXi",
+          "rank": 28,
+          "title": "国民舅舅想和我一起评车，这能行吗？",
+          "url": "https://www.bilibili.com/video/BV1ZjU8zXEXi",
+          "hotValue": 1039401,
+          "hotLabel": "6万点赞",
+          "category": "汽车测评",
+          "author": "极速拍档",
+          "publishedAt": "2026-12-18T09:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1QjmSzhEZJ",
+          "rank": 29,
+          "title": "《伪面庄园》小心他们的伪装。。",
+          "url": "https://www.bilibili.com/video/BV1QjmSzhEZJ",
+          "hotValue": 652429,
+          "hotLabel": "8万点赞",
+          "category": "沙盒类",
+          "author": "KL_qiqi_",
+          "publishedAt": "2026-12-19T03:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1SEUhz3ERy",
+          "rank": 30,
+          "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+          "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
+          "hotValue": 2306324,
+          "hotLabel": "百万播放",
+          "category": "影视解读",
+          "author": "BuriedAlien",
+          "publishedAt": "2026-12-18T04:07:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1HiUYzqEE6",
+          "rank": 31,
+          "title": "我在地上抽搐，在我自己的💩里！！！",
+          "url": "https://www.bilibili.com/video/BV1HiUYzqEE6",
+          "hotValue": 136401,
+          "hotLabel": "",
+          "category": "其他游戏",
+          "author": "俊杰的奇妙冒险",
+          "publishedAt": "2026-12-18T13:19:16.000Z"
+        },
+        {
+          "id": "bilibili-BV1sVmDzpEmz",
+          "rank": 32,
+          "title": "“这回忆的漩涡 快要吞没我.”|《海屿你（凑企鹅版）》1.02x",
+          "url": "https://www.bilibili.com/video/BV1sVmDzpEmz",
+          "hotValue": 853339,
+          "hotLabel": "8万点赞",
+          "category": "电台·歌单",
+          "author": "一支yuuu",
+          "publishedAt": "2026-12-17T00:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV14oULzFEnu",
+          "rank": 33,
+          "title": "怎么才能破解bug史上最高的山？什么叫去哪其实都是世界顶端！",
+          "url": "https://www.bilibili.com/video/BV14oULzFEnu",
+          "hotValue": 295539,
+          "hotLabel": "",
+          "category": "沙盒类",
+          "author": "这里是莱里",
+          "publishedAt": "2026-12-19T09:30:59.000Z"
+        },
+        {
+          "id": "bilibili-BV1uZUhzyEJM",
+          "rank": 34,
+          "title": "“全宇宙文明最猎奇的游戏”",
+          "url": "https://www.bilibili.com/video/BV1uZUhzyEJM",
+          "hotValue": 1433918,
+          "hotLabel": "百万播放",
+          "category": "其他游戏",
+          "author": "SAN三个鸡",
+          "publishedAt": "2026-12-18T08:45:40.000Z"
+        },
+        {
+          "id": "bilibili-BV1h1mXzuE2M",
+          "rank": 35,
+          "title": "“她借他的身，她领他回家",
+          "url": "https://www.bilibili.com/video/BV1h1mXzuE2M",
+          "hotValue": 538286,
+          "hotLabel": "5万点赞",
+          "category": "影视剪辑",
+          "author": "冬兜兜05",
+          "publishedAt": "2026-12-16T23:44:14.000Z"
+        },
+        {
+          "id": "bilibili-BV1KAUaz3EUM",
+          "rank": 36,
+          "title": "我们跟毁灭博士那个byd拼了吧！【复联5搞笑二创】",
+          "url": "https://www.bilibili.com/video/BV1KAUaz3EUM",
+          "hotValue": 1394093,
+          "hotLabel": "百万播放",
+          "category": "鬼畜综合",
+          "author": "明灯-专注脑洞一百年",
+          "publishedAt": "2026-12-18T09:43:03.000Z"
+        },
+        {
+          "id": "bilibili-BV1RXC1z1Egp",
+          "rank": 37,
+          "title": "巡演，提瓦特！！【原神旅途正长 × bilibilionly】",
+          "url": "https://www.bilibili.com/video/BV1RXC1z1Egp",
+          "hotValue": 151282,
+          "hotLabel": "",
+          "category": "同人动画",
+          "author": "叶玲秋雨",
+          "publishedAt": "2026-12-19T11:20:57.000Z"
+        },
+        {
+          "id": "bilibili-BV1dEm9z1EPZ",
+          "rank": 38,
+          "title": "伪人能不能上电梯得看我心情",
+          "url": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
+          "hotValue": 7593715,
+          "hotLabel": "百万播放",
+          "category": "其他游戏",
+          "author": "拧不动啊真拧不动",
+          "publishedAt": "2026-12-17T09:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV169U8ztEtH",
+          "rank": 39,
+          "title": "霍格沃兹东北校区开学典礼，同学们最害怕的居然是……",
+          "url": "https://www.bilibili.com/video/BV169U8ztEtH",
+          "hotValue": 943623,
+          "hotLabel": "",
+          "category": "鬼畜综合",
+          "author": "YZ_金鱼",
+          "publishedAt": "2026-12-18T03:30:53.000Z"
+        },
+        {
+          "id": "bilibili-BV1Y5UYzQErF",
+          "rank": 40,
+          "title": "2026年的3D打印，进化成什么样了？",
+          "url": "https://www.bilibili.com/video/BV1Y5UYzQErF",
+          "hotValue": 3356632,
+          "hotLabel": "百万播放",
+          "category": "自制发明/设备",
+          "author": "影视飓风",
+          "publishedAt": "2026-12-18T09:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1s3UezCExk",
+          "rank": 41,
+          "title": "【全网首发!】一个猜想 颠覆你对复联五的认知！",
+          "url": "https://www.bilibili.com/video/BV1s3UezCExk",
+          "hotValue": 462898,
+          "hotLabel": "1万分享",
+          "category": "影视解读",
+          "author": "澜山同学",
+          "publishedAt": "2026-12-18T12:46:20.000Z"
+        },
+        {
+          "id": "bilibili-BV1VXUYzdExx",
+          "rank": 42,
+          "title": "50岁，资助50个孩子",
+          "url": "https://www.bilibili.com/video/BV1VXUYzdExx",
+          "hotValue": 565459,
+          "hotLabel": "16万点赞",
+          "category": "随拍·综合",
+          "author": "彝人烟火",
+          "publishedAt": "2026-12-18T12:40:24.000Z"
+        },
+        {
+          "id": "bilibili-BV1VxU8zmEXE",
+          "rank": 43,
+          "title": "GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！",
+          "url": "https://www.bilibili.com/video/BV1VxU8zmEXE",
+          "hotValue": 332883,
+          "hotLabel": "很多人分享",
+          "category": "AI杂谈",
+          "author": "大咖视野",
+          "publishedAt": "2026-12-18T05:06:28.000Z"
+        },
+        {
+          "id": "bilibili-BV1K6Utz8ECj",
+          "rank": 44,
+          "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+          "url": "https://www.bilibili.com/video/BV1K6Utz8ECj",
+          "hotValue": 2207247,
+          "hotLabel": "百万播放",
+          "category": "AI影视",
+          "author": "Foyege弗曳哥",
+          "publishedAt": "2026-12-18T10:30:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1DaUzzeEwT",
+          "rank": 45,
+          "title": "“尊界V800事件”调查结果公布",
+          "url": "https://www.bilibili.com/video/BV1DaUzzeEwT",
+          "hotValue": 1021629,
+          "hotLabel": "5万点赞",
+          "category": "社会资讯",
+          "author": "央视新闻",
+          "publishedAt": "2026-12-19T01:14:36.000Z"
+        },
+        {
+          "id": "bilibili-BV17mUGzzEYD",
+          "rank": 46,
+          "title": "《天下第一刀》【年度动画巡礼】",
+          "url": "https://www.bilibili.com/video/BV17mUGzzEYD",
+          "hotValue": 327634,
+          "hotLabel": "",
+          "category": "AI影视",
+          "author": "Flicker2045",
+          "publishedAt": "2026-12-19T07:42:19.000Z"
+        },
+        {
+          "id": "bilibili-BV1cnUezqEdf",
+          "rank": 47,
+          "title": "《复联5》彩蛋解析！漫画原作有多好看？甩电影十条街！",
+          "url": "https://www.bilibili.com/video/BV1cnUezqEdf",
+          "hotValue": 1017061,
+          "hotLabel": "1万分享",
+          "category": "影视解读",
+          "author": "努力的Lorre",
+          "publishedAt": "2026-12-18T10:59:27.000Z"
+        },
+        {
+          "id": "bilibili-BV1XAmRz1EQy",
+          "rank": 48,
+          "title": "《我家闹人了》",
+          "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+          "hotValue": 4826104,
+          "hotLabel": "百万播放",
+          "category": "同人动画",
+          "author": "Flicker2045",
+          "publishedAt": "2026-12-17T06:22:34.000Z"
+        },
+        {
+          "id": "bilibili-BV1YmUKzLEyc",
+          "rank": 49,
+          "title": "《叙世沙》首曝概念PV｜沙中世界",
+          "url": "https://www.bilibili.com/video/BV1YmUKzLEyc",
+          "hotValue": 2494241,
+          "hotLabel": "",
+          "category": "其他游戏",
+          "author": "叙世沙",
+          "publishedAt": "2026-12-19T03:00:00.000Z"
+        },
+        {
+          "id": "bilibili-BV1UBU8zBELZ",
+          "rank": 50,
+          "title": "《为什么像我这么拉风的男人，却在做送外卖》",
+          "url": "https://www.bilibili.com/video/BV1UBU8zBELZ",
+          "hotValue": 1288815,
+          "hotLabel": "百万播放",
+          "category": "鬼畜综合",
+          "author": "闲人1943",
+          "publishedAt": "2026-12-18T03:25:30.000Z"
+        }
+      ]
+    }
+  ]
+}
