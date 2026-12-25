@@ -1,31 +1,655 @@
 {
   "schemaVersion": 1,
   "dataMode": "live",
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-22T20:01:13Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:53:53.621Z",
   "timezone": "Asia/Shanghai",
-  "summary": {"topicCount": 12, "urgentCount": 3, "crossPlatformCount": 5, "formulaReadyCount": 12},
+  "summary": {
+    "topicCount": 9,
+    "urgentCount": 2,
+    "crossPlatformCount": 7,
+    "formulaReadyCount": 9
+  },
   "sourceStatus": [
-    {"id":"douyin","name":"抖音","status":"fresh","items":47,"updatedAt":"2026-12-22T20:00:04.306Z"},
-    {"id":"weibo","name":"微博","status":"fresh","items":50,"updatedAt":"2026-12-22T20:00:04.306Z"},
-    {"id":"zhihu","name":"知乎","status":"partial","items":20,"updatedAt":"2026-12-22T20:00:04.306Z"},
-    {"id":"xiaohongshu","name":"小红书","status":"partial","items":20,"updatedAt":"2026-12-22T20:00:04.306Z"},
-    {"id":"baidu","name":"百度","status":"fresh","items":50,"updatedAt":"2026-12-22T20:00:04.306Z"},
-    {"id":"bilibili","name":"B站","status":"fresh","items":50,"updatedAt":"2026-12-22T20:00:04.306Z"}
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 48,
+      "updatedAt": "2026-12-25T05:53:32.579Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-25T05:53:32.579Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 30,
+      "updatedAt": "2026-12-25T05:53:32.579Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-25T05:53:32.579Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-25T05:53:32.579Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-25T05:53:32.579Z"
+    }
   ],
-  "trendHistory": {"times":["2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23"],"series":{"douyin":[49,49,50,50,48,50,47],"weibo":[50,50,50,50,50,50,50],"zhihu":[28,30,30,30,30,30,20],"xiaohongshu":[10,10,10,10,10,20,20],"baidu":[50,50,50,50,50,50,50],"bilibili":[50,50,50,50,50,50,50]}},
+  "trendHistory": {
+    "times": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-25"
+    ],
+    "series": {
+      "douyin": [
+        49,
+        50,
+        50,
+        48,
+        50,
+        47,
+        48
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        20,
+        30
+      ],
+      "xiaohongshu": [
+        10,
+        10,
+        10,
+        10,
+        20,
+        20,
+        20
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "bilibili": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
+    }
+  },
   "topics": [
-    {"id":"liuyang-fireworks-report-evidence-card","rank":1,"title":"烟花厂事故跨榜出现：把信息更新做成证据卡","brief":"热榜同时出现事故细节、调查报告与问责等不同说法。内容可只讲公开信息如何分层：先找原始通报，再分开记录事故、调查与处置，避免复述未核实伤亡或责任细节。","category":"公共安全与信息","momentum":"peak","urgency":"now","heat":98,"crossPlatform":4,"mathFit":97,"visualFit":89,"lifeFit":94,"questionDensity":99,"priority":97,"platforms":[{"id":"douyin","rank":1,"score":100,"trend":"当日原榜"},{"id":"zhihu","rank":3,"score":96,"trend":"当日原榜"},{"id":"baidu","rank":21,"score":75,"trend":"当日原榜"},{"id":"weibo","rank":30,"score":66,"trend":"当日原榜"}],"keywords":["烟花厂","事故通报","调查报告","信息核验"],"mathAngles":["按时间、来源与结论做三列表","把事实、待核与评论分层","不以热度替代权威通报"],"hooks":["同一事故的热搜，哪些是事实更新，哪些还只是转述？","公共安全热点，怎样不制造二次信息伤害？"],"recommendedFormat":{"duration":"45–75 秒","structure":"热榜切片 → 证据分层卡 → 原始通报入口提醒"},"factStatus":"needs-review","sources":[{"name":"抖音原榜：浏阳烟花厂爆炸事故更多细节披露","url":"https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2","type":"platform"},{"name":"知乎原榜：烟花厂事故调查报告讨论","url":"https://www.zhihu.com/question/2118754013613253505","type":"platform"},{"name":"百度原榜：湖南烟花厂爆炸事故细节披露","url":"https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2&sa=fyb_news","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"jd-dreame-investment-claim-map","rank":2,"title":"京东与追觅合作跨四榜：把商业消息拆成待证问题","brief":"注资、持股、金额和合作影响被不同榜单分别提起。可用一张“谁说了什么”的关系图整理公开说法，不把平台标题或讨论直接当作交易定论。","category":"商业与消费","momentum":"rising","urgency":"now","heat":95,"crossPlatform":4,"mathFit":94,"visualFit":91,"lifeFit":91,"questionDensity":97,"priority":95,"platforms":[{"id":"douyin","rank":5,"score":94,"trend":"当日原榜"},{"id":"zhihu","rank":4,"score":93,"trend":"当日原榜"},{"id":"baidu","rank":12,"score":83,"trend":"当日原榜"},{"id":"weibo","rank":35,"score":61,"trend":"当日原榜"}],"keywords":["京东","追觅","投资","消费科技"],"mathAngles":["投资主体、金额、持股与合作分开画","为每一项留出公告来源栏","把“影响”与已经发生的交易区分"],"hooks":["一条投资热搜里，到底有几件不同的事？","看到“注资”二字，创作者应该先核对哪四项？"],"recommendedFormat":{"duration":"60–90 秒","structure":"跨榜标题 → 交易信息关系图 → 公司公告待补"},"factStatus":"needs-review","sources":[{"name":"抖音原榜：京东决定向追觅科技注资","url":"https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84","type":"platform"},{"name":"知乎原榜：京东集团决定向追觅科技注资","url":"https://www.zhihu.com/question/2118691188056384048","type":"platform"},{"name":"百度原榜：京东经牵线注资追觅","url":"https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C%E7%BB%8F%E7%89%B5%E7%BA%BF%E6%B3%A8%E8%B5%84%E8%BF%BD%E8%A7%85+%E9%87%91%E9%A2%9D%E7%BA%A620%E4%BA%BF%E5%85%83&sa=fyb_news","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"starship-test-flight-decision-map","rank":3,"title":"星舰试飞登顶：把一次发射讲成约束检查","brief":"热榜标题称试飞成功。适合用任务目标、天气、系统状态、空域和公开结果五个节点解释工程决策；具体结果和时间线必须回到任务方的一手发布复核。","category":"航天与工程","momentum":"peak","urgency":"today","heat":92,"crossPlatform":1,"mathFit":97,"visualFit":98,"lifeFit":84,"questionDensity":94,"priority":92,"platforms":[{"id":"douyin","rank":2,"score":99,"trend":"当日原榜"}],"keywords":["星舰","试飞","发射窗口","工程约束"],"mathAngles":["用约束图替代结果口号","区分计划、执行与公开确认","不从单次任务推断长期能力"],"hooks":["火箭能不能发射，不只取决于倒计时。","一次试飞成功的新闻，怎样讲清它仍需核对什么？"],"recommendedFormat":{"duration":"60–90 秒","structure":"热榜标题 → 五项发射约束 → 官方任务记录待补"},"factStatus":"needs-review","sources":[{"name":"抖音原榜：星舰第16次试飞发射成功","url":"https://www.douyin.com/search/%E6%98%9F%E8%88%B0%E7%AC%AC16%E6%AC%A1%E8%AF%95%E9%A3%9E%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"semiconductor-statement-source-layers","rank":4,"title":"半导体声明热议：先分清声明、政策与市场影响","brief":"行业协会声明和海外法案讨论同时出现。内容可把已公开的文本、政策解释、企业影响推测分成三层，避免把标题中的立场词变成未经证实的行业结论。","category":"产业与政策","momentum":"rising","urgency":"now","heat":89,"crossPlatform":2,"mathFit":95,"visualFit":83,"lifeFit":82,"questionDensity":97,"priority":90,"platforms":[{"id":"weibo","rank":2,"score":98,"trend":"当日原榜"},{"id":"zhihu","rank":8,"score":83,"trend":"当日原榜"}],"keywords":["半导体","行业声明","法案","政策解读"],"mathAngles":["文件原文、解释与预测三层","政策生效范围与时间节点并列","用条件句表达影响路径"],"hooks":["一则产业声明，哪些部分能直接读，哪些还只是推演？","政策热搜最容易被省略掉的条件是什么？"],"recommendedFormat":{"duration":"60–90 秒","structure":"两条热榜 → 三层来源图 → 原文与法规入口待补"},"factStatus":"needs-review","sources":[{"name":"微博原榜：中国半导体行业协会呼吁反制","url":"https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6","type":"platform"},{"name":"知乎原榜：MATCH法案影响讨论","url":"https://www.zhihu.com/question/2115228937928307967","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"winter-tourism-snow-holiday-planning","rank":5,"title":"雪假带热冬游：用一张行动卡讲清出行热度","brief":"北方冬季旅游因雪假上榜。可用目的地、预算、天气、交通和备选方案五栏组织内容；具体雪况、价格和开放信息都应以当地文旅与交通公告为准。","category":"旅行与生活","momentum":"rising","urgency":"today","heat":85,"crossPlatform":1,"mathFit":88,"visualFit":97,"lifeFit":96,"questionDensity":89,"priority":87,"platforms":[{"id":"douyin","rank":3,"score":98,"trend":"当日原榜"}],"keywords":["雪假","冬游","旅行计划","冰雪"],"mathAngles":["预算、时间、天气与交通四栏","把攻略推荐与实时信息分开","给不可控天气留备选项"],"hooks":["一张雪假旅行攻略，最不该漏掉的是哪一栏？","冬游热度来了，怎样把氛围感拍成可执行计划？"],"recommendedFormat":{"duration":"45–75 秒","structure":"热榜画面 → 五栏行动卡 → 当地官方信息提醒"},"factStatus":"needs-review","sources":[{"name":"抖音原榜：雪假带热北方多地冬季旅游","url":"https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"city-projects-progress-explainer","rank":6,"title":"交通项目进展上榜：用时间轴避免“通了”的误读","brief":"“取得进展”不是同义于已开通。适合把立项、建设、试运行、验收、运营拆成时间轴，并提醒观众查阅项目主管部门的最新公告。","category":"城市与基建","momentum":"steady","urgency":"today","heat":80,"crossPlatform":1,"mathFit":90,"visualFit":88,"lifeFit":91,"questionDensity":88,"priority":82,"platforms":[{"id":"weibo","rank":3,"score":97,"trend":"当日原榜"}],"keywords":["交通","基建","项目进展","时间线"],"mathAngles":["建设状态的五段时间轴","项目里程碑与乘客体验分开","一张图标注信息发布日期"],"hooks":["“交通项目有进展”离你能坐上它还有几步？","基建新闻怎样讲，才不会把施工节点讲成开通日期？"],"recommendedFormat":{"duration":"45–75 秒","structure":"热榜标题 → 五段里程碑 → 主管部门公告待补"},"factStatus":"needs-review","sources":[{"name":"微博原榜：多项交通重点项目取得进展","url":"https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%A1%B9%E4%BA%A4%E9%80%9A%E9%87%8D%E7%82%B9%E9%A1%B9%E7%9B%AE%E5%8F%96%E5%BE%97%E8%BF%9B%E5%B1%95%23","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"shanghai-land-price-headline-check","rank":7,"title":"上海拿地数字跨榜：把一串金额放回交易语境","brief":"同一金额同时出现在微博与百度。可讲地块、竞得主体、计价口径、用途和公告时间五项核对，不以单一成交数字外推城市楼市或企业经营结论。","category":"财经与城市","momentum":"rising","urgency":"today","heat":78,"crossPlatform":2,"mathFit":96,"visualFit":83,"lifeFit":88,"questionDensity":94,"priority":83,"platforms":[{"id":"weibo","rank":10,"score":90,"trend":"当日原榜"},{"id":"baidu","rank":8,"score":92,"trend":"当日原榜"}],"keywords":["土地交易","上海","金额","数据口径"],"mathAngles":["总价、单价、面积和用途不可混读","标出竞价与成交的时间点","区分一宗交易与整体市场"],"hooks":["一串拿地金额，为什么不能直接推出市场结论？","看城市财经热搜，先核对哪五个字段？"],"recommendedFormat":{"duration":"45–75 秒","structure":"跨榜标题 → 五项交易字段 → 土地公告待补"},"factStatus":"needs-review","sources":[{"name":"微博原榜：字节23.32亿上海拿地","url":"https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0%23","type":"platform"},{"name":"百度原榜：字节23.32亿上海拿地","url":"https://m.baidu.com/s?word=%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0&sa=fyb_news","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"health-insurance-years-local-rules","rank":8,"title":"医保缴费年限热议：别用一条热搜替代本地规则","brief":"热榜涉及多地缴费年限。适合提醒观众按参保地、人员类别、过渡政策和官方生效日期查询；不在未查到当地文件前给出个人资格判断。","category":"民生与政策","momentum":"rising","urgency":"today","heat":76,"crossPlatform":1,"mathFit":94,"visualFit":76,"lifeFit":99,"questionDensity":98,"priority":84,"platforms":[{"id":"weibo","rank":13,"score":86,"trend":"当日原榜"}],"keywords":["医保","缴费年限","本地政策","参保"],"mathAngles":["把地点、身份、年限、生效日期并列","政策表述与个人资格结论分开","优先链接参保地官方渠道"],"hooks":["涉及医保的热搜，为什么最重要的四个字是“看参保地”？","一条民生政策视频，怎样不把个案说成全国规则？"],"recommendedFormat":{"duration":"45–60 秒","structure":"热榜问题 → 四项本地核对 → 官方咨询渠道提醒"},"factStatus":"needs-review","sources":[{"name":"微博原榜：多地医保缴费年限延至男30女25","url":"https://s.weibo.com/weibo?q=%E5%A4%9A%E5%9C%B0%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90%E5%BB%B6%E8%87%B3%E7%94%B730%E5%A5%B325","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"ai-content-spam-governance-card","rank":9,"title":"AI 软文治理上榜：把“信息污染”画成责任链","brief":"热榜讨论 AI 生成内容与平台治理。可将生成、发布、检索呈现、举报和处置画为责任链；具体处罚、主体和法规依据需回到官方文书或监管发布核验。","category":"创作与平台","momentum":"rising","urgency":"today","heat":74,"crossPlatform":1,"mathFit":95,"visualFit":91,"lifeFit":85,"questionDensity":96,"priority":81,"platforms":[{"id":"zhihu","rank":15,"score":75,"trend":"当日原榜"}],"keywords":["AI内容","软文","平台治理","信息质量"],"mathAngles":["生成到处置的五段责任链","区分内容质量、标识与违法判断","让每一项主张对应可访问出处"],"hooks":["AI 内容泛滥时，真正该追问的是模型，还是分发链？","一张责任链图，怎样把“信息污染”说清楚？"],"recommendedFormat":{"duration":"60–90 秒","structure":"热榜争议 → 责任链图 → 官方文书待补"},"factStatus":"needs-review","sources":[{"name":"知乎原榜：AI生成GEO软文治理讨论","url":"https://www.zhihu.com/question/2117893601418125503","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"family-flu-prevention-decision-tree","rank":10,"title":"流感季家庭防护：用分人群决策树替代万能建议","brief":"热榜问及老人和儿童的家庭防护。内容可提供“何时观察、何时联系专业人员、何时避免自行判断”的决策框架；不替代诊断，不给出个体化用药结论。","category":"健康与家庭","momentum":"steady","urgency":"today","heat":72,"crossPlatform":1,"mathFit":91,"visualFit":82,"lifeFit":99,"questionDensity":95,"priority":80,"platforms":[{"id":"zhihu","rank":20,"score":68,"trend":"当日原榜"}],"keywords":["流感季","家庭防护","老人","儿童"],"mathAngles":["按人群和风险分支组织问题","把日常防护与就医判断分开","健康建议配权威公共卫生来源"],"hooks":["家里老人和孩子都在，防护建议为什么不能只讲一套？","健康内容怎样给出框架，又不越过诊断边界？"],"recommendedFormat":{"duration":"45–75 秒","structure":"热榜问题 → 家庭决策树 → 专业机构信息提醒"},"factStatus":"needs-review","sources":[{"name":"知乎原榜：流感季不同人群防护策略","url":"https://www.zhihu.com/question/2118465902039545688","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"winter-solstice-dumpling-storyboard","rank":11,"title":"冬至饺子刷屏：让节令内容兼具味道与出处","brief":"饺子盲盒、做法更新与馅料比拼同时在榜。可从家庭记忆、做法差异、地域来源和食材安全四层拍摄，不把个人偏好包装成唯一传统。","category":"饮食与节令","momentum":"peak","urgency":"today","heat":70,"crossPlatform":2,"mathFit":84,"visualFit":98,"lifeFit":97,"questionDensity":82,"priority":79,"platforms":[{"id":"douyin","rank":14,"score":82,"trend":"当日原榜"},{"id":"baidu","rank":34,"score":58,"trend":"当日原榜"},{"id":"baidu","rank":48,"score":45,"trend":"当日原榜"}],"keywords":["冬至","饺子","节令饮食","家庭记忆"],"mathAngles":["家庭记忆、做法、地域、食材四层","区分地方习俗与普遍结论","用镜头记录步骤而非夸张功效"],"hooks":["冬至吃饺子，怎么拍才不只是一条美食模板？","一盘饺子里，可以装下哪些地方记忆？"],"recommendedFormat":{"duration":"45–60 秒","structure":"热榜食物 → 四层故事板 → 食材与习俗来源提醒"},"factStatus":"needs-review","sources":[{"name":"抖音原榜：一起开冬至饺子盲盒","url":"https://www.douyin.com/search/%E4%B8%80%E8%B5%B7%E5%BC%80%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%9B%B2%E7%9B%92","type":"platform"},{"name":"百度原榜：冬至饺子馅大比拼","url":"https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E9%A6%85%E5%A4%A7%E6%AF%94%E6%8B%BC&sa=fyb_news","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"},
-    {"id":"water-stain-ring-home-science","rank":12,"title":"水渍为什么留圈：一条家庭现象的观察实验","brief":"B站热门视频把水渍留圈带回日常观察。可用同一表面、不同液滴与干燥条件做可重复的小实验，清楚标注这是现象演示而不是清洁或健康承诺。","category":"科学与生活","momentum":"steady","urgency":"evergreen","heat":67,"crossPlatform":1,"mathFit":96,"visualFit":95,"lifeFit":90,"questionDensity":90,"priority":76,"platforms":[{"id":"bilibili","rank":23,"score":72,"trend":"当日原榜"}],"keywords":["水渍","蒸发","家庭实验","科学观察"],"mathAngles":["一次只改变一个条件","用照片时间线记录边缘变化","把观察、解释与外推分开"],"hooks":["水干了，为什么脏东西偏偏喜欢待在边上？","一个杯垫上的小圈，怎样拍成可复现的观察实验？"],"recommendedFormat":{"duration":"45–75 秒","structure":"生活现象 → 条件对照实验 → 观察与解释边界"},"factStatus":"needs-review","sources":[{"name":"B站原榜：为什么水渍干了总会留个圈？","url":"https://www.bilibili.com/video/BV1XsSFzfEWo","type":"platform"}],"updatedAt":"2026-12-22T20:01:13Z"}
+    {
+      "id": "lunch-meat",
+      "rank": 1,
+      "title": "午餐肉争议：从食材疑问到餐厅回应",
+      "brief": "微博与百度均出现有关午餐肉的讨论及回应。可梳理质疑、商家回应和待核实信息，避免仅凭外观判断食品成分。",
+      "category": "消费与餐饮",
+      "momentum": "steady",
+      "urgency": "now",
+      "heat": 96,
+      "crossPlatform": 2,
+      "mathFit": 94,
+      "visualFit": 90,
+      "lifeFit": 96,
+      "questionDensity": 94,
+      "priority": 98,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 1,
+          "score": 100,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "baidu",
+          "rank": 10,
+          "score": 91,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "餐饮",
+        "食材",
+        "消费者沟通"
+      ],
+      "mathAngles": [
+        "区分外观观察与成分证据",
+        "整理商家回应时间线"
+      ],
+      "hooks": [
+        "食材看起来不一样，消费者该如何求证？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：海底捞工作人员回应午餐肉像假的",
+          "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：海底捞回应“午餐肉是假的”争议",
+          "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%9B%9E%E5%BA%94%E2%80%9C%E5%8D%88%E9%A4%90%E8%82%89%E6%98%AF%E5%81%87%E7%9A%84%E2%80%9D%E4%BA%89%E8%AE%AE&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "city-renewal",
+      "rank": 2,
+      "title": "城市更新项目上榜：老社区的改变如何衡量",
+      "brief": "抖音、微博和百度均关注城市更新。可从居民需求出发，比较居住便利、公共空间与实际使用感受；项目数量和进展须查原始政策资料。",
+      "category": "城市与生活",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 93,
+      "crossPlatform": 3,
+      "mathFit": 92,
+      "visualFit": 89,
+      "lifeFit": 95,
+      "questionDensity": 93,
+      "priority": 96,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 3,
+          "score": 98,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "weibo",
+          "rank": 8,
+          "score": 93,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "baidu",
+          "rank": 3,
+          "score": 98,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "城市更新",
+        "老社区",
+        "居民生活"
+      ],
+      "mathAngles": [
+        "从住房、出行和公共空间切入",
+        "项目数量与居民体验分开呈现"
+      ],
+      "hooks": [
+        "城市更新落地后，居民最先感受到什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：全国城市更新项目近4.8万个",
+          "url": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E8%BF%914.8%E4%B8%87%E4%B8%AA",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：医院通报15岁少年做CT摔落后身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：城市更新近4.8万个项目落地",
+          "url": "https://m.baidu.com/s?word=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "year-end-bonus",
+      "rank": 3,
+      "title": "年终奖公告引发讨论：如何看懂奖励规则",
+      "brief": "微博与百度出现京东年终奖相关话题。内容可围绕公告来源、适用范围与个人预期展开，不将热榜标题等同所有员工实际收入。",
+      "category": "职场与收入",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 90,
+      "crossPlatform": 2,
+      "mathFit": 90,
+      "visualFit": 88,
+      "lifeFit": 94,
+      "questionDensity": 92,
+      "priority": 94,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 10,
+          "score": 91,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "baidu",
+          "rank": 2,
+          "score": 99,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "年终奖",
+        "职场",
+        "薪酬"
+      ],
+      "mathAngles": [
+        "核对适用人群与发放条件",
+        "区分公告和个人到账金额"
+      ],
+      "hooks": [
+        "看到一则年终奖消息，哪些细节最容易被忽略？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：京东2026年终奖公告",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：京东2026年终奖公告",
+          "url": "https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "hospital-ct",
+      "rank": 4,
+      "title": "少年检查期间坠落事件：如何读懂医院通报",
+      "brief": "微博和百度均出现相关报道。应优先查阅完整通报与后续调查，保护当事人隐私，不推断事故责任或医疗原因。",
+      "category": "公共安全与信息",
+      "momentum": "steady",
+      "urgency": "now",
+      "heat": 87,
+      "crossPlatform": 2,
+      "mathFit": 88,
+      "visualFit": 87,
+      "lifeFit": 93,
+      "questionDensity": 91,
+      "priority": 92,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 9,
+          "score": 92,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 100,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "医疗安全",
+        "医院通报",
+        "信息核验"
+      ],
+      "mathAngles": [
+        "用时间线区分已通报和待调查信息",
+        "不传播未经核实的现场细节"
+      ],
+      "hooks": [
+        "面对公共事件，怎样从通报里找到确定的信息？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：蒙古遭遇白灾",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%92%99%E5%8F%A4%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：医院通报15岁少年做CT摔落后身亡",
+          "url": "https://m.baidu.com/s?word=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "postgraduate-training",
+      "rank": 5,
+      "title": "研究生培养新方式：政策信息怎么读",
+      "brief": "微博和百度都出现研究生培养话题。可解释查看政策原文时应注意的适用对象、实施时间与学校细则，具体变化须核对正式文件。",
+      "category": "教育与成长",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 84,
+      "crossPlatform": 2,
+      "mathFit": 86,
+      "visualFit": 86,
+      "lifeFit": 92,
+      "questionDensity": 90,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 35,
+          "score": 66,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "baidu",
+          "rank": 49,
+          "score": 52,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "研究生",
+        "教育政策",
+        "培养方式"
+      ],
+      "mathAngles": [
+        "政策原文与学校细则分层",
+        "列出适用对象和实施时间"
+      ],
+      "hooks": [
+        "一条培养政策消息，哪些人需要特别关注？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：一家四口减肥半年掉了159斤",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E5%87%8F%E8%82%A5%E5%8D%8A%E5%B9%B4%E6%8E%89%E4%BA%86159%E6%96%A4",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：研究生培养新方式来了",
+          "url": "https://m.baidu.com/s?word=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "surname-story",
+      "rank": 6,
+      "title": "复姓主父引发讨论：一个姓氏里的地方记忆",
+      "brief": "微博和百度出现与复姓主父有关的话题。可以从姓氏、家族记忆和地方文化讲述，不直接采用未经核验的人口数量。",
+      "category": "人物与文化",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 81,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 91,
+      "questionDensity": 89,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 29,
+          "score": 72,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "baidu",
+          "rank": 45,
+          "score": 56,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "复姓",
+        "地方文化",
+        "姓名"
+      ],
+      "mathAngles": [
+        "从姓名故事走向地方记忆",
+        "人口数字需查可靠统计来源"
+      ],
+      "hooks": [
+        "一个少见复姓，能讲出怎样的地方故事？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：山东一新娘名为主父洪静",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：山东一个村一半人姓主父",
+          "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "cooking-hotpot",
+      "rank": 7,
+      "title": "跨年餐桌灵感：从酥锅到家庭版慢炖",
+      "brief": "抖音与B站出现酥锅相关内容。可拍食材准备、烹饪步骤和家庭记忆，按可靠食谱提示储存和食品安全。",
+      "category": "美食与家庭",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 72,
+      "crossPlatform": 2,
+      "mathFit": 78,
+      "visualFit": 82,
+      "lifeFit": 88,
+      "questionDensity": 86,
+      "priority": 82,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 38,
+          "score": 63,
+          "trend": "当日原榜快照"
+        },
+        {
+          "id": "bilibili",
+          "rank": 30,
+          "score": 71,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "酥锅",
+        "家庭料理",
+        "美食"
+      ],
+      "mathAngles": [
+        "用食材排列和锅内变化做视觉叙事",
+        "邀请家人讲一道菜背后的记忆"
+      ],
+      "hooks": [
+        "一锅慢炖的年末味道，你家会放什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：洛洛历险记导演在抖音有问必答",
+          "url": "https://www.douyin.com/search/%E6%B4%9B%E6%B4%9B%E5%8E%86%E9%99%A9%E8%AE%B0%E5%AF%BC%E6%BC%94%E5%9C%A8%E6%8A%96%E9%9F%B3%E6%9C%89%E9%97%AE%E5%BF%85%E7%AD%94",
+          "type": "platform"
+        },
+        {
+          "name": "B站原榜：不加一滴水的酥锅，罐头般的口感保姆级教程来袭！！",
+          "url": "https://www.bilibili.com/video/BV1Y1USzvEz1",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "traditional-craft",
+      "rank": 8,
+      "title": "一项老手艺的传承：技艺与人物怎么拍",
+      "brief": "B站热门视频关注一项传统技艺及其传承者。创作者可从练习、工具和口述经历切入；传承人数等信息应向当事人与机构核实。",
+      "category": "人物与手艺",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 69,
+      "crossPlatform": 1,
+      "mathFit": 76,
+      "visualFit": 81,
+      "lifeFit": 87,
+      "questionDensity": 85,
+      "priority": 80,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 12,
+          "score": 89,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "传统手艺",
+        "人物",
+        "传承"
+      ],
+      "mathAngles": [
+        "先拍动作细节再讲人物故事",
+        "核实传承现状与作品出处"
+      ],
+      "hooks": [
+        "一门手艺被保留下来，需要多少次重复？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：这个技艺不能失手，会它的只剩一个70岁老人",
+          "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    },
+    {
+      "id": "year-review",
+      "rank": 9,
+      "title": "年终总结模板：把普通人的一年拍出来",
+      "brief": "抖音出现年度总结与年度大小事相关内容。适合用旧照片、日常片段和一句话记录变化，注意取得素材使用许可。",
+      "category": "生活与创作",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 66,
+      "crossPlatform": 1,
+      "mathFit": 74,
+      "visualFit": 80,
+      "lifeFit": 86,
+      "questionDensity": 84,
+      "priority": 78,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 34,
+          "score": 67,
+          "trend": "当日原榜快照"
+        }
+      ],
+      "keywords": [
+        "年终总结",
+        "生活记录",
+        "短视频"
+      ],
+      "mathAngles": [
+        "用月份串联生活细节",
+        "让高光和普通日子并列"
+      ],
+      "hooks": [
+        "如果用三个片段回顾这一年，你会选哪三个？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热点切入 → 多视角拆解 → 待核信息与行动提示"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：抖梗也有自己的年终总结",
+          "url": "https://www.douyin.com/search/%E6%8A%96%E6%A2%97%E4%B9%9F%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-25T05:53:53.621Z"
+    }
   ]
 }
