@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "dataMode": "live",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:22:40.291Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topicCount": 10,
+    "urgentCount": 1,
+    "crossPlatformCount": 6,
+    "formulaReadyCount": 10
+  },
+  "sourceStatus": [
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 49,
+      "updatedAt": "2026-12-26T02:18:34.721Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-26T02:18:34.721Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 30,
+      "updatedAt": "2026-12-26T02:18:34.721Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-26T02:18:34.721Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-26T02:18:34.721Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 653,
+      "updatedAt": "2026-12-26T02:18:34.721Z"
+    }
+  ],
+  "trendHistory": {
+    "times": [
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "series": {
+      "douyin": [
+        50,
+        50,
+        48,
+        50,
+        47,
+        48,
+        49
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        30,
+        30,
+        30,
+        30,
+        20,
+        30,
+        30
+      ],
+      "xiaohongshu": [
+        10,
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "metro",
+      "rank": 1,
+      "title": "地铁22号线：跨城通勤会有哪些变化",
+      "brief": "围绕地铁线路话题，梳理站点、换乘和通勤者关心的问题；通车范围、时间和票价需核对运营方公告。",
+      "category": "交通与城市",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 96,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 96,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 2,
+          "score": 99,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 26,
+          "score": 75,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "地铁",
+        "通勤",
+        "城市"
+      ],
+      "mathAngles": [
+        "路线与换乘的实际影响",
+        "票价和通勤时间如何核实"
+      ],
+      "hooks": [
+        "一条新线路会怎样改变跨城通勤？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：北京地铁22号线通车运营",
+          "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：北京河北要通地铁了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E4%BA%AC%E6%B2%B3%E5%8C%97%E8%A6%81%E9%80%9A%E5%9C%B0%E9%93%81%E4%BA%86%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "basketball",
+      "rank": 2,
+      "title": "父子同场对决：一场比赛的双线故事",
+      "brief": "围绕篮球父子对决话题，从球员成长和赛场角色讲述；比分及出场情况需核对赛事官方数据。",
+      "category": "体育与人物",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 95,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 95,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 1,
+          "score": 100,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 5,
+          "score": 96,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "篮球",
+        "父子",
+        "赛事"
+      ],
+      "mathAngles": [
+        "球员成长轨迹",
+        "比赛叙事与真实数据"
+      ],
+      "hooks": [
+        "当父子站上对手席，比赛故事会怎样展开？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：76人大胜湖人",
+          "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：詹姆斯布朗尼首次父子对决",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E5%B8%83%E6%9C%97%E5%B0%BC%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "quake",
+      "rank": 3,
+      "title": "泸州地震上热榜：如何核对地震信息",
+      "brief": "地震话题可制作信息核验卡；震级、时间、震中与影响应以地震台网及当地权威通报为准。",
+      "category": "公共安全",
+      "momentum": "steady",
+      "urgency": "now",
+      "heat": 94,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 94,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 11,
+          "score": 90,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 5,
+          "score": 96,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "地震",
+        "信息核验",
+        "应急"
+      ],
+      "mathAngles": [
+        "震级与震感的区别",
+        "信息来源和应急准备"
+      ],
+      "hooks": [
+        "看到地震消息，先核对哪几项？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：四川泸州市泸县发生3.9级地震",
+          "url": "https://www.douyin.com/search/%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%B8%82%E6%B3%B8%E5%8E%BF%E5%8F%91%E7%94%9F3.9%E7%BA%A7%E5%9C%B0%E9%9C%87",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：泸州地震",
+          "url": "https://m.baidu.com/s?word=%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "consumption",
+      "rank": 4,
+      "title": "消费话题：家庭花钱决策背后的顾虑",
+      "brief": "消费扩容及消费顾虑登上热榜；从预算和不同家庭处境展开，专家观点需核实原文及统计口径。",
+      "category": "消费与生活",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 93,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 93,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 3,
+          "score": 98,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 100,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "消费",
+        "家庭预算",
+        "选择"
+      ],
+      "mathAngles": [
+        "储蓄与支出的个人权衡",
+        "观点与数据的适用范围"
+      ],
+      "hooks": [
+        "为什么同样一笔钱，有人愿花有人犹豫？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：推动消费扩容提质",
+          "url": "https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：有钱不敢花？专家谈消费卡壳真正原因",
+          "url": "https://m.baidu.com/s?word=%E6%9C%89%E9%92%B1%E4%B8%8D%E6%95%A2%E8%8A%B1%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%B0%88%E6%B6%88%E8%B4%B9%E5%8D%A1%E5%A3%B3%E7%9C%9F%E6%AD%A3%E5%8E%9F%E5%9B%A0&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "calendar",
+      "rank": 5,
+      "title": "2027日历与无春年：两种历法怎样对应",
+      "brief": "从热榜日历和无春年讨论切入，区分公历星期排列与节气落入农历年份的问题；结论需核对权威历表。",
+      "category": "文化与生活",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 92,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 92,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 10,
+          "score": 91,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 11,
+          "score": 90,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "日历",
+        "节气",
+        "传统"
+      ],
+      "mathAngles": [
+        "公历星期排列规律",
+        "农历与节气的不同口径"
+      ],
+      "hooks": [
+        "两年的日历看起来一样，节气也会一样吗？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：2027年公历与2021年完全重合",
+          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：2027是无春年不宜婚嫁？专家辟谣",
+          "url": "https://m.baidu.com/s?word=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "parent",
+      "rank": 6,
+      "title": "孩子的一句话让妈妈难过：如何修复沟通",
+      "brief": "两平台出现关于亲子外貌评价的讨论，可围绕感受表达与回应方式设计情景；不揣测当事人的完整经历。",
+      "category": "亲子与关系",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 91,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 91,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 28,
+          "score": 73,
+          "trend": "当日原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 9,
+          "score": 92,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "亲子",
+        "沟通",
+        "情绪"
+      ],
+      "mathAngles": [
+        "孩子表达与成人感受",
+        "冲突后如何重新对话"
+      ],
+      "hooks": [
+        "一句无心的话伤了人，接下来怎么说？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：妈妈被孩子当众说丑崩溃流泪",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：妈妈被孩子当众说丑崩溃流泪",
+          "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "snacks",
+      "rank": 7,
+      "title": "年度零食测评：如何做一份可比较的清单",
+      "brief": "年末零食测评登上热榜，可记录同价位产品的口味、规格和配料；避免把个人喜好当作健康结论。",
+      "category": "美食与消费",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 90,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 13,
+          "score": 88,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "零食",
+        "测评",
+        "消费"
+      ],
+      "mathAngles": [
+        "同重量价格与包装规格",
+        "口感偏好和配料表"
+      ],
+      "hooks": [
+        "零食红黑榜怎样才对观众有参考价值？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：年度零食红黑榜测评",
+          "url": "https://www.douyin.com/search/%E5%B9%B4%E5%BA%A6%E9%9B%B6%E9%A3%9F%E7%BA%A2%E9%BB%91%E6%A6%9C%E6%B5%8B%E8%AF%84",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "hot-food",
+      "rank": 8,
+      "title": "冬天一锅热食：拍出温度与家庭味道",
+      "brief": "冬季热食话题适合记录备料、烹饪声音和餐桌故事；具体食材与费用按实际拍摄记录。",
+      "category": "美食与影像",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 89,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 89,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 18,
+          "score": 83,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "冬季",
+        "家常菜",
+        "影像"
+      ],
+      "mathAngles": [
+        "食材与时间安排",
+        "热气、声音和人物故事"
+      ],
+      "hooks": [
+        "一锅热乎的，怎样拍出家的感觉？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：冬天咕嘟一口热乎的",
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "laundry",
+      "rank": 9,
+      "title": "贴身衣物手洗还是机洗：先看哪些条件",
+      "brief": "围绕洗衣方式讨论，可比较洗涤标签、洗衣程序与清洁步骤；卫生效果须依据可靠实验，不下绝对结论。",
+      "category": "家务与生活",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 88,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 16,
+          "score": 85,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "洗衣",
+        "家务",
+        "清洁"
+      ],
+      "mathAngles": [
+        "洗涤条件和衣物材质",
+        "实验比较要控制的变量"
+      ],
+      "hooks": [
+        "同一件衣服，比较手洗和机洗该先控制什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：贴身衣物手洗干净还是机洗干净",
+          "url": "https://m.baidu.com/s?word=%E8%B4%B4%E8%BA%AB%E8%A1%A3%E7%89%A9%E6%89%8B%E6%B4%97%E5%B9%B2%E5%87%80%E8%BF%98%E6%98%AF%E6%9C%BA%E6%B4%97%E5%B9%B2%E5%87%80&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    },
+    {
+      "id": "ai-film",
+      "rank": 10,
+      "title": "中式志怪短片：拆解一支作品的创作流程",
+      "brief": "B站热门短片适合讨论视觉风格、镜头与创作选择；制作时长和工具效果以创作者证据为准。",
+      "category": "影像与创作",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 87,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 86,
+      "lifeFit": 87,
+      "questionDensity": 84,
+      "priority": 87,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 1,
+          "score": 100,
+          "trend": "当日原榜"
+        }
+      ],
+      "keywords": [
+        "短片",
+        "志怪",
+        "创作"
+      ],
+      "mathAngles": [
+        "镜头与角色如何塑造风格",
+        "工具、人工选择和制作成本"
+      ],
+      "hooks": [
+        "一支短片的风格，是怎样从镜头里建立的？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜问题 → 多方视角 → 核验清单"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+          "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-26T02:22:40.291Z"
+    }
+  ]
+}
