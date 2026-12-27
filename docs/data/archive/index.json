@@ -1,7 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:05:28.254Z",
+  "updatedAt": "2026-12-27T20:07:50.204Z",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "file": "2026-12-28-daily-hotspots.json",
+      "topicCount": 9
+    },
     {
       "date": "2026-12-27",
       "file": "2026-12-27-daily-hotspots.json",

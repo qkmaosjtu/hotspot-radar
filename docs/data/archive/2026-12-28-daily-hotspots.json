@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "dataMode": "live",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T20:06:35.208Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topicCount": 9,
+    "urgentCount": 1,
+    "crossPlatformCount": 2,
+    "formulaReadyCount": 9
+  },
+  "sourceStatus": [
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-27T20:05:20.866Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-27T20:05:20.866Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 30,
+      "updatedAt": "2026-12-27T20:05:20.866Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-27T20:05:20.866Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-27T20:05:20.866Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 654,
+      "updatedAt": "2026-12-27T20:05:20.866Z"
+    }
+  ],
+  "trendHistory": {
+    "times": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "series": {
+      "douyin": [
+        48,
+        50,
+        47,
+        48,
+        49,
+        50,
+        50
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        30,
+        30,
+        20,
+        30,
+        30,
+        30,
+        30
+      ],
+      "xiaohongshu": [
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "rail",
+      "rank": 1,
+      "title": "京沪高铁车型更替：出行体验会有哪些变化",
+      "brief": "百度热榜关注京沪高铁车型变化；运行安排与具体影响需查阅铁路部门公告。",
+      "category": "出行",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 94,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 90,
+      "lifeFit": 91,
+      "questionDensity": 86,
+      "priority": 96,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 100,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "高铁",
+        "出行",
+        "车型"
+      ],
+      "mathAngles": [
+        "列车车型与乘客体验",
+        "班次信息如何查证"
+      ],
+      "hooks": [
+        "高铁车型变化，旅客最需要确认什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：京沪高铁告别和谐号",
+          "url": "https://m.baidu.com/s?word=%E4%BA%AC%E6%B2%AA%E9%AB%98%E9%93%81%E5%91%8A%E5%88%AB%E5%92%8C%E8%B0%90%E5%8F%B7&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "tes",
+      "rank": 2,
+      "title": "选手离队背后：七年战队故事如何讲",
+      "brief": "抖音和 B 站均有 JackeyLove 离队相关内容；时间线以战队和选手公开声明为准。",
+      "category": "电竞",
+      "momentum": "steady",
+      "urgency": "now",
+      "heat": 93,
+      "crossPlatform": 2,
+      "mathFit": 85,
+      "visualFit": 92,
+      "lifeFit": 88,
+      "questionDensity": 86,
+      "priority": 95,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 24,
+          "score": 77,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "bilibili",
+          "rank": 11,
+          "score": 90,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "电竞",
+        "战队",
+        "职业生涯"
+      ],
+      "mathAngles": [
+        "选手与战队的共同经历",
+        "粉丝记忆和赛场节点"
+      ],
+      "hooks": [
+        "一段七年旅程，如何用几个瞬间回顾？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：TES官宣JackeyLove离队",
+          "url": "https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3JackeyLove%E7%A6%BB%E9%98%9F",
+          "type": "platform"
+        },
+        {
+          "name": "B站原榜：TES.JackeyLove断开连接",
+          "url": "https://www.bilibili.com/video/BV1nT2Lz2Eka",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "ice",
+      "rank": 3,
+      "title": "冰雪经济：一场冬季旅行带动哪些生意",
+      "brief": "微博热榜关注冰雪经济，可以从游客路线与当地服务观察冬季消费。",
+      "category": "生活与旅游",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 89,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 90,
+      "lifeFit": 91,
+      "questionDensity": 86,
+      "priority": 94,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 3,
+          "score": 98,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "冰雪",
+        "旅游",
+        "消费"
+      ],
+      "mathAngles": [
+        "从交通住宿到装备租赁的消费链",
+        "经营者与游客的不同视角"
+      ],
+      "hooks": [
+        "一趟滑雪旅行，钱都花在了哪里？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：冰雪经济释放的蓬勃活力",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%86%B0%E9%9B%AA%E7%BB%8F%E6%B5%8E%E9%87%8A%E6%94%BE%E7%9A%84%E8%93%AC%E5%8B%83%E6%B4%BB%E5%8A%9B%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "tabletennis",
+      "rank": 4,
+      "title": "乒超冠军时刻：团体赛如何讲出人物关系",
+      "brief": "抖音热榜出现乒超男团夺冠话题，微博也关注颁奖互动；比分和赛程须核对赛事记录。",
+      "category": "体育",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 91,
+      "crossPlatform": 2,
+      "mathFit": 85,
+      "visualFit": 92,
+      "lifeFit": 87,
+      "questionDensity": 86,
+      "priority": 93,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 4,
+          "score": 97,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "weibo",
+          "rank": 4,
+          "score": 97,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "乒乓球",
+        "团体赛",
+        "颁奖"
+      ],
+      "mathAngles": [
+        "团体赛中的角色与配合",
+        "赛后互动与运动员故事"
+      ],
+      "hooks": [
+        "一场团体赛，哪些细节最能体现队友默契？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：山东魏桥2026乒超男团夺冠",
+          "url": "https://www.douyin.com/search/%E5%B1%B1%E4%B8%9C%E9%AD%8F%E6%A1%A52026%E4%B9%92%E8%B6%85%E7%94%B7%E5%9B%A2%E5%A4%BA%E5%86%A0",
+          "type": "platform"
+        },
+        {
+          "name": "微博原榜：梁靖崑趴下给王楚钦让位",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E9%9D%96%E5%B4%91%E8%B6%B4%E4%B8%8B%E7%BB%99%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%AE%A9%E4%BD%8D%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "detergent",
+      "rank": 5,
+      "title": "洗涤剂泡沫多少，能说明清洁力吗",
+      "brief": "百度热榜关注泡沫与清洁效果的关系；适用产品与测试条件需查阅权威资料。",
+      "category": "消费与生活",
+      "momentum": "steady",
+      "urgency": "evergreen",
+      "heat": 84,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 88,
+      "lifeFit": 92,
+      "questionDensity": 86,
+      "priority": 91,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 11,
+          "score": 90,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "洗涤",
+        "泡沫",
+        "日常消费"
+      ],
+      "mathAngles": [
+        "泡沫表现与清洁效果的不同指标",
+        "设计公平对照实验"
+      ],
+      "hooks": [
+        "泡沫越多，就一定洗得越干净吗？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：洗涤剂泡沫越多效果越好？不实",
+          "url": "https://m.baidu.com/s?word=%E6%B4%97%E6%B6%A4%E5%89%82%E6%B3%A1%E6%B2%AB%E8%B6%8A%E5%A4%9A%E6%95%88%E6%9E%9C%E8%B6%8A%E5%A5%BD%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "animation",
+      "rank": 6,
+      "title": "动画短片如何打动观众：从镜头到情绪",
+      "brief": "B站热门榜出现动画短片拉片内容，可观察人物动作、镜头节奏与叙事结构。",
+      "category": "影视与创作",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 86,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 93,
+      "lifeFit": 75,
+      "questionDensity": 86,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 2,
+          "score": 99,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "动画",
+        "短片",
+        "叙事"
+      ],
+      "mathAngles": [
+        "人物动作与情绪线索",
+        "镜头与节奏的配合"
+      ],
+      "hooks": [
+        "几分钟的短片，怎样让观众记住一个人物？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：千万人看过的动画短片《一对儿》，拉片视频",
+          "url": "https://www.bilibili.com/video/BV1fvU6znEGX",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "macau",
+      "rank": 7,
+      "title": "城市地标背后的共处故事：从大三巴出发",
+      "brief": "B站热门榜出现大三巴纪录片，可围绕地标、社区与日常生活展开城市观察。",
+      "category": "城市与文化",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 83,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 90,
+      "lifeFit": 82,
+      "questionDensity": 86,
+      "priority": 89,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 4,
+          "score": 97,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "澳门",
+        "城市",
+        "文化"
+      ],
+      "mathAngles": [
+        "地标与周边居民的日常",
+        "旅行画面之外的城市记忆"
+      ],
+      "hooks": [
+        "一座地标，除了打卡还有什么故事？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：【纪录片】守护大三巴 01 共处之城",
+          "url": "https://www.bilibili.com/video/BV1pUSVzDEwa",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "running",
+      "rank": 8,
+      "title": "越野赛事装备规则：参赛前如何确认",
+      "brief": "百度热榜关注赛事成绩与装备争议；具体处罚依据及当事方回应须以赛事公告为准。",
+      "category": "运动与规则",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 85,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 85,
+      "lifeFit": 86,
+      "questionDensity": 86,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 19,
+          "score": 82,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "越野跑",
+        "赛事规则",
+        "装备"
+      ],
+      "mathAngles": [
+        "参赛手册与裁判决定如何核对",
+        "赛前装备检查清单"
+      ],
+      "hooks": [
+        "看似普通的一件装备，为什么可能影响成绩？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：深圳100女子冠军因充电线被取消成绩",
+          "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3100%E5%A5%B3%E5%AD%90%E5%86%A0%E5%86%9B%E5%9B%A0%E5%85%85%E7%94%B5%E7%BA%BF%E8%A2%AB%E5%8F%96%E6%B6%88%E6%88%90%E7%BB%A9&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    },
+    {
+      "id": "aicalls",
+      "rank": 9,
+      "title": "AI 词元调用量：大数字该怎样读",
+      "brief": "抖音热榜关注 AI 词元调用量变化；统计口径、时间区间及数据来源需核实。",
+      "category": "科技与行业",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 87,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 85,
+      "lifeFit": 78,
+      "questionDensity": 86,
+      "priority": 87,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 3,
+          "score": 98,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "AI",
+        "词元",
+        "数据"
+      ],
+      "mathAngles": [
+        "调用量与用户数并非同一指标",
+        "增长倍数及统计范围"
+      ],
+      "hooks": [
+        "调用量翻倍，意味着每个人都用得更多吗？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 关键事实核验 → 多视角讲述"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：我国AI词元调用量半年再翻倍",
+          "url": "https://www.douyin.com/search/%E6%88%91%E5%9B%BDAI%E8%AF%8D%E5%85%83%E8%B0%83%E7%94%A8%E9%87%8F%E5%8D%8A%E5%B9%B4%E5%86%8D%E7%BF%BB%E5%80%8D",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-27T20:06:35.208Z"
+    }
+  ]
+}
