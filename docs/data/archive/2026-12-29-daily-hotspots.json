@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "dataMode": "live",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T20:06:08.966Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topicCount": 10,
+    "urgentCount": 0,
+    "crossPlatformCount": 1,
+    "formulaReadyCount": 10
+  },
+  "sourceStatus": [
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 49,
+      "updatedAt": "2026-12-28T20:04:08.274Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-28T20:04:08.274Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 30,
+      "updatedAt": "2026-12-28T20:04:08.274Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-28T20:04:08.274Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-28T20:04:08.274Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 646,
+      "updatedAt": "2026-12-28T20:04:08.274Z"
+    }
+  ],
+  "trendHistory": {
+    "times": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "series": {
+      "douyin": [
+        50,
+        47,
+        48,
+        49,
+        50,
+        50,
+        49
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        30,
+        20,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "xiaohongshu": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "coat",
+      "rank": 1,
+      "title": "499元羊毛大衣引关注：怎样看衣服的实际价值",
+      "brief": "微博和百度热榜均出现相关商品讨论；价格、成分、库存及销售范围需向商家核实。",
+      "category": "消费",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 96,
+      "crossPlatform": 2,
+      "mathFit": 88,
+      "visualFit": 91,
+      "lifeFit": 91,
+      "questionDensity": 88,
+      "priority": 96,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 2,
+          "score": 99,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 29,
+          "score": 72,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "羊毛大衣",
+        "价格",
+        "消费"
+      ],
+      "mathAngles": [
+        "成分标签与做工",
+        "不同购买需求与预算"
+      ],
+      "hooks": [
+        "同样是羊毛大衣，买之前应该看哪些信息？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：山姆499元羊毛大衣被抢断货",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：山姆499元羊毛大衣被疯抢",
+          "url": "https://m.baidu.com/s?word=%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E7%96%AF%E6%8A%A2&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "travel",
+      "rank": 2,
+      "title": "元旦春节出游提示：出发前查什么",
+      "brief": "百度热榜出现节假日出游提示；具体提示和适用时间以文旅部门原文为准。",
+      "category": "旅行",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 93,
+      "crossPlatform": 1,
+      "mathFit": 87,
+      "visualFit": 90,
+      "lifeFit": 89,
+      "questionDensity": 87,
+      "priority": 93,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 3,
+          "score": 98,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "节日旅行",
+        "出游提示",
+        "行程"
+      ],
+      "mathAngles": [
+        "行前信息核验",
+        "冬季出游安排"
+      ],
+      "hooks": [
+        "假期出门前，哪几件事最值得先确认？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：文旅部发布元旦春节假期出游提示",
+          "url": "https://m.baidu.com/s?word=%E6%96%87%E6%97%85%E9%83%A8%E5%8F%91%E5%B8%83%E5%85%83%E6%97%A6%E6%98%A5%E8%8A%82%E5%81%87%E6%9C%9F%E5%87%BA%E6%B8%B8%E6%8F%90%E7%A4%BA&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "marriage",
+      "rank": 3,
+      "title": "结婚补贴上热榜：当地政策如何查",
+      "brief": "热榜讨论多地结婚补贴；地区、条件、期限及办理方法必须逐地核实。",
+      "category": "生活",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 90,
+      "crossPlatform": 1,
+      "mathFit": 86,
+      "visualFit": 89,
+      "lifeFit": 87,
+      "questionDensity": 86,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 35,
+          "score": 66,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "婚姻",
+        "地方政策",
+        "补贴"
+      ],
+      "mathAngles": [
+        "适用对象和地域差异",
+        "申请材料与政策有效期"
+      ],
+      "hooks": [
+        "看到结婚补贴的消息，怎样判断自己是否符合条件？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：多地宣布结婚发钱",
+          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "yearreview",
+      "rank": 4,
+      "title": "年度回顾视频：如何把一年讲成故事",
+      "brief": "B站热门视频以年度回顾为主题；涉及公共事件和数据时应逐项查证。",
+      "category": "年度回顾",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 87,
+      "crossPlatform": 1,
+      "mathFit": 85,
+      "visualFit": 88,
+      "lifeFit": 85,
+      "questionDensity": 85,
+      "priority": 87,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 32,
+          "score": 69,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "年终",
+        "回顾",
+        "叙事"
+      ],
+      "mathAngles": [
+        "从个人经历切入",
+        "核验事件时间线"
+      ],
+      "hooks": [
+        "怎样用几个具体瞬间，讲清这一年？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "craft",
+      "rank": 5,
+      "title": "把砍柴拍成武侠片：普通生活如何拍出戏",
+      "brief": "抖音热榜出现砍柴短片话题，可从动作设计、声音与剪辑观察叙事。",
+      "category": "影像",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 84,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 87,
+      "lifeFit": 83,
+      "questionDensity": 84,
+      "priority": 84,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 9,
+          "score": 92,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "短视频",
+        "动作",
+        "拍摄"
+      ],
+      "mathAngles": [
+        "镜头节奏与声音",
+        "日常劳动的戏剧化表达"
+      ],
+      "hooks": [
+        "一段普通砍柴画面，怎样拍出武侠感？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：47岁大叔把砍柴拍成武侠片",
+          "url": "https://www.douyin.com/search/47%E5%B2%81%E5%A4%A7%E5%8F%94%E6%8A%8A%E7%A0%8D%E6%9F%B4%E6%8B%8D%E6%88%90%E6%AD%A6%E4%BE%A0%E7%89%87",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "makeup",
+      "rank": 6,
+      "title": "年度妆容盘点：用变化讲一年的审美",
+      "brief": "抖音热榜出现年度妆容盘点话题，适合用个人素材呈现审美变化。",
+      "category": "美妆",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 81,
+      "crossPlatform": 1,
+      "mathFit": 83,
+      "visualFit": 86,
+      "lifeFit": 81,
+      "questionDensity": 83,
+      "priority": 81,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 6,
+          "score": 95,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "妆容",
+        "年度盘点",
+        "风格"
+      ],
+      "mathAngles": [
+        "妆容前后对照",
+        "不同场景的个人选择"
+      ],
+      "hooks": [
+        "一年里哪一款妆容最像当时的你？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：晒晒我的年度妆容盘点",
+          "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "singing",
+      "rank": 7,
+      "title": "唱法讲解视频走红：听见声音里的差别",
+      "brief": "B站热门视频以多种唱法为主题，可引导观众比较声音特征和表现方式。",
+      "category": "音乐文化",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 78,
+      "crossPlatform": 1,
+      "mathFit": 82,
+      "visualFit": 85,
+      "lifeFit": 79,
+      "questionDensity": 82,
+      "priority": 78,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 4,
+          "score": 97,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "唱法",
+        "声音",
+        "表演"
+      ],
+      "mathAngles": [
+        "声音特征的听觉对比",
+        "不同曲风的表达"
+      ],
+      "hooks": [
+        "同一段旋律，不同唱法为什么会有不同感觉？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：四分钟认识15种唱法技术",
+          "url": "https://www.bilibili.com/video/BV1RSUkzUEte",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "game",
+      "rank": 8,
+      "title": "游戏里的自动化基地：如何讲清设计思路",
+      "brief": "B站热门视频展示游戏基地建设，适合拆解布局、流程与玩家的设计取舍。",
+      "category": "游戏",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 75,
+      "crossPlatform": 1,
+      "mathFit": 81,
+      "visualFit": 84,
+      "lifeFit": 77,
+      "questionDensity": 81,
+      "priority": 75,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 5,
+          "score": 96,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "游戏",
+        "基地",
+        "自动化"
+      ],
+      "mathAngles": [
+        "物资流动与布局",
+        "设计过程中的取舍"
+      ],
+      "hooks": [
+        "一座游戏基地，为什么值得像工厂一样设计？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "ocean",
+      "rank": 9,
+      "title": "深海重逢题材：如何把漫长等待拍成故事",
+      "brief": "B站热门视频以深海重逢为主题，可从叙事节奏和影像呈现切入。",
+      "category": "自然影像",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 72,
+      "crossPlatform": 1,
+      "mathFit": 80,
+      "visualFit": 83,
+      "lifeFit": 75,
+      "questionDensity": 80,
+      "priority": 72,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 7,
+          "score": 94,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "深海",
+        "重逢",
+        "影像"
+      ],
+      "mathAngles": [
+        "人物或物种关系的叙事",
+        "时间跨度与情绪节奏"
+      ],
+      "hooks": [
+        "一场深海重逢，怎样用镜头讲出等待？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：利维坦：一场跨越十四年的深海重逢",
+          "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    },
+    {
+      "id": "buffet",
+      "rank": 10,
+      "title": "不同价位自助餐：如何做一份公平体验对比",
+      "brief": "B站热门视频比较不同价位的自助餐；价格、门店和体验应标注时间与地点。",
+      "category": "美食",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 69,
+      "crossPlatform": 1,
+      "mathFit": 79,
+      "visualFit": 82,
+      "lifeFit": 73,
+      "questionDensity": 79,
+      "priority": 69,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 50,
+          "score": 51,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "自助餐",
+        "价格",
+        "体验"
+      ],
+      "mathAngles": [
+        "菜品和服务比较",
+        "价格与个人需求"
+      ],
+      "hooks": [
+        "不同价位的自助餐，真正该比较什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "热榜切入 → 信息核对 → 视角对照 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：10元到1000元！在中国到底能吃什么样自助餐？",
+          "url": "https://www.bilibili.com/video/BV12jSYz5Eis",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:06:08.966Z"
+    }
+  ]
+}
