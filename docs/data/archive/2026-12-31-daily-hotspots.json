@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "dataMode": "live",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T12:57:19.992Z",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topicCount": 8,
+    "urgentCount": 0,
+    "crossPlatformCount": 2,
+    "formulaReadyCount": 8
+  },
+  "sourceStatus": [
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "status": "fresh",
+      "items": 49,
+      "updatedAt": "2026-12-30T22:29:07.711Z"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-30T22:29:07.711Z"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-30T22:29:07.711Z"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "status": "partial",
+      "items": 20,
+      "updatedAt": "2026-12-30T22:29:07.711Z"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "status": "fresh",
+      "items": 50,
+      "updatedAt": "2026-12-30T22:29:07.711Z"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "status": "fresh",
+      "items": 675,
+      "updatedAt": "2026-12-30T22:29:07.711Z"
+    }
+  ],
+  "trendHistory": {
+    "times": [
+      "2026-12-23",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-31"
+    ],
+    "series": {
+      "douyin": [
+        47,
+        48,
+        49,
+        50,
+        50,
+        49,
+        49
+      ],
+      "weibo": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "zhihu": [
+        20,
+        30,
+        30,
+        30,
+        30,
+        30,
+        20
+      ],
+      "xiaohongshu": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "baidu": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "new-year-show",
+      "rank": 1,
+      "title": "跨年晚会观察：不同舞台如何讲年度故事",
+      "brief": "抖音与百度均出现跨年晚会相关话题，具体阵容和播出安排以主办方公布为准。",
+      "category": "娱乐",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 96,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 96,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 1,
+          "score": 100,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 100,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "跨年晚会",
+        "舞台",
+        "年度记忆"
+      ],
+      "mathAngles": [
+        "舞台视觉与节目编排",
+        "观众的年度记忆"
+      ],
+      "hooks": [
+        "一台跨年晚会如何把一年的情绪浓缩到舞台上？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：总台央视跨年晚会来了",
+          "url": "https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：央视跨年晚会阵容",
+          "url": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E9%98%B5%E5%AE%B9&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "new-year-travel",
+      "rank": 2,
+      "title": "元旦出行信息卡：路线、费用与拥堵怎样核对",
+      "brief": "百度热榜出现元旦高速收费与出行高峰话题；收费时段和路况应以交通部门实时信息为准。",
+      "category": "出行",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 94,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 94,
+      "platforms": [
+        {
+          "id": "baidu",
+          "rank": 2,
+          "score": 99,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "元旦",
+        "高速",
+        "出行"
+      ],
+      "mathAngles": [
+        "收费规则与具体时段",
+        "错峰路线和天气"
+      ],
+      "hooks": [
+        "出发前，哪些信息值得再核对一遍？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "百度原榜：元旦高速不免费 将有3个出行高峰",
+          "url": "https://m.baidu.com/s?word=%E5%85%83%E6%97%A6%E9%AB%98%E9%80%9F%E4%B8%8D%E5%85%8D%E8%B4%B9+%E5%B0%86%E6%9C%893%E4%B8%AA%E5%87%BA%E8%A1%8C%E9%AB%98%E5%B3%B0&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "subsidy",
+      "rank": 3,
+      "title": "新一年国补话题：买之前看清适用条件",
+      "brief": "抖音热榜出现国补政策讨论，产品范围、补贴比例和地方执行办法须核验正式文件。",
+      "category": "消费",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 92,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 92,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 16,
+          "score": 85,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "国补",
+        "消费",
+        "政策"
+      ],
+      "mathAngles": [
+        "补贴对象和额度",
+        "地方细则与到手价格"
+      ],
+      "hooks": [
+        "看到补贴消息后，怎样判断自己能不能用？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：明年“国补”继续",
+          "url": "https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E7%BB%A7%E7%BB%AD",
+          "type": "platform"
+        },
+        {
+          "name": "抖音原榜：详解2027年“国补”政策",
+          "url": "https://www.douyin.com/search/%E8%AF%A6%E8%A7%A32027%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "new-rules",
+      "rank": 4,
+      "title": "新年新规如何找到与自己有关的一条",
+      "brief": "微博热榜出现新规讨论；适用范围、生效日期和政策文本需逐条核对。",
+      "category": "生活",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 86,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 86,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 3,
+          "score": 98,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "新规",
+        "生活",
+        "信息核验"
+      ],
+      "mathAngles": [
+        "人群与适用地区",
+        "生效日期与原文"
+      ],
+      "hooks": [
+        "一长串新规里，哪条与你的生活有关？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：2027年这些新规将影响你我",
+          "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "warriors",
+      "rank": 5,
+      "title": "篮球交易与球迷记忆：一段球队时代如何被讲述",
+      "brief": "抖音榜出现球员加盟与离队话题，交易细节以球队及联盟正式公告为准。",
+      "category": "体育",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 84,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 84,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 7,
+          "score": 94,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "篮球",
+        "球队",
+        "球迷"
+      ],
+      "mathAngles": [
+        "球队阵容变化",
+        "球迷记忆与人物故事"
+      ],
+      "hooks": [
+        "当熟悉的球员换了队，球迷会怎样回看一个时代？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：浓眉加盟勇士",
+          "url": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB",
+          "type": "platform"
+        },
+        {
+          "name": "抖音原榜：追梦结束14年勇士生涯",
+          "url": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "paper-books",
+      "rank": 6,
+      "title": "纸质书与AI训练讨论：一页纸背后的问题",
+      "brief": "微博热榜出现纸质书扫描与AI训练话题；相关机构说法、版权与事实细节需核验。",
+      "category": "文化",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 82,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 82,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 2,
+          "score": 99,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "图书",
+        "人工智能",
+        "版权"
+      ],
+      "mathAngles": [
+        "纸质文献数字化",
+        "作者、出版与使用授权"
+      ],
+      "hooks": [
+        "一页纸被变成数据之后，会产生哪些问题？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：科技巨头承认破坏性扫描纸质书训练AI",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "school-story",
+      "rank": 7,
+      "title": "一所乡村学校的故事：镜头如何呈现教育现场",
+      "brief": "B站热门视频关注乡村学校与师生；学校现状和视频叙述细节应联系当事方核实。",
+      "category": "人物",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 80,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 80,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 11,
+          "score": 90,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "乡村教育",
+        "人物",
+        "纪录"
+      ],
+      "mathAngles": [
+        "师生日常与教育资源",
+        "拍摄者的叙事视角"
+      ],
+      "hooks": [
+        "一所学校的故事，怎样从日常细节讲起？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
+          "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    },
+    {
+      "id": "anti-rumor",
+      "rank": 8,
+      "title": "供水传言如何核验：先看通报再转发",
+      "brief": "抖音与百度热榜均出现耒阳供水传言相关话题；应核验当地权威通报及最新进展。",
+      "category": "公共信息",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 78,
+      "crossPlatform": 2,
+      "mathFit": 84,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 84,
+      "priority": 78,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 13,
+          "score": 88,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 11,
+          "score": 90,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "供水",
+        "谣言",
+        "信息核验"
+      ],
+      "mathAngles": [
+        "查找原始通报",
+        "辨认旧图与未经证实消息"
+      ],
+      "hooks": [
+        "遇到涉及日常用水的传言，第一步该查什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "榜单话题 → 信息核验 → 多方视角 → 实用收束"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：湖南耒阳供水注入有害物质系谣言",
+          "url": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E7%B3%BB%E8%B0%A3%E8%A8%80",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：湖南耒阳供水注入有害物质系谣言",
+          "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2026-12-31T12:57:19.992Z"
+    }
+  ]
+}
