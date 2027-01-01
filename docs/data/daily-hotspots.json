@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "dataMode": "live",
-  "date": "2027-01-01",
-  "generatedAt": "2026-12-31T19:57:44.442Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T20:04:34.143Z",
   "timezone": "Asia/Shanghai",
   "summary": {
     "topicCount": 9,
     "urgentCount": 0,
-    "crossPlatformCount": 2,
+    "crossPlatformCount": 4,
     "formulaReadyCount": 9
   },
   "sourceStatus": [
@@ -15,64 +15,64 @@
       "id": "douyin",
       "name": "抖音",
       "status": "fresh",
-      "items": 49,
-      "updatedAt": "2026-12-31T19:56:09.674Z"
+      "items": 50,
+      "updatedAt": "2027-01-01T20:03:21.950Z"
     },
     {
       "id": "weibo",
       "name": "微博",
       "status": "fresh",
       "items": 50,
-      "updatedAt": "2026-12-31T19:56:09.674Z"
+      "updatedAt": "2027-01-01T20:03:21.950Z"
     },
     {
       "id": "zhihu",
       "name": "知乎",
       "status": "partial",
       "items": 20,
-      "updatedAt": "2026-12-31T19:56:09.674Z"
+      "updatedAt": "2027-01-01T20:03:21.950Z"
     },
     {
       "id": "xiaohongshu",
       "name": "小红书",
       "status": "partial",
       "items": 20,
-      "updatedAt": "2026-12-31T19:56:09.674Z"
+      "updatedAt": "2027-01-01T20:03:21.950Z"
     },
     {
       "id": "baidu",
       "name": "百度",
       "status": "fresh",
       "items": 50,
-      "updatedAt": "2026-12-31T19:56:09.674Z"
+      "updatedAt": "2027-01-01T20:03:21.950Z"
     },
     {
       "id": "bilibili",
       "name": "B站",
       "status": "fresh",
-      "items": 672,
-      "updatedAt": "2026-12-31T19:56:09.674Z"
+      "items": 645,
+      "updatedAt": "2027-01-01T20:03:21.950Z"
     }
   ],
   "trendHistory": {
     "times": [
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "series": {
       "douyin": [
-        48,
         49,
         50,
         50,
         49,
         49,
-        49
+        49,
+        50
       ],
       "weibo": [
         50,
@@ -88,7 +88,7 @@
         30,
         30,
         30,
-        30,
+        20,
         20,
         20
       ],
@@ -114,81 +114,87 @@
   },
   "topics": [
     {
-      "id": "new-year-show",
+      "id": "ai-gala",
       "rank": 1,
-      "title": "跨年舞台里的年度记忆",
-      "brief": "多平台出现跨年舞台相关话题，可比较舞台编排与观众记忆；节目细节需查阅官方回放。",
-      "category": "娱乐",
+      "title": "AI跨年晚会：技术效果与创作者角色",
+      "brief": "抖音和百度均出现安徽卫视跨年 AI 话题；可拆解呈现方式、制作流程与观众体验，具体制作细节需核实。",
+      "category": "娱乐科技",
       "momentum": "steady",
       "urgency": "today",
       "heat": 94,
       "crossPlatform": 2,
       "mathFit": 87,
-      "visualFit": 88,
-      "lifeFit": 88,
-      "questionDensity": 80,
+      "visualFit": 90,
+      "lifeFit": 90,
+      "questionDensity": 86,
       "priority": 96,
       "platforms": [
         {
           "id": "douyin",
-          "rank": 11,
-          "score": 90,
+          "rank": 17,
+          "score": 84,
           "trend": "当次原榜"
         },
         {
           "id": "baidu",
-          "rank": 6,
-          "score": 95,
+          "rank": 20,
+          "score": 81,
           "trend": "当次原榜"
         }
       ],
       "keywords": [
-        "跨年晚会",
-        "舞台",
-        "年度记忆"
+        "跨年",
+        "AI舞台",
+        "创作"
       ],
       "mathAngles": [
-        "节目视觉和情绪节奏",
-        "不同观众的共同记忆"
+        "舞台效果如何构成",
+        "技术与真人创作如何分工"
       ],
       "hooks": [
-        "哪些舞台瞬间让你记住这一年？"
+        "虚拟舞台里，哪些细节最影响观众体验？"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "抖音原榜：浙江卫视跨年演唱会",
-          "url": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "name": "抖音原榜：安徽卫视跨年全员AI",
+          "url": "https://www.douyin.com/search/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E5%85%A8%E5%91%98AI",
           "type": "platform"
         },
         {
-          "name": "百度原榜：湖南跨晚封神舞台来了",
-          "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86&sa=fyb_news",
+          "name": "百度原榜：安徽卫视跨年主持人演员观众都是AI",
+          "url": "https://m.baidu.com/s?word=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
+      "updatedAt": "2027-01-01T20:04:34.143Z"
     },
     {
-      "id": "phone-prices",
+      "id": "performer-tourism",
       "rank": 2,
-      "title": "手机降价讨论：买前怎样比较实际到手价",
-      "brief": "百度热榜出现手机降价话题；比较机型、渠道和补贴条件，具体价格以购买时页面为准。",
-      "category": "消费",
+      "title": "景区表演者走红：个人流量如何转化",
+      "brief": "微博和百度出现景区表演者相关话题，可从角色塑造、演出场景与游客体验切入；待遇及合同细节须核实。",
+      "category": "文旅人物",
       "momentum": "steady",
       "urgency": "today",
-      "heat": 91,
-      "crossPlatform": 1,
-      "mathFit": 84,
-      "visualFit": 78,
-      "lifeFit": 92,
-      "questionDensity": 80,
-      "priority": 93,
+      "heat": 92,
+      "crossPlatform": 2,
+      "mathFit": 86,
+      "visualFit": 89,
+      "lifeFit": 89,
+      "questionDensity": 85,
+      "priority": 94,
       "platforms": [
+        {
+          "id": "weibo",
+          "rank": 2,
+          "score": 99,
+          "trend": "当次原榜"
+        },
         {
           "id": "baidu",
           "rank": 4,
@@ -197,351 +203,280 @@
         }
       ],
       "keywords": [
-        "手机",
-        "价格",
-        "消费"
+        "景区",
+        "表演",
+        "文旅"
       ],
       "mathAngles": [
-        "标价与实际支付的区别",
-        "换机需求和预算"
+        "表演者与景区品牌的关系",
+        "观众体验和岗位价值"
       ],
       "hooks": [
-        "看到降价先别急：你比较的是同一款同一配置吗？"
+        "一个景区角色为什么能吸引游客？"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "百度原榜：手机降价潮来了",
-          "url": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86&sa=fyb_news",
+          "name": "微博原榜：皮卡晨50万年薪入职新景区",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：“不倒翁小姐姐”正式演出 年薪50万",
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E6%AD%A3%E5%BC%8F%E6%BC%94%E5%87%BA+%E5%B9%B4%E8%96%AA50%E4%B8%87&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
+      "updatedAt": "2027-01-01T20:04:34.143Z"
     },
     {
-      "id": "new-year-road",
+      "id": "novel-rights",
       "rank": 3,
-      "title": "元旦出行：高速收费信息怎么查",
-      "brief": "抖音原榜出现元旦高速收费话题，出发前应向交通主管部门确认免费政策、时段及适用车型。",
-      "category": "出行",
+      "title": "热门网文版权：创作与改编如何分账",
+      "brief": "抖音、微博和百度均出现天蚕土豆及作品版权相关话题；对话原文、版权范围与交易时间需核实。",
+      "category": "文化行业",
       "momentum": "steady",
       "urgency": "today",
-      "heat": 89,
-      "crossPlatform": 1,
-      "mathFit": 82,
-      "visualFit": 72,
-      "lifeFit": 96,
-      "questionDensity": 80,
-      "priority": 91,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 46,
-          "score": 55,
-          "trend": "当次原榜"
-        }
-      ],
-      "keywords": [
-        "元旦",
-        "高速",
-        "出行"
-      ],
-      "mathAngles": [
-        "核对官方收费时段和车型",
-        "规划路线与出发时间"
-      ],
-      "hooks": [
-        "上高速前，怎样确认假期收费规则？"
-      ],
-      "recommendedFormat": {
-        "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音原榜：元旦高速不免费",
-          "url": "https://www.douyin.com/search/%E5%85%83%E6%97%A6%E9%AB%98%E9%80%9F%E4%B8%8D%E5%85%8D%E8%B4%B9",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
-    },
-    {
-      "id": "new-year-food",
-      "rank": 4,
-      "title": "十二颗葡萄之外：各地跨年吃什么",
-      "brief": "抖音与微博出现跨年吃葡萄话题，可从家庭餐桌、地方习俗和个人记忆切入。",
-      "category": "美食",
-      "momentum": "steady",
-      "urgency": "today",
-      "heat": 87,
-      "crossPlatform": 2,
-      "mathFit": 80,
-      "visualFit": 84,
+      "heat": 90,
+      "crossPlatform": 3,
+      "mathFit": 85,
+      "visualFit": 88,
       "lifeFit": 88,
-      "questionDensity": 80,
-      "priority": 89,
+      "questionDensity": 84,
+      "priority": 92,
       "platforms": [
         {
           "id": "douyin",
-          "rank": 28,
-          "score": 73,
+          "rank": 20,
+          "score": 81,
           "trend": "当次原榜"
         },
         {
           "id": "weibo",
-          "rank": 18,
-          "score": 83,
+          "rank": 24,
+          "score": 77,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 8,
+          "score": 93,
           "trend": "当次原榜"
         }
       ],
       "keywords": [
-        "跨年美食",
-        "葡萄",
-        "习俗"
+        "网文",
+        "版权",
+        "改编"
       ],
       "mathAngles": [
-        "不同家庭的跨年食物",
-        "习俗传播与个人记忆"
+        "创作者与授权方的不同权利",
+        "作品跨媒介改编链条"
       ],
       "hooks": [
-        "你家餐桌上有什么只在跨年出现的食物？"
+        "一本热门小说的版权可以拆成哪些部分？"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "抖音原榜：用十二颗葡萄打开各地跨年美食",
-          "url": "https://www.douyin.com/search/%E7%94%A8%E5%8D%81%E4%BA%8C%E9%A2%97%E8%91%A1%E8%90%84%E6%89%93%E5%BC%80%E5%90%84%E5%9C%B0%E8%B7%A8%E5%B9%B4%E7%BE%8E%E9%A3%9F",
+          "name": "抖音原榜：张泉灵对话天蚕土豆",
+          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%B3%89%E7%81%B5%E5%AF%B9%E8%AF%9D%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86",
           "type": "platform"
         },
         {
-          "name": "微博原榜：跨年 吃葡萄",
-          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%20%E5%90%83%E8%91%A1%E8%90%84",
+          "name": "微博原榜：天蚕土豆回应卖掉斗破苍穹版权",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%9B%9E%E5%BA%94%E5%8D%96%E6%8E%89%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E7%89%88%E6%9D%83%23",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：天蚕土豆后悔卖《斗破苍穹》版权",
+          "url": "https://m.baidu.com/s?word=%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%90%8E%E6%82%94%E5%8D%96%E3%80%8A%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E3%80%8B%E7%89%88%E6%9D%83&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
+      "updatedAt": "2027-01-01T20:04:34.143Z"
     },
     {
-      "id": "cherry-shopping",
+      "id": "calendar-year",
+      "rank": 4,
+      "title": "2027双平年是什么意思",
+      "brief": "微博热榜出现双平年话题，可用公历与农历的计年方式解释说法，具体历法日期须核对权威日历。",
+      "category": "生活知识",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 88,
+      "crossPlatform": 1,
+      "mathFit": 84,
+      "visualFit": 87,
+      "lifeFit": 87,
+      "questionDensity": 83,
+      "priority": 90,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 22,
+          "score": 79,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "日历",
+        "平年",
+        "农历"
+      ],
+      "mathAngles": [
+        "公历与农历的不同周期",
+        "日历上的平年如何判断"
+      ],
+      "hooks": [
+        "同一年里的双平年究竟指什么？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：2027年是双平年",
+          "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E6%98%AF%E5%8F%8C%E5%B9%B3%E5%B9%B4%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2027-01-01T20:04:34.143Z"
+    },
+    {
+      "id": "nail-trend",
       "rank": 5,
-      "title": "车厘子价格与口感：消费体验为何不同",
-      "brief": "微博热榜出现车厘子价格与口感讨论；个体体验不能直接代表全部产地或批次。",
-      "category": "消费",
+      "title": "新年美甲潮流与指甲护理",
+      "brief": "抖音与百度均有羊主题美甲相关话题；可展示造型选择和护理问题，健康建议需由专业人士核验。",
+      "category": "时尚生活",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 86,
+      "crossPlatform": 2,
+      "mathFit": 83,
+      "visualFit": 86,
+      "lifeFit": 86,
+      "questionDensity": 82,
+      "priority": 88,
+      "platforms": [
+        {
+          "id": "douyin",
+          "rank": 22,
+          "score": 79,
+          "trend": "当次原榜"
+        },
+        {
+          "id": "baidu",
+          "rank": 1,
+          "score": 100,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "美甲",
+        "新年造型",
+        "护理"
+      ],
+      "mathAngles": [
+        "造型趋势与个人选择",
+        "卸甲和护理的常见问题"
+      ],
+      "hooks": [
+        "漂亮的新年美甲，护理时该问哪些问题？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "抖音原榜：羊年当然要做小羊美甲",
+          "url": "https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2",
+          "type": "platform"
+        },
+        {
+          "name": "百度原榜：羊蹄美甲爆火 但指甲可能“吃不消”",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E7%88%86%E7%81%AB+%E4%BD%86%E6%8C%87%E7%94%B2%E5%8F%AF%E8%83%BD%E2%80%9C%E5%90%83%E4%B8%8D%E6%B6%88%E2%80%9D&sa=fyb_news",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2027-01-01T20:04:34.143Z"
+    },
+    {
+      "id": "winter-clouds",
+      "rank": 6,
+      "title": "冬日云海：景观如何被拍到",
+      "brief": "百度出现漠河极寒云海和贺兰山日照金山话题；可讲取景与天气条件，具体时间地点和数值需核实。",
+      "category": "旅行影像",
       "momentum": "steady",
       "urgency": "today",
       "heat": 84,
       "crossPlatform": 1,
-      "mathFit": 77,
-      "visualFit": 75,
-      "lifeFit": 91,
-      "questionDensity": 80,
+      "mathFit": 82,
+      "visualFit": 85,
+      "lifeFit": 85,
+      "questionDensity": 81,
       "priority": 86,
       "platforms": [
         {
-          "id": "weibo",
-          "rank": 20,
-          "score": 81,
+          "id": "baidu",
+          "rank": 2,
+          "score": 99,
           "trend": "当次原榜"
         }
       ],
       "keywords": [
-        "车厘子",
-        "水果",
-        "选购"
+        "云海",
+        "冬季",
+        "摄影"
       ],
       "mathAngles": [
-        "成熟度、运输与储存",
-        "价格比较与口感偏好"
+        "拍摄视角和天气条件",
+        "旅行计划中的气象信息"
       ],
       "hooks": [
-        "同样叫车厘子，为什么每次买到的口感不一样？"
+        "云海照片背后，需要怎样的天气和机位？"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "微博原榜：车厘子自由了但不好吃了",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23",
+          "name": "百度原榜：漠河-44.2℃极寒天气现云海奇观",
+          "url": "https://m.baidu.com/s?word=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
+      "updatedAt": "2027-01-01T20:04:34.143Z"
     },
     {
-      "id": "new-year-outfit",
-      "rank": 6,
-      "title": "跨年穿搭：衣柜里的新年仪式感",
-      "brief": "抖音出现跨年穿搭话题，适合从现有衣物搭配、场合和预算讲述个人风格。",
-      "category": "时尚",
+      "id": "new-year-stage",
+      "rank": 7,
+      "title": "跨年舞台：节目如何留下记忆",
+      "brief": "B站热门榜中有跨年晚会节目和完整篇章，可从舞美、编排与现场反馈切入；节目细节以官方回放为准。",
+      "category": "演出娱乐",
       "momentum": "steady",
       "urgency": "today",
       "heat": 82,
       "crossPlatform": 1,
-      "mathFit": 75,
-      "visualFit": 90,
-      "lifeFit": 80,
+      "mathFit": 81,
+      "visualFit": 84,
+      "lifeFit": 84,
       "questionDensity": 80,
       "priority": 84,
-      "platforms": [
-        {
-          "id": "douyin",
-          "rank": 10,
-          "score": 91,
-          "trend": "当次原榜"
-        }
-      ],
-      "keywords": [
-        "穿搭",
-        "新年",
-        "衣橱"
-      ],
-      "mathAngles": [
-        "一件旧衣的多场景搭配",
-        "舒适度与个人表达"
-      ],
-      "hooks": [
-        "不用买新衣，也能搭出自己的跨年造型吗？"
-      ],
-      "recommendedFormat": {
-        "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "抖音原榜：展示我的跨年穿搭",
-          "url": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
-    },
-    {
-      "id": "home-reuse",
-      "rank": 7,
-      "title": "家居小物再利用：保护膜能怎么处理",
-      "brief": "微博热榜出现电视保护膜再利用话题；用途和材料安全需按产品说明核对。",
-      "category": "生活",
-      "momentum": "steady",
-      "urgency": "today",
-      "heat": 80,
-      "crossPlatform": 1,
-      "mathFit": 73,
-      "visualFit": 77,
-      "lifeFit": 85,
-      "questionDensity": 80,
-      "priority": 82,
-      "platforms": [
-        {
-          "id": "weibo",
-          "rank": 43,
-          "score": 58,
-          "trend": "当次原榜"
-        }
-      ],
-      "keywords": [
-        "家居",
-        "再利用",
-        "材料"
-      ],
-      "mathAngles": [
-        "家庭习惯与物品再利用",
-        "接触食品前核对材质与适用范围"
-      ],
-      "hooks": [
-        "一张拆下来的保护膜，为什么会引发讨论？"
-      ],
-      "recommendedFormat": {
-        "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "微博原榜：夫妻撕下新电视保护膜铺在餐桌上",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E6%92%95%E4%B8%8B%E6%96%B0%E7%94%B5%E8%A7%86%E4%BF%9D%E6%8A%A4%E8%86%9C%E9%93%BA%E5%9C%A8%E9%A4%90%E6%A1%8C%E4%B8%8A%23",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
-    },
-    {
-      "id": "ripple-visual",
-      "rank": 8,
-      "title": "三角形涟漪视频：从视觉现象提出问题",
-      "brief": "B站热门视频展示三角形涟漪相关内容；具体实验条件和成因需查看原视频并核实。",
-      "category": "科学",
-      "momentum": "steady",
-      "urgency": "today",
-      "heat": 79,
-      "crossPlatform": 1,
-      "mathFit": 72,
-      "visualFit": 94,
-      "lifeFit": 69,
-      "questionDensity": 80,
-      "priority": 81,
-      "platforms": [
-        {
-          "id": "bilibili",
-          "rank": 7,
-          "score": 94,
-          "trend": "当次原榜"
-        }
-      ],
-      "keywords": [
-        "涟漪",
-        "视觉",
-        "实验"
-      ],
-      "mathAngles": [
-        "观察边界条件与波形变化",
-        "区分画面呈现和物理解释"
-      ],
-      "hooks": [
-        "水面上的涟漪一定是圆形的吗？"
-      ],
-      "recommendedFormat": {
-        "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
-      },
-      "factStatus": "needs-review",
-      "sources": [
-        {
-          "name": "B站原榜：震撼首发！世界上第一个三角形涟漪！！",
-          "url": "https://www.bilibili.com/video/BV15A2xzFEeF",
-          "type": "platform"
-        }
-      ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
-    },
-    {
-      "id": "reverse-life",
-      "rank": 9,
-      "title": "假如人生倒着过：如何讲好一个设定",
-      "brief": "B站热门视频以人生倒序为创意设定，可讨论叙事顺序与观众情感。",
-      "category": "人文",
-      "momentum": "steady",
-      "urgency": "today",
-      "heat": 78,
-      "crossPlatform": 1,
-      "mathFit": 71,
-      "visualFit": 82,
-      "lifeFit": 80,
-      "questionDensity": 80,
-      "priority": 80,
       "platforms": [
         {
           "id": "bilibili",
@@ -551,30 +486,128 @@
         }
       ],
       "keywords": [
-        "叙事",
-        "人生",
-        "创意"
+        "跨年晚会",
+        "舞台",
+        "节目"
       ],
       "mathAngles": [
-        "时间顺序如何改变人物理解",
-        "用一个生活片段呈现设定"
+        "镜头、灯光与演出节奏",
+        "观众对舞台的记忆"
       ],
       "hooks": [
-        "如果人生从终点开始，最先改变的会是什么？"
+        "一个舞台瞬间为什么让人反复回看？"
       ],
       "recommendedFormat": {
         "duration": "45–75 秒",
-        "structure": "原榜话题 → 信息核验 → 具体案例 → 观众可用的收束"
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
       },
       "factStatus": "needs-review",
       "sources": [
         {
-          "name": "B站原榜：“出生那年，我80岁”——《如果人生反着过》",
-          "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
+          "name": "B站原榜：【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】",
+          "url": "https://www.bilibili.com/video/BV11v2CzwELh",
           "type": "platform"
         }
       ],
-      "updatedAt": "2026-12-31T19:57:44.442Z"
+      "updatedAt": "2027-01-01T20:04:34.143Z"
+    },
+    {
+      "id": "life-archive",
+      "rank": 8,
+      "title": "普通人的生活存档：怎样留下这一年",
+      "brief": "B站热门榜出现生活存档指南，可做低门槛记录方式与年度回顾，尊重隐私和素材授权。",
+      "category": "生活创作",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 80,
+      "crossPlatform": 1,
+      "mathFit": 80,
+      "visualFit": 83,
+      "lifeFit": 83,
+      "questionDensity": 79,
+      "priority": 82,
+      "platforms": [
+        {
+          "id": "bilibili",
+          "rank": 1,
+          "score": 100,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "生活记录",
+        "年度回顾",
+        "影像"
+      ],
+      "mathAngles": [
+        "记录哪些日常片段",
+        "照片和文字怎样串成故事"
+      ],
+      "hooks": [
+        "不靠大事件，怎样记录普通的一年？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "B站原榜：普通人生活存档指南",
+          "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2027-01-01T20:04:34.143Z"
+    },
+    {
+      "id": "hotel-new-year",
+      "rank": 9,
+      "title": "酒店跨年为何受到关注",
+      "brief": "微博热榜出现酒店跨年讨论，可比较不同过节方式的预算、便利和体验；实际价格以平台实时信息为准。",
+      "category": "消费旅行",
+      "momentum": "steady",
+      "urgency": "today",
+      "heat": 78,
+      "crossPlatform": 1,
+      "mathFit": 79,
+      "visualFit": 82,
+      "lifeFit": 82,
+      "questionDensity": 78,
+      "priority": 80,
+      "platforms": [
+        {
+          "id": "weibo",
+          "rank": 20,
+          "score": 81,
+          "trend": "当次原榜"
+        }
+      ],
+      "keywords": [
+        "酒店",
+        "跨年",
+        "消费"
+      ],
+      "mathAngles": [
+        "过节场景与预算选择",
+        "预订规则与体验预期"
+      ],
+      "hooks": [
+        "在酒店跨年，大家买的是什么体验？"
+      ],
+      "recommendedFormat": {
+        "duration": "45–75 秒",
+        "structure": "原榜话题 → 核验事实 → 具体例子 → 给观众一个可用结论"
+      },
+      "factStatus": "needs-review",
+      "sources": [
+        {
+          "name": "微博原榜：酒店跨年为什么突然这么火",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%85%92%E5%BA%97%E8%B7%A8%E5%B9%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E7%AA%81%E7%84%B6%E8%BF%99%E4%B9%88%E7%81%AB%23",
+          "type": "platform"
+        }
+      ],
+      "updatedAt": "2027-01-01T20:04:34.143Z"
     }
   ]
 }
